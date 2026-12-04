@@ -19,34 +19,40 @@
           "file": "IngMufredat-win-app.patch-from-3.2.2.bin",
           "size": 15037,
           "sha256": "6f5a5d438979595e33d9f4657fa6aa1a836e928637978829156b12cd5d7765df",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-win-app.patch-from-3.2.2.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-win-app.patch-from-3.2.2.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ing-mufredat/IngMufredat-win-app.patch-from-3.2.2.bin"
         },
         "3.2.1": {
           "file": "IngMufredat-win-app.patch-from-3.2.1.bin",
           "size": 22090,
           "sha256": "a699e2daba50faca0d0d4c1f43731dacd9c9dcf14f88f93d25d7b83ccb66dfcd",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-win-app.patch-from-3.2.1.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-win-app.patch-from-3.2.1.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ing-mufredat/IngMufredat-win-app.patch-from-3.2.1.bin"
         },
         "3.2.0": {
           "file": "IngMufredat-win-app.patch-from-3.2.0.bin",
           "size": 1538813,
           "sha256": "c86782931a6bb6b814783c085ce305e94e7f4ae150b648b5b11b4771b3fb0f6b",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-win-app.patch-from-3.2.0.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-win-app.patch-from-3.2.0.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ing-mufredat/IngMufredat-win-app.patch-from-3.2.0.bin"
         },
         "3.1.3": {
           "file": "IngMufredat-win-app.patch-from-3.1.3.bin",
           "size": 1552351,
           "sha256": "643a33b19893663c91797b7fa06a83769e7c1cfb793852d3b85dfe431465b00f",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-win-app.patch-from-3.1.3.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-win-app.patch-from-3.1.3.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ing-mufredat/IngMufredat-win-app.patch-from-3.1.3.bin"
         },
         "3.1.2": {
           "file": "IngMufredat-win-app.patch-from-3.1.2.bin",
           "size": 1555541,
           "sha256": "455e88ee1e2d6a37b998ea806ed052b66165cf4da2173ca0690d990543b2ec7e",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-win-app.patch-from-3.1.2.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-win-app.patch-from-3.1.2.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ing-mufredat/IngMufredat-win-app.patch-from-3.1.2.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-3.2.3-win-app.asar"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-3.2.3-win-app.asar",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ing-mufredat/IngMufredat-3.2.3-win-app.asar"
     },
     "win-setup": {
       "file": "IngMufredat-3.2.3-win-setup.exe",
@@ -95,34 +101,40 @@
           "file": "IngMufredat-android.patch-from-3.2.2.bin",
           "size": 676373,
           "sha256": "857cfde77860e24212ac4a5904ff52c669a277deceb9dbd0b360cc95b680cdfe",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-android.patch-from-3.2.2.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-android.patch-from-3.2.2.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ing-mufredat/IngMufredat-android.patch-from-3.2.2.bin"
         },
         "3.2.1": {
           "file": "IngMufredat-android.patch-from-3.2.1.bin",
           "size": 676320,
           "sha256": "f9e4d5c690043c5b49bb841712a1aa4161433ea058add4efe474234bd02c6028",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-android.patch-from-3.2.1.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-android.patch-from-3.2.1.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ing-mufredat/IngMufredat-android.patch-from-3.2.1.bin"
         },
         "3.2.0": {
           "file": "IngMufredat-android.patch-from-3.2.0.bin",
           "size": 2202809,
           "sha256": "7fdbafd9e2005ae07bf3459266452216992498c9aacfffb9f5d0ff21892f1662",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-android.patch-from-3.2.0.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-android.patch-from-3.2.0.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ing-mufredat/IngMufredat-android.patch-from-3.2.0.bin"
         },
         "3.1.3": {
           "file": "IngMufredat-android.patch-from-3.1.3.bin",
           "size": 2202858,
           "sha256": "e254d6e94d239c2d3d87934e6cf55cc7be392a1935a12f6db57852ea0156e63e",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-android.patch-from-3.1.3.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-android.patch-from-3.1.3.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ing-mufredat/IngMufredat-android.patch-from-3.1.3.bin"
         },
         "3.1.2": {
           "file": "IngMufredat-android.patch-from-3.1.2.bin",
           "size": 2293799,
           "sha256": "3953291f32e637aaf6cef8fdc3a153cdf189f28a93f922a9ec263250c4043026",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-android.patch-from-3.1.2.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-android.patch-from-3.1.2.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ing-mufredat/IngMufredat-android.patch-from-3.1.2.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-3.2.3-android.apk"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ing-mufredat-v3.2.3/IngMufredat-3.2.3-android.apk",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ing-mufredat/IngMufredat-3.2.3-android.apk"
     }
   },
   "repo": "uygulama-guncellemeleri",
