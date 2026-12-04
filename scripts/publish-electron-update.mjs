@@ -98,6 +98,11 @@ function parseArgs(args) {
   return values
 }
 
+function quotedField(text, name) {
+  const match = new RegExp(`^${name}: ("(?:[^"\\\\]|\\\\.)*")\\s*$`, 'm').exec(text || '')
+  return match ? JSON.parse(match[1]) : null
+}
+
 async function main() {
   const args = parseArgs(process.argv.slice(2))
   const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN
@@ -146,7 +151,10 @@ async function main() {
     CENTRAL_REPOSITORY,
     token,
   )
-  const releaseDate = release.created_at || new Date().toISOString()
+  const releaseDate = existingFeedVersion === version
+    ? quotedField(existingFeedText, 'releaseDate')
+    : release.created_at || new Date().toISOString()
+  if (!releaseDate) throw new Error('Current Lokal AI feed has an invalid release date')
   const feed = createElectronFeed({
     version,
     installerName,
