@@ -19,16 +19,19 @@
           "file": "TV-Bakim-android.patch-from-1.1.1.bin",
           "size": 74979,
           "sha256": "b7c77b8050ed5de3c53ec92538bf2899820a3ffe26fb575707820b7dbcf7589c",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/tv-bakim-v1.1.2/TV-Bakim-android.patch-from-1.1.1.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/tv-bakim-v1.1.2/TV-Bakim-android.patch-from-1.1.1.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-tv-bakim/TV-Bakim-android.patch-from-1.1.1.bin"
         },
         "1.1.0": {
           "file": "TV-Bakim-android.patch-from-1.1.0.bin",
           "size": 151156,
           "sha256": "fa6964d999402dad22dc02794ccec8edb5772ed64b8da8df9cdde1cbeb065e3a",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/tv-bakim-v1.1.2/TV-Bakim-android.patch-from-1.1.0.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/tv-bakim-v1.1.2/TV-Bakim-android.patch-from-1.1.0.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-tv-bakim/TV-Bakim-android.patch-from-1.1.0.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/tv-bakim-v1.1.2/TV-Bakim-1.1.2-android.apk"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/tv-bakim-v1.1.2/TV-Bakim-1.1.2-android.apk",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-tv-bakim/TV-Bakim-1.1.2-android.apk"
     }
   },
   "repo": "uygulama-guncellemeleri",
