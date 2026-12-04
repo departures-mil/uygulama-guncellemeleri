@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "app": "tv-bakim",
+  "version": "1.1.2",
+  "published": "2026-12-04T03:41:17.888Z",
+  "notes": {
+    "tr": "Ekran hızı: TV \"Geliştirici seçenekleri kapalı / kullanılamaz\" derse ne yapılacağı adım adım, markaya göre yollarla anlatılır.\nKısıtlı profil tanınır (ana kullanıcıya geçiş önerilir); Erişilebilirlik → \"Animasyonları kaldır\" kısayolu eklendi.",
+    "en": "Screen speed: if the TV says \"Developer options are off / not available\", the fix is explained step by step with brand-specific paths.\nRestricted profiles are detected (switch to the main user is suggested); Accessibility → \"Remove animations\" shortcut added.",
+    "ar": "سرعة الشاشة: إذا قال التلفاز \"خيارات المطوّر معطّلة / غير متاحة\" يُشرح الحل خطوة بخطوة مع مسارات حسب العلامة التجارية.\nيُكشف الملف المقيّد (ويُقترح الانتقال إلى المستخدم الرئيسي)؛ أُضيف اختصار إمكانية الوصول ← \"إزالة الحركات\"."
+  },
+  "minVersion": "1.0.0",
+  "assets": {
+    "android": {
+      "file": "TV-Bakim-1.1.2-android.apk",
+      "size": 609103,
+      "sha256": "0164db15c91a70f99196400f1aac1dc79300690731e606cd97e8d59f748c0f7b",
+      "patches": {
+        "1.1.1": {
+          "file": "TV-Bakim-android.patch-from-1.1.1.bin",
+          "size": 74979,
+          "sha256": "b7c77b8050ed5de3c53ec92538bf2899820a3ffe26fb575707820b7dbcf7589c",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/tv-bakim-v1.1.2/TV-Bakim-android.patch-from-1.1.1.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-tv-bakim/TV-Bakim-android.patch-from-1.1.1.bin"
+        },
+        "1.1.0": {
+          "file": "TV-Bakim-android.patch-from-1.1.0.bin",
+          "size": 151156,
+          "sha256": "fa6964d999402dad22dc02794ccec8edb5772ed64b8da8df9cdde1cbeb065e3a",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/tv-bakim-v1.1.2/TV-Bakim-android.patch-from-1.1.0.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-tv-bakim/TV-Bakim-android.patch-from-1.1.0.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/tv-bakim-v1.1.2/TV-Bakim-1.1.2-android.apk",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-tv-bakim/TV-Bakim-1.1.2-android.apk"
+    }
+  },
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/duyurular",
+  "tag": "tv-bakim-v1.1.2"
+}
