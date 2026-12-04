@@ -165,11 +165,19 @@ async function getCurrentFeed(appId, centralRepository, token) {
   return JSON.parse(Buffer.from(file.content, 'base64').toString('utf8'))
 }
 
+export function findCentralReleaseByTag(releases, tag) {
+  const matches = releases.filter((release) => release.tag_name === tag)
+  return matches.find((release) => !release.draft) || matches[0] || null
+}
+
 export async function getCentralRelease(tag, centralRepository, token) {
-  return apiRequest(
+  const release = await apiRequest(
     `/repos/${centralRepository}/releases/tags/${encodeURIComponent(tag)}`,
     { token, allowNotFound: true },
   )
+  if (release) return release
+  const releases = await apiRequest(`/repos/${centralRepository}/releases?per_page=100`, { token })
+  return findCentralReleaseByTag(releases, tag)
 }
 
 export async function createCentralRelease(appId, version, tag, sourceRepository, sourceRelease, centralRepository, token) {

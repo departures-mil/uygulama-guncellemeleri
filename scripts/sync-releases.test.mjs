@@ -3,13 +3,27 @@ import assert from 'node:assert/strict'
 import { mkdtemp, rm, writeFile } from 'node:fs/promises'
 import os from 'node:os'
 import path from 'node:path'
-import { compareVersions, createCentralManifest, centralReleaseTag, uploadAsset } from './sync-releases.mjs'
+import {
+  compareVersions,
+  createCentralManifest,
+  centralReleaseTag,
+  findCentralReleaseByTag,
+  uploadAsset,
+} from './sync-releases.mjs'
 
 test('central tags keep app version streams independent', () => {
   assert.equal(centralReleaseTag('falcon-ofis', '1.89.4'), 'falcon-ofis-v1.89.4')
   assert.equal(centralReleaseTag('tv-bakim', '1.1.2'), 'tv-bakim-v1.1.2')
   assert.equal(compareVersions('1.10.0', '1.9.9'), 1)
   assert.throws(() => centralReleaseTag('bad/id', '1.0.0'), /Invalid app ID/)
+})
+
+test('release lookup reuses drafts and prefers a published release when duplicate tags exist', () => {
+  const draft = { tag_name: 'demo-v1.0.0', draft: true }
+  const published = { tag_name: 'demo-v1.0.0', draft: false }
+  assert.strictEqual(findCentralReleaseByTag([draft], draft.tag_name), draft)
+  assert.strictEqual(findCentralReleaseByTag([draft, published], draft.tag_name), published)
+  assert.strictEqual(findCentralReleaseByTag([], draft.tag_name), null)
 })
 
 test('central manifest points every full and delta asset to the app-scoped release', () => {
