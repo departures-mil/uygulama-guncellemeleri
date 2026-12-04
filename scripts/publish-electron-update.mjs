@@ -24,6 +24,10 @@ export async function sha512File(filePath) {
   return hash.digest('base64')
 }
 
+export function normalizeGitHubAssetName(name) {
+  return name.replace(/\s/g, '.')
+}
+
 export function createElectronFeed({
   version,
   installerName,
@@ -96,8 +100,8 @@ async function main() {
   await access(installerPath)
   await access(blockmapPath)
 
-  const installerName = path.basename(installerPath)
-  const blockmapName = path.basename(blockmapPath)
+  const installerName = normalizeGitHubAssetName(path.basename(installerPath))
+  const blockmapName = normalizeGitHubAssetName(path.basename(blockmapPath))
   const installerSize = (await stat(installerPath)).size
   const blockMapSize = (await stat(blockmapPath)).size
   if (!Number.isSafeInteger(blockMapSize) || blockMapSize <= 0) throw new Error('Blockmap must not be empty')
