@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "app": "baski-hesabi",
+  "version": "1.15.0",
+  "published": "2026-12-04T03:32:57.895Z",
+  "notes": {
+    "tr": "- Ürün adı artık çok satırlı yazılabiliyor: Shift+Enter yeni satır açar, Enter bir sonraki alana geçer, kutu yazıya göre kendiliğinden büyür.\n- Satırlar ürün kartında ve satış kayıtlarında korunuyor; açılır listelerde satırlar « · » ile tek satırda görünüyor.",
+    "en": "- Product names can now span several lines: Shift+Enter starts a new line, Enter moves to the next field, and the box grows with the text.\n- Line breaks are kept on the product card and in sales records; in drop-down lists the lines appear on one line separated by « · ».",
+    "ar": "- يمكن الآن كتابة اسم المنتج على عدة أسطر: Shift+Enter يبدأ سطراً جديداً، وEnter ينتقل إلى الحقل التالي، ويتمدد المربع تلقائياً مع النص.\n- تُحفظ الأسطر في بطاقة المنتج وفي سجلات المبيعات؛ وفي القوائم المنسدلة تظهر الأسطر في سطر واحد مفصولة بـ « · »."
+  },
+  "minVersion": "1.14.1",
+  "assets": {
+    "win-app": {
+      "file": "BaskiHesabi-1.15.0-win-app.zip",
+      "size": 583181,
+      "sha256": "29aa11c3f91ebbc4680034d6a1d686eb4e08b23f1aba5d6e2df5422e0103c3d0",
+      "patches": {
+        "1.14.1": {
+          "file": "BaskiHesabi-win-app.patch-from-1.14.1.bin",
+          "size": 131959,
+          "sha256": "12aae0c407c325030dfc7dad6bb8cd69d292a85055d21328f640990df971faef",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.0/BaskiHesabi-win-app.patch-from-1.14.1.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-baski-hesabi/BaskiHesabi-win-app.patch-from-1.14.1.bin"
+        },
+        "1.14.0": {
+          "file": "BaskiHesabi-win-app.patch-from-1.14.0.bin",
+          "size": 131959,
+          "sha256": "9b2129989d5b13c3f6d01bdaeb80b763f69f34621080456570726cc100e93e38",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.0/BaskiHesabi-win-app.patch-from-1.14.0.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-baski-hesabi/BaskiHesabi-win-app.patch-from-1.14.0.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.0/BaskiHesabi-1.15.0-win-app.zip",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-baski-hesabi/BaskiHesabi-1.15.0-win-app.zip"
+    },
+    "win-setup": {
+      "file": "BaskiHesabi-Setup-1.15.0.exe",
+      "size": 2791771,
+      "sha256": "8d6dd695f5ed52f32c1c3169bcfd97f54e11597f6f3c0f860bd18f9e80491971",
+      "patches": {},
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.0/BaskiHesabi-Setup-1.15.0.exe"
+    }
+  },
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/baski-hesabi",
+  "tag": "baski-hesabi-v1.15.0"
+}
