@@ -56,13 +56,16 @@ export function createCentralManifest(manifest, { appId, centralRepository, sour
 
   const result = structuredClone(manifest)
   const assetUrl = (file) => `https://github.com/${centralRepository}/releases/download/${encodeURIComponent(centralTag)}/${encodeURIComponent(file)}`
+  const browserAssetUrl = (file) => `https://raw.githubusercontent.com/${centralRepository}/mobile-${appId}/${encodeURIComponent(file)}`
 
   for (const [channel, asset] of Object.entries(result.assets || {})) {
     assertAsset(asset, `${appId}/${channel}`)
     asset.url = assetUrl(asset.file)
+    if (channel === 'win-app' || channel === 'android') asset.corsUrl = browserAssetUrl(asset.file)
     for (const [baseVersion, patch] of Object.entries(asset.patches || {})) {
       assertAsset(patch, `${appId}/${channel}/${baseVersion}`)
       patch.url = assetUrl(patch.file)
+      if (channel === 'win-app' || channel === 'android') patch.corsUrl = browserAssetUrl(patch.file)
     }
   }
 
@@ -163,6 +166,38 @@ async function getCurrentFeed(appId, centralRepository, token) {
     throw new Error(`Central feed for ${appId} has an unsupported encoding`)
   }
   return JSON.parse(Buffer.from(file.content, 'base64').toString('utf8'))
+}
+
+async function getMobileBranchManifest(appId, centralRepository, token) {
+  const branch = `mobile-${appId}`
+  const file = await apiRequest(
+    `/repos/${centralRepository}/contents/latest.json?ref=${encodeURIComponent(branch)}`,
+    { token, allowNotFound: true },
+  )
+  if (!file) return null
+  if (file.encoding !== 'base64' || typeof file.content !== 'string') {
+    throw new Error(`Mobile feed for ${appId} has an unsupported encoding`)
+  }
+  return JSON.parse(Buffer.from(file.content, 'base64').toString('utf8'))
+}
+
+function browserManifestReady(feed) {
+  if (!feed) return false
+  for (const channel of ['win-app', 'android']) {
+    const asset = feed.assets?.[channel]
+    if (!asset) continue
+    if (!asset.corsUrl) return false
+    for (const [baseVersion] of Object.entries(asset.patches || {})) {
+      if (!asset.patches[baseVersion]?.corsUrl) return false
+    }
+  }
+  return true
+}
+
+export function browserFeedNeedsSync(currentFeed, mobileFeed) {
+  if (!currentFeed) return false
+  if (!mobileFeed || compareVersions(currentFeed.version, mobileFeed.version) !== 0) return true
+  return !browserManifestReady(currentFeed) || !browserManifestReady(mobileFeed)
 }
 
 export function findCentralReleaseByTag(releases, tag) {
@@ -272,6 +307,63 @@ export async function writeCentralFile(filePath, content, message, centralReposi
   await apiRequest(route, { token, method: 'PUT', body })
 }
 
+export async function publishBrowserAssets({ appId, centralRepository, token, manifestPath, assets }) {
+  assertAppId(appId)
+  const branch = `mobile-${appId}`
+  const tree = []
+  const files = [...assets, { file: 'latest.json', filePath: manifestPath }]
+
+  for (const item of files) {
+    if (item.file !== 'latest.json') assertAsset(item, `${appId}/mobile`)
+    const data = await readFile(item.filePath)
+    if (item.size != null && data.length !== Number(item.size)) {
+      throw new Error(`${appId}: mobile asset size mismatch for ${item.file}`)
+    }
+    if (item.sha256 && (await sha256File(item.filePath)) !== item.sha256.toLowerCase()) {
+      throw new Error(`${appId}: mobile asset SHA-256 mismatch for ${item.file}`)
+    }
+    const blob = await apiRequest(`/repos/${centralRepository}/git/blobs`, {
+      token,
+      method: 'POST',
+      body: { content: data.toString('base64'), encoding: 'base64' },
+    })
+    tree.push({ path: item.file, mode: '100644', type: 'blob', sha: blob.sha })
+  }
+
+  const treeResult = await apiRequest(`/repos/${centralRepository}/git/trees`, {
+    token,
+    method: 'POST',
+    body: { tree },
+  })
+  const commit = await apiRequest(`/repos/${centralRepository}/git/commits`, {
+    token,
+    method: 'POST',
+    body: {
+      message: `Refresh ${branch} browser assets`,
+      tree: treeResult.sha,
+      parents: [],
+    },
+  })
+  const prior = await apiRequest(`/repos/${centralRepository}/git/ref/heads/${branch}`, {
+    token,
+    allowNotFound: true,
+  })
+  if (prior) {
+    await apiRequest(`/repos/${centralRepository}/git/refs/heads/${branch}`, {
+      token,
+      method: 'PATCH',
+      body: { sha: commit.sha, force: true },
+    })
+  } else {
+    await apiRequest(`/repos/${centralRepository}/git/refs`, {
+      token,
+      method: 'POST',
+      body: { ref: `refs/heads/${branch}`, sha: commit.sha },
+    })
+  }
+  return { branch, commit: commit.sha }
+}
+
 async function writeFeed(manifest, appId, centralRepository, token) {
   const content = `${JSON.stringify(manifest, null, 2)}\n`
   await writeCentralFile(`feeds/${appId}/latest.json`, content, `Update ${appId} feed to ${manifest.version}`, centralRepository, token)
@@ -294,27 +386,75 @@ export async function syncApp(app, { centralRepository, token, dryRun = false, l
   compareVersions(manifest.version, manifest.version)
 
   const currentFeed = await getCurrentFeed(app.id, centralRepository, token)
-  if (currentFeed && compareVersions(manifest.version, currentFeed.version) <= 0) {
-    log(`${app.id}: central feed already at ${currentFeed.version}`)
+  const versionOrder = currentFeed ? compareVersions(manifest.version, currentFeed.version) : 1
+  if (versionOrder < 0) {
+    log(`${app.id}: central feed is newer than its source (${currentFeed.version})`)
     return { appId: app.id, status: 'current', version: currentFeed.version }
   }
 
-  const centralTag = centralReleaseTag(app.id, manifest.version)
+  const backfillMobile = versionOrder === 0
+  if (backfillMobile) {
+    const mobileFeed = await getMobileBranchManifest(app.id, centralRepository, token)
+    if (!browserFeedNeedsSync(currentFeed, mobileFeed)) {
+      log(`${app.id}: central feed and mobile branch already at ${currentFeed.version}`)
+      return { appId: app.id, status: 'current', version: currentFeed.version }
+    }
+  }
+
+  const centralTag = backfillMobile
+    ? (currentFeed.tag || centralReleaseTag(app.id, currentFeed.version))
+    : centralReleaseTag(app.id, manifest.version)
   const centralManifest = createCentralManifest(manifest, {
     appId: app.id,
     centralRepository,
     sourceRepository: app.sourceRepo,
     centralTag,
-    publishedAt: new Date().toISOString(),
+    publishedAt: backfillMobile ? (currentFeed.published || new Date().toISOString()) : new Date().toISOString(),
   })
   const assets = collectManifestAssets(manifest, sourceRelease)
   log(`${app.id}: ${sourceRelease.tag_name} -> ${centralTag}; channels=${Object.keys(manifest.assets).join(',')}; assets=${assets.length}`)
-  if (dryRun) return { appId: app.id, status: 'dry-run', version: manifest.version, assetCount: assets.length }
+  if (dryRun) {
+    return {
+      appId: app.id,
+      status: backfillMobile ? 'dry-run-mobile-backfill' : 'dry-run',
+      version: manifest.version,
+      assetCount: assets.length,
+    }
+  }
 
   const temporaryDirectory = await mkdtemp(path.join(os.tmpdir(), `central-update-${app.id}-`))
   try {
     const centralManifestPath = path.join(temporaryDirectory, 'latest.json')
     await writeFile(centralManifestPath, `${JSON.stringify(centralManifest, null, 2)}\n`, 'utf8')
+    const browserFiles = new Set()
+    for (const channel of ['win-app', 'android']) {
+      const asset = manifest.assets[channel]
+      if (!asset) continue
+      browserFiles.add(asset.file)
+      for (const patch of Object.values(asset.patches || {})) browserFiles.add(patch.file)
+    }
+    const browserAssets = assets
+      .filter((asset) => browserFiles.has(asset.file))
+      .map((asset) => ({ ...asset, filePath: path.join(temporaryDirectory, asset.file) }))
+
+    if (backfillMobile) {
+      for (const asset of browserAssets) {
+        await downloadFile(asset.sourceAsset.browser_download_url, asset.filePath, asset.size)
+        const actualHash = await sha256File(asset.filePath)
+        if (actualHash !== asset.sha256) {
+          throw new Error(`SHA-256 mismatch for mobile backfill ${asset.file}: expected ${asset.sha256}, got ${actualHash}`)
+        }
+      }
+      await publishBrowserAssets({
+        appId: app.id,
+        centralRepository,
+        token,
+        manifestPath: centralManifestPath,
+        assets: browserAssets,
+      })
+      await writeFeed(centralManifest, app.id, centralRepository, token)
+      return { appId: app.id, status: 'mobile-backfilled', version: manifest.version, tag: centralTag }
+    }
 
     let centralRelease = await getCentralRelease(centralTag, centralRepository, token)
     if (!centralRelease) {
@@ -330,6 +470,13 @@ export async function syncApp(app, { centralRepository, token, dryRun = false, l
     }
     await ensureCentralAssets(centralRelease, assets, centralManifestPath, temporaryDirectory, centralRepository, token)
     await publishRelease(centralRelease, centralRepository, token)
+    await publishBrowserAssets({
+      appId: app.id,
+      centralRepository,
+      token,
+      manifestPath: centralManifestPath,
+      assets: browserAssets,
+    })
     await writeFeed(centralManifest, app.id, centralRepository, token)
     return { appId: app.id, status: 'published', version: manifest.version, tag: centralTag }
   } finally {

@@ -10,6 +10,9 @@ platform channels, and signing identity.
   common `latest.json` manifest.
 - `feeds/<app-id>/latest.json` is the app-scoped update manifest consumed by
   migrated clients.
+- `mobile-<app-id>` branches contain the latest manifest, web package, APK, and
+  delta assets. They are the CORS-enabled raw-download mirror for browser-based
+  Android clients; desktop clients continue to download from central Releases.
 - `feeds/lokal-ai/latest.yml` is the Electron updater feed for Lokal AI.
 - GitHub Releases hold the corresponding APKs, desktop packages, and delta
   assets. Tags use `<app-id>-v<version>`, so versions from different apps do
