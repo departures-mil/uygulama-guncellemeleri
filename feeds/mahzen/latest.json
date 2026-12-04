@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "app": "mahzen",
+  "version": "3.9.1",
+  "published": "2026-12-04T03:35:07.673Z",
+  "notes": {
+    "tr": "Güncellemeler artık tamamen kendiliğinden: yeni sürüm arka planda sessizce indirilir, program kapanınca pencere açmadan kurulur; bir sonraki açılışta yeni sürüm gelir. Hemen kurmak için Güncelle → «Şimdi kur ve yeniden aç». Kurulum gereken güncellemeler de sessiz yapılır. Kayıtlara dokunulmaz.",
+    "en": "Updates are now fully automatic: the new version downloads quietly in the background and installs without any window when the program closes; the next start opens the new version. To install right away: Update → «Install now and reopen». Updates that need the installer also run silently. Records are not touched.",
+    "ar": "أصبحت التحديثات تلقائية بالكامل: يُنزَّل الإصدار الجديد بهدوء في الخلفية ويُثبَّت دون أي نافذة عند إغلاق البرنامج، ويُفتح الإصدار الجديد في المرة التالية. للتثبيت فوراً: تحديث ← «ثبّت الآن وأعد الفتح». التحديثات التي تحتاج إلى برنامج التثبيت تتم بصمت أيضاً. لا تُمَسّ السجلات."
+  },
+  "minVersion": "3.9.1",
+  "assets": {
+    "win-app": {
+      "file": "Mahzen-3.9.1-win-app.zip",
+      "size": 747780,
+      "sha256": "21354aefb609c32091b6b69d1b633d8c1c4bd0753dcaeda04840f9ccc6bd8053",
+      "patches": {
+        "3.9.0": {
+          "file": "Mahzen-win-app.patch-from-3.9.0.bin",
+          "size": 70449,
+          "sha256": "1597bf7ff7149be4535f61a3585215a513b47ee353868a576ce0443dedccb715",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.1/Mahzen-win-app.patch-from-3.9.0.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.1/Mahzen-3.9.1-win-app.zip"
+    },
+    "win-setup": {
+      "file": "Mahzen-3.9.1-win-setup.exe",
+      "size": 3406462,
+      "sha256": "7708140a83f1d0cd477da9fe244ef36bb958e890501bcb36a9b2f028226e8a0c",
+      "patches": {},
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.1/Mahzen-3.9.1-win-setup.exe"
+    },
+    "win-exe": {
+      "file": "Mahzen-3.9.1-win-exe.exe",
+      "size": 8320000,
+      "sha256": "36f9754532dfb49c20c2ac10200a03128e84b730fdd2a3dfa9a94ed4b764d637",
+      "patches": {
+        "3.9.0": {
+          "file": "Mahzen-win-exe.patch-from-3.9.0.bin",
+          "size": 2163635,
+          "sha256": "a8804f13c9a276ae24ebc0f04f348cda8d7c763e81f4c9f4698180f4c6fd2d21",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.1/Mahzen-win-exe.patch-from-3.9.0.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.1/Mahzen-3.9.1-win-exe.exe"
+    }
+  },
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/mahzen",
+  "tag": "mahzen-v3.9.1"
+}
