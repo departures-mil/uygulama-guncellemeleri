@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "app": "cv-maker",
+  "version": "2.2.0",
+  "published": "2026-12-04T03:40:50.538Z",
+  "notes": {
+    "tr": "Büyük güncelleme — CV Maker artık daha profesyonel:\n- Yeni \"Analiz ve YZ\" sekmesi: CV puanı ve denetim (tarih çakışması/boşluk, eksik bilgi, zayıf ifade, ATS uyumu, sayfa sayısı); tek tıkla düzeltme\n- Hedef ülke: ABD/İngiltere, Körfez, Türkiye, Avrupa teamüllerine göre fotoğraf, doğum tarihi, vize uyarıları\n- İş ilanı eşleşmesi (internetsiz) ve yapay zekâ ile ilana göre uyarlanmış kopya\n- ✦ İyileştir: deneyim maddelerini ve özeti yapay zekâ ile güçlendirme; \"Tek sayfaya sığdır\" (yazı küçültülmeden)\n- Ön yazı (cover letter) oluşturma, kaydetme ve PDF\n- 3 dilli CV: Türkçe/İngilizce/Arapça çeviri kopyası, havacılık terimleri resmî karşılıklarıyla; kaynak değişince \"güncellenmeli\" uyarısı\n- Havacılık modülü: Lisanslar, Tip Yetkileri, Uçuş Saatleri tablosu (toplam/PIC/SIC/IFR/gece), Sağlık Sertifikası, ICAO dil seviyesi; geçerlilik takvimi ve hatırlatma\n- Meslek şablonları: pilot, kabin ekibi, uçak bakım, yer hizmetleri, uçuş harekât, hava trafik kontrolörü, ATS uyumlu\n- Yeni şablonlar: ATS uyumlu, Havacılık, Europass tarzı; CV'ye QR kod (vCard ya da bağlantı)\n- Başvurular sekmesi: durum takibi, gönderilen CV'nin o anki hâli, ön yazı, sonraki adım hatırlatması\n- İçe/dışa aktarma: LinkedIn profil PDF'i, JSON Resume, Europass XML; kişisel bilgileri gizli paylaşım sürümü; PDF üst bilgisi (ATS)\n- Fotoğraf: arka planı düz renge çevirme, parlaklık/kontrast, biyometrik ve kare oran\n- Sürüm geçmişi (her CV için önceki hâllere dönüş) ve isteğe bağlı veri şifreleme\n- Yapay zekâ kendi anahtarınızla; internet yoksa yerel model (Ollama), o da yoksa çevrim dışı kurallar. Yazım denetimi (sağ tık önerileri)\n- Kayıtlarınız ve yedekleriniz korunur",
+    "en": "Major update — CV Maker is now more professional:\n- New \"Analysis & AI\" tab: CV score and checks (date overlaps/gaps, missing details, weak wording, ATS compatibility, page count) with one-click fixes\n- Target country: photo, date of birth and visa advice for the USA/UK, the Gulf, Türkiye and Europe\n- Job-posting keyword match (offline) and an AI-tailored copy for a posting\n- ✦ Improve: strengthen experience bullets and the summary with AI; \"Fit to one page\" (without shrinking text)\n- Cover letters: generate, save and export to PDF\n- Trilingual CV: Turkish/English/Arabic translated copy with official aviation terminology; \"needs update\" notice when the source changes\n- Aviation module: Licences, Type Ratings, Flight Hours table (total/PIC/SIC/IFR/night), Medical Certificate, ICAO language level; validity calendar and reminders\n- Profession templates: pilot, cabin crew, aircraft maintenance, ground handling, flight operations, air traffic controller, ATS-friendly\n- New templates: ATS-friendly, Aviation, Europass style; QR code on the CV (vCard or link)\n- Applications tab: status tracking, the CV as it was sent, cover letter, next-step reminders\n- Import/export: LinkedIn profile PDF, JSON Resume, Europass XML; sharing version with personal details hidden; PDF metadata (ATS)\n- Photo: replace background with a plain colour, brightness/contrast, biometric and square ratios\n- Version history (go back to earlier states of each CV) and optional data encryption\n- AI with your own key; without internet a local model (Ollama), otherwise offline rules. Spell checking (right-click suggestions)\n- Your records and backups are kept",
+    "ar": "تحديث كبير — أصبح CV Maker أكثر احترافية:\n- تبويب جديد \"التحليل والذكاء الاصطناعي\": تقييم السيرة وفحصها (تداخل التواريخ والفجوات، البيانات الناقصة، الصياغة الضعيفة، التوافق مع أنظمة ATS، عدد الصفحات) مع إصلاح بنقرة واحدة\n- البلد المستهدف: إرشادات الصورة وتاريخ الميلاد والتأشيرة للولايات المتحدة والمملكة المتحدة ودول الخليج وتركيا وأوروبا\n- مطابقة الكلمات المفتاحية لإعلان الوظيفة (دون اتصال) ونسخة مُوائَمة للإعلان بالذكاء الاصطناعي\n- ✦ تحسين: تقوية نقاط الخبرة والملخص بالذكاء الاصطناعي؛ \"الاحتواء في صفحة واحدة\" (دون تصغير الخط)\n- خطابات التقديم: إنشاء وحفظ وتصدير بصيغة PDF\n- سيرة بثلاث لغات: نسخة مترجمة تركية/إنجليزية/عربية بمصطلحات الطيران الرسمية؛ مع تنبيه \"تحتاج إلى تحديث\" عند تغيّر الأصل\n- وحدة الطيران: الرخص، تأهيلات الطراز، جدول ساعات الطيران (الإجمالي/PIC/SIC/IFR/الليلي)، الشهادة الطبية، مستوى الإيكاو اللغوي؛ تقويم الصلاحية والتذكير\n- قوالب المهن: طيار، طاقم الضيافة، صيانة الطائرات، الخدمات الأرضية، عمليات الطيران، مراقب الحركة الجوية، متوافق مع ATS\n- قوالب جديدة: متوافق مع ATS، الطيران، نمط يوروباس؛ رمز QR على السيرة (بطاقة اتصال أو رابط)\n- تبويب الطلبات: متابعة الحالة، السيرة كما أُرسلت، خطاب التقديم، تذكير بالخطوة التالية\n- الاستيراد والتصدير: ملف PDF لملف LinkedIn، JSON Resume، Europass XML؛ نسخة للمشاركة تُخفي البيانات الشخصية؛ بيانات PDF الوصفية (ATS)\n- الصورة: استبدال الخلفية بلون سادة، السطوع والتباين، نسبة بيومترية ومربعة\n- سجل الإصدارات (العودة إلى الحالات السابقة لكل سيرة) وتشفير اختياري للبيانات\n- الذكاء الاصطناعي بمفتاحك الخاص؛ دون إنترنت نموذج محلي (Ollama)، وإلا فقواعد دون اتصال. تدقيق إملائي (اقتراحات بالنقر بزر الفأرة الأيمن)\n- تبقى سجلاتك ونسخك الاحتياطية محفوظة"
+  },
+  "minVersion": "2.1.2",
+  "assets": {
+    "win-app": {
+      "file": "CV-Maker-2.2.0-win-app.asar",
+      "size": 35824464,
+      "sha256": "3e96e541e7265d0c5eb4089a644bdcda9cf9714945202a4f5236912f144e928f",
+      "patches": {
+        "2.1.3": {
+          "file": "CV-Maker-win-app.patch-from-2.1.3.bin",
+          "size": 191571,
+          "sha256": "18a257a7cf1421284a64b2139de8e06439aadb99701fe5a638387ad027ceb978",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-win-app.patch-from-2.1.3.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-cv-maker/CV-Maker-win-app.patch-from-2.1.3.bin"
+        },
+        "2.1.2": {
+          "file": "CV-Maker-win-app.patch-from-2.1.2.bin",
+          "size": 191569,
+          "sha256": "5f710c64dfdba5181c865f00c6852701812828b8d787f318b77dbfafe6f6f80d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-win-app.patch-from-2.1.2.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-cv-maker/CV-Maker-win-app.patch-from-2.1.2.bin"
+        },
+        "2.1.1": {
+          "file": "CV-Maker-win-app.patch-from-2.1.1.bin",
+          "size": 238809,
+          "sha256": "12e5842c5008af61aa04dcb53f6815ebd588c0cb313a1ff4bdfafee6061992c9",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-win-app.patch-from-2.1.1.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-cv-maker/CV-Maker-win-app.patch-from-2.1.1.bin"
+        },
+        "2.1.0": {
+          "file": "CV-Maker-win-app.patch-from-2.1.0.bin",
+          "size": 238812,
+          "sha256": "82d68eda3c67b539985b9cd94e3539e924e08af93e80c9e607c859cb2ea245c4",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-win-app.patch-from-2.1.0.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-cv-maker/CV-Maker-win-app.patch-from-2.1.0.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-2.2.0-win-app.asar",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-cv-maker/CV-Maker-2.2.0-win-app.asar"
+    },
+    "win-setup": {
+      "file": "CV-Maker-Setup-2.2.0.exe",
+      "size": 108439446,
+      "sha256": "b8d51429acef8316781947ef01833ea3f69b5d70a70767cc5611950effdb1071",
+      "patches": {
+        "2.1.3": {
+          "file": "CV-Maker-win-setup.patch-from-2.1.3.bin",
+          "size": 6437222,
+          "sha256": "20d9e24427ec98fc6cc456b6fc71872e6c734337a5d8984dda4aa4f79dae401a",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-win-setup.patch-from-2.1.3.bin"
+        },
+        "2.1.2": {
+          "file": "CV-Maker-win-setup.patch-from-2.1.2.bin",
+          "size": 6436622,
+          "sha256": "1a348150daa892dfed9040015110bacd47cdcbcca3aaf441cdceb540344ee87a",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-win-setup.patch-from-2.1.2.bin"
+        },
+        "2.1.1": {
+          "file": "CV-Maker-win-setup.patch-from-2.1.1.bin",
+          "size": 6424016,
+          "sha256": "452771a5cc8a5ca9f2d583422d78af492bd9a7dc9e60791a978f94dcb52ba2c4",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-win-setup.patch-from-2.1.1.bin"
+        },
+        "2.1.0": {
+          "file": "CV-Maker-win-setup.patch-from-2.1.0.bin",
+          "size": 6423727,
+          "sha256": "acdcddd2184d8202c1f0ed7f1f8ea252fdbda5726e8ede0fd96b704bbe2b1a6f",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-win-setup.patch-from-2.1.0.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-Setup-2.2.0.exe"
+    }
+  },
+  "displayVersion": "2.2.0",
+  "date": "2026-11-25T20:33:58Z",
+  "installer": {
+    "fileName": "CV-Maker-Setup-2.2.0.exe",
+    "url": "https://github.com/departures-mil/cv-maker/releases/download/v2.2.0/CV-Maker-Setup-2.2.0.exe",
+    "size": 108439446,
+    "sha256": "b8d51429acef8316781947ef01833ea3f69b5d70a70767cc5611950effdb1071"
+  },
+  "fileName": "CV-Maker-Setup-2.2.0.exe",
+  "url": "https://github.com/departures-mil/cv-maker/releases/download/v2.2.0/CV-Maker-Setup-2.2.0.exe",
+  "size": 108439446,
+  "sha256": "b8d51429acef8316781947ef01833ea3f69b5d70a70767cc5611950effdb1071",
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/cv-maker",
+  "tag": "cv-maker-v2.2.0"
+}
