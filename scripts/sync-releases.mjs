@@ -191,19 +191,23 @@ export async function uploadAsset(release, name, filePath, token) {
   const baseUrl = release.upload_url.replace(/\{\?.*$/, '')
   const uploadUrl = `${baseUrl}?name=${encodeURIComponent(name)}`
   const blob = await openAsBlob(filePath)
-  const response = await fetch(uploadUrl, {
-    method: 'POST',
-    headers: {
-      ...apiHeaders(token),
-      'Content-Type': 'application/octet-stream',
-    },
-    body: blob,
-  })
-  if (!response.ok) {
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    const response = await fetch(uploadUrl, {
+      method: 'POST',
+      headers: {
+        ...apiHeaders(token),
+        'Content-Type': 'application/octet-stream',
+      },
+      body: blob,
+    })
+    if (response.ok) return response.json()
     const detail = (await response.text()).slice(0, 1000)
-    throw new Error(`Central asset upload failed for ${name} (${response.status}): ${detail}`)
+    if (response.status < 500 || attempt === 2) {
+      throw new Error(`Central asset upload failed for ${name} (${response.status}): ${detail}`)
+    }
+    await new Promise((resolve) => setTimeout(resolve, 500 * (2 ** attempt)))
   }
-  return response.json()
+  throw new Error(`Central asset upload failed for ${name} after retries`)
 }
 
 async function ensureCentralAssets(release, assets, manifestPath, tempDir, centralRepository, token) {

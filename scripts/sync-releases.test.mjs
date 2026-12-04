@@ -1,6 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { compareVersions, createCentralManifest, centralReleaseTag } from './sync-releases.mjs'
+import { mkdtemp, rm, writeFile } from 'node:fs/promises'
+import os from 'node:os'
+import path from 'node:path'
+import { compareVersions, createCentralManifest, centralReleaseTag, uploadAsset } from './sync-releases.mjs'
 
 test('central tags keep app version streams independent', () => {
   assert.equal(centralReleaseTag('falcon-ofis', '1.89.4'), 'falcon-ofis-v1.89.4')
@@ -64,4 +67,31 @@ test('central manifest rejects mismatched app IDs and invalid files', () => {
     centralTag: 'demo-app-v1.0.0',
     publishedAt: 'now',
   }), /filename/)
+})
+
+test('release asset uploads retry transient server errors', async () => {
+  const directory = await mkdtemp(path.join(os.tmpdir(), 'central-upload-test-'))
+  const filePath = path.join(directory, 'asset.bin')
+  const originalFetch = globalThis.fetch
+  let attempts = 0
+  try {
+    await writeFile(filePath, 'payload')
+    globalThis.fetch = async () => {
+      attempts += 1
+      return attempts === 1
+        ? new Response('temporary server error', { status: 500 })
+        : new Response(JSON.stringify({ name: 'asset.bin' }), { status: 201 })
+    }
+    const result = await uploadAsset(
+      { upload_url: 'https://uploads.github.com/repos/a/b/releases/1/assets{?name,label}' },
+      'asset.bin',
+      filePath,
+      'test-token',
+    )
+    assert.strictEqual(result.name, 'asset.bin')
+    assert.strictEqual(attempts, 2)
+  } finally {
+    globalThis.fetch = originalFetch
+    await rm(directory, { recursive: true, force: true })
+  }
 })
