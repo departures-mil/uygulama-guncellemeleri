@@ -28,6 +28,15 @@ export function normalizeGitHubAssetName(name) {
   return name.replace(/\s/g, '.')
 }
 
+export function feedDiffersOnlyByAssetUrls(existingFeed, desiredFeed) {
+  const normalize = (feed) => feed
+    .replace(/^(\s+- url: ).*$/gm, '$1<asset-url>')
+    .replace(/^(path: ).*$/gm, '$1<asset-url>')
+  const countUrls = (feed) => (feed.match(/^\s+- url: .*$/gm) || []).length === 1
+    && (feed.match(/^path: .*$/gm) || []).length === 1
+  return countUrls(existingFeed) && countUrls(desiredFeed) && normalize(existingFeed) === normalize(desiredFeed)
+}
+
 export function createElectronFeed({
   version,
   installerName,
@@ -148,7 +157,10 @@ async function main() {
     releaseDate,
     centralRepository: CENTRAL_REPOSITORY,
   })
-  if (existingFeedVersion === version && existingFeedText !== feed) {
+  const repairFeedUrls = existingFeedVersion === version
+    && existingFeedText !== feed
+    && feedDiffersOnlyByAssetUrls(existingFeedText, feed)
+  if (existingFeedVersion === version && existingFeedText !== feed && !repairFeedUrls) {
     throw new Error(`Feed already advertises ${version} with different metadata`)
   }
   const releaseAssets = new Map((release.assets || []).map((asset) => [asset.name, asset]))
@@ -166,15 +178,19 @@ async function main() {
     const fileDigest = `sha256:${await sha256File(filePath)}`
     if (existing && Number(existing.size) === fileSize && existing.digest === fileDigest) continue
     if (existing) {
-      if (!release.draft) throw new Error(`Published release asset '${name}' does not match the local file`)
+      if (!release.draft && !(name === 'latest.yml' && repairFeedUrls)) {
+        throw new Error(`Published release asset '${name}' does not match the local file`)
+      }
       await apiRequest(`/repos/${CENTRAL_REPOSITORY}/releases/assets/${existing.id}`, { token, method: 'DELETE' })
     }
-    if (!release.draft) throw new Error(`Published release is missing the expected asset '${name}'`)
+    if (!release.draft && !(name === 'latest.yml' && repairFeedUrls)) {
+      throw new Error(`Published release is missing the expected asset '${name}'`)
+    }
     await uploadAsset(release, name, filePath, token)
   }
 
   if (release.draft) await publishRelease(release, CENTRAL_REPOSITORY, token, true)
-  if (existingFeedVersion !== version) {
+  if (existingFeedVersion !== version || repairFeedUrls) {
     await writeCentralFile(`feeds/${APP_ID}/latest.yml`, feed, `Update ${APP_ID} feed to ${version}`, CENTRAL_REPOSITORY, token)
   }
   console.log(`${APP_ID}: published ${tag} with ${installerName} and release notes "${notes}"`)
