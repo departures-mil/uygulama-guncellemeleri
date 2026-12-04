@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "app": "falcon-ofis",
+  "version": "1.89.4",
+  "published": "2026-12-04T03:31:02.693Z",
+  "notes": {
+    "tr": "İndirme düzeltmeleri (çevrimdışı yapay zekâ paketleri): (1) İndirme artık donmaz — 20 sn veri gelmezse ya da hız uzun süre çok düşerse bağlantı kendini yeniler ve kaldığı yerden devam eder; internet kesilirse bağlanana kadar kendiliğinden dener. (2) «Durdur» her durumda anında çalışır. (3) Yarıda kalan büyük indirme (ör. 9 GB çeviri modeli) yeniden başlatılınca tam inmiş parçaları tekrar indirmez; kaldığı yerden sürer. (4) Hata olursa (doğrulama, sunucu) 6 kez kendi dener, olmazsa 2 dk sonra arka planda tekrar başlar. İlerleme satırında «yeniden bağlanıyor» notu görünür.",
+    "en": "Download fixes (offline AI packs): (1) Downloads no longer freeze — if no data arrives for 20 s, or the speed stays very low, the connection refreshes itself and resumes where it stopped; if the internet drops it keeps retrying until it is back. (2) «Stop» now works instantly in every state. (3) Restarting an interrupted large download (e.g. the 9 GB translation model) no longer re-downloads parts that were already complete. (4) On errors (verification, server) it retries 6 times by itself, then starts again in the background after 2 minutes. The progress line shows a «reconnecting» note.",
+    "ar": "إصلاحات التنزيل (حزم الذكاء الاصطناعي دون اتصال): (1) لم يعد التنزيل يتجمّد — إذا لم تصل بيانات لمدة 20 ثانية أو بقيت السرعة منخفضة جدًا تُجدَّد الوصلة تلقائيًا ويستأنف من حيث توقف؛ وإذا انقطع الإنترنت يواصل المحاولة حتى يعود. (2) زر «إيقاف» يعمل فورًا في كل الحالات. (3) عند إعادة تشغيل تنزيل كبير متوقف (مثل نموذج الترجمة 9 غيغابايت) لا تُنزَّل الأجزاء المكتملة مرة أخرى. (4) عند الأخطاء (التحقق، الخادم) يعيد المحاولة 6 مرات تلقائيًا ثم يبدأ في الخلفية بعد دقيقتين. يظهر في سطر التقدّم تنبيه «إعادة الاتصال»."
+  },
+  "minVersion": "1.0.0",
+  "assets": {
+    "win-app": {
+      "file": "FalconOfis-1.89.4-win-app.asar",
+      "size": 59225568,
+      "sha256": "dc56657ccefffb46c23c49141fa74d6dbf3de33411b71819af4c70dd04776f0a",
+      "patches": {
+        "1.89.3": {
+          "file": "FalconOfis-win-app.patch-from-1.89.3.bin",
+          "size": 21053,
+          "sha256": "f6d08a8867e24e7845797d4e26494ad84a59778888e3283038d9dce3549ac90e",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.89.4/FalconOfis-win-app.patch-from-1.89.3.bin"
+        },
+        "1.89.2": {
+          "file": "FalconOfis-win-app.patch-from-1.89.2.bin",
+          "size": 25028,
+          "sha256": "4311ec6a110bd44723c9f4e2d63c1c9534dc069f3289612e13a3e4813b404fe9",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.89.4/FalconOfis-win-app.patch-from-1.89.2.bin"
+        },
+        "1.89.1": {
+          "file": "FalconOfis-win-app.patch-from-1.89.1.bin",
+          "size": 34094,
+          "sha256": "4614654fe6e421894ee4013c2c98478e1ae73eec8d4524bbedfc1d6197a250b4",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.89.4/FalconOfis-win-app.patch-from-1.89.1.bin"
+        },
+        "1.89.0": {
+          "file": "FalconOfis-win-app.patch-from-1.89.0.bin",
+          "size": 40863,
+          "sha256": "ed47c8a80be75dbdaf779911986f574c3001fa6574c42afa1f3eded6f8cf882f",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.89.4/FalconOfis-win-app.patch-from-1.89.0.bin"
+        },
+        "1.88.0": {
+          "file": "FalconOfis-win-app.patch-from-1.88.0.bin",
+          "size": 51704,
+          "sha256": "c78469b38d02a3d5b915bdddc63fe421a2a456196fe57185570ba24370050fcc",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.89.4/FalconOfis-win-app.patch-from-1.88.0.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.89.4/FalconOfis-1.89.4-win-app.asar"
+    },
+    "win-setup": {
+      "file": "FalconOfis-1.89.4-win-setup.exe",
+      "size": 147544269,
+      "sha256": "ff8a6241ae1237fee7d2ed0e9a43496823d072811556ed8daf49f0d1b142b557",
+      "patches": {
+        "1.89.3": {
+          "file": "FalconOfis-win-setup.patch-from-1.89.3.bin",
+          "size": 12149611,
+          "sha256": "16b68cefd1305a987b8101fd5ca1c8fb5377fff33093c95896fcc80f42264697",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.89.4/FalconOfis-win-setup.patch-from-1.89.3.bin"
+        },
+        "1.89.2": {
+          "file": "FalconOfis-win-setup.patch-from-1.89.2.bin",
+          "size": 20226915,
+          "sha256": "ef213f969e70819ebfbf549bf9a07f5fbb2c421ea36c7f27b8c8b07ff6ff7991",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.89.4/FalconOfis-win-setup.patch-from-1.89.2.bin"
+        },
+        "1.89.1": {
+          "file": "FalconOfis-win-setup.patch-from-1.89.1.bin",
+          "size": 20337884,
+          "sha256": "a4a80daa7538a36a37d7f33f5ef9e890e7036c5e59d26075047bd59e874d8a12",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.89.4/FalconOfis-win-setup.patch-from-1.89.1.bin"
+        },
+        "1.89.0": {
+          "file": "FalconOfis-win-setup.patch-from-1.89.0.bin",
+          "size": 20356338,
+          "sha256": "513d4c07e7df198729cbca6f66a7c233caa95fbb4e6f82fefc2af2473b4e36f9",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.89.4/FalconOfis-win-setup.patch-from-1.89.0.bin"
+        },
+        "1.88.0": {
+          "file": "FalconOfis-win-setup.patch-from-1.88.0.bin",
+          "size": 20471665,
+          "sha256": "2ce42129551e60b183bc596581b9252ce6a10aea5e2f943c09e64b18e2cdf066",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.89.4/FalconOfis-win-setup.patch-from-1.88.0.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.89.4/FalconOfis-1.89.4-win-setup.exe"
+    }
+  },
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/falcon-ofis",
+  "tag": "falcon-ofis-v1.89.4"
+}
