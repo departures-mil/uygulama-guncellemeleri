@@ -1,9 +1,9 @@
 version: "1.0.1"
 files:
-  - url: "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/lokal-ai-v1.0.1/Lokal%20AI%20Setup%201.0.1.exe"
+  - url: "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/lokal-ai-v1.0.1/Lokal.AI.Setup.1.0.1.exe"
     sha512: "jk9zQmZhPngIV8GGsYpJ92jsyQB2O3RNSE6xeKs0pJmZ5v2AIL52Mrenh5otXpvt3CGsxBDYvDaPDcOnS3mWgw=="
     size: 165775644
-path: "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/lokal-ai-v1.0.1/Lokal%20AI%20Setup%201.0.1.exe"
+path: "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/lokal-ai-v1.0.1/Lokal.AI.Setup.1.0.1.exe"
 sha512: "jk9zQmZhPngIV8GGsYpJ92jsyQB2O3RNSE6xeKs0pJmZ5v2AIL52Mrenh5otXpvt3CGsxBDYvDaPDcOnS3mWgw=="
 releaseDate: "2026-12-04T03:27:35Z"
 releaseNotes: "deneme"
