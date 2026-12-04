@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "app": "atolye-cikis-raporu",
+  "version": "1.0.5",
+  "published": "2026-12-04T03:36:10.093Z",
+  "notes": {
+    "tr": "Çevrimdışı paketler (OCR, NLLB-200, TranslateGemma) artık bütün programlarda tek indirme: bir program bir paketi indirirken öbür programlar aynı dosyayı ikinci kez indirmez; Ayarlar'daki «Çevrimdışı yapay zekâ» kartında o indirmenin yüzdesi, inen/toplam MB, kalan MB, hız ve süresi «Başka programda iniyor» diye görünür. İndirme bitince bütün programlarda paket kendiliğinden «Kurulu» olur.",
+    "en": "Offline packs (OCR, NLLB-200, TranslateGemma) are now downloaded once for all programs: while one program downloads a pack, the others never download the same files again; their «Offline AI» card in Settings shows that download's percentage, downloaded/total MB, MB left, speed and time as «Downloading in another program». When it finishes, the pack shows as «Installed» in every program.",
+    "ar": "أصبحت الحزم دون اتصال (OCR وNLLB-200 وTranslateGemma) تُنزَّل مرة واحدة لجميع البرامج: عندما ينزّل برنامج حزمةً لا تنزّل البرامج الأخرى الملفات نفسها مرة ثانية، وتعرض بطاقة «الذكاء الاصطناعي دون اتصال» في الإعدادات نسبة ذلك التنزيل والميغابايتات المنزّلة/الإجمالية والمتبقية والسرعة والوقت تحت عنوان «يجري التنزيل في برنامج آخر». وعند الانتهاء تظهر الحزمة «مثبَّتة» في كل البرامج."
+  },
+  "minVersion": "1.0.0",
+  "assets": {
+    "win-app": {
+      "file": "AtolyeCikisRaporu-1.0.5-win-app.asar",
+      "size": 25030140,
+      "sha256": "e1f63d2100520732e00c492f77a2da0ca404eb3589b6cd5124127ad92cc5890b",
+      "patches": {
+        "1.0.4": {
+          "file": "AtolyeCikisRaporu-win-app.patch-from-1.0.4.bin",
+          "size": 13596,
+          "sha256": "d39312e2d3bdb3223c7887db06313efd88bdddeabd6d9f089f641d15ac41bd31",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/atolye-cikis-raporu-v1.0.5/AtolyeCikisRaporu-win-app.patch-from-1.0.4.bin"
+        },
+        "1.0.3": {
+          "file": "AtolyeCikisRaporu-win-app.patch-from-1.0.3.bin",
+          "size": 20807,
+          "sha256": "4c59ce15571cdedc9032b4a7881929754425e59a073d13f63c23b318a91bd000",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/atolye-cikis-raporu-v1.0.5/AtolyeCikisRaporu-win-app.patch-from-1.0.3.bin"
+        },
+        "1.0.2": {
+          "file": "AtolyeCikisRaporu-win-app.patch-from-1.0.2.bin",
+          "size": 61207,
+          "sha256": "17025130ef09855fb7203a6089219a807c817cf5601a29964f53f0a9eda404d3",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/atolye-cikis-raporu-v1.0.5/AtolyeCikisRaporu-win-app.patch-from-1.0.2.bin"
+        },
+        "1.0.1": {
+          "file": "AtolyeCikisRaporu-win-app.patch-from-1.0.1.bin",
+          "size": 83726,
+          "sha256": "4338dddbb31fad07c7e687acf9fd18f0b802c69e4dd4dd4f7f1e70e0c7f7fabf",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/atolye-cikis-raporu-v1.0.5/AtolyeCikisRaporu-win-app.patch-from-1.0.1.bin"
+        },
+        "1.0.0": {
+          "file": "AtolyeCikisRaporu-win-app.patch-from-1.0.0.bin",
+          "size": 86398,
+          "sha256": "f4949b1812b20d60739a968b30dbc67c5d1f1b53891d120f24a89f14bc2f8cc2",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/atolye-cikis-raporu-v1.0.5/AtolyeCikisRaporu-win-app.patch-from-1.0.0.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/atolye-cikis-raporu-v1.0.5/AtolyeCikisRaporu-1.0.5-win-app.asar"
+    },
+    "win-setup": {
+      "file": "AtolyeCikisRaporu-1.0.5-win-setup.exe",
+      "size": 85819666,
+      "sha256": "47549429de79065b2c5f8e7ab7539b39f88c9b5219ca118152e39b932c9c9bbb",
+      "patches": {
+        "1.0.4": {
+          "file": "AtolyeCikisRaporu-win-setup.patch-from-1.0.4.bin",
+          "size": 1211743,
+          "sha256": "b1e1d4c331780b2c19ff2d8825867c405e5a0e1329d3f0ff1f79e15ad7be8dd8",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/atolye-cikis-raporu-v1.0.5/AtolyeCikisRaporu-win-setup.patch-from-1.0.4.bin"
+        },
+        "1.0.3": {
+          "file": "AtolyeCikisRaporu-win-setup.patch-from-1.0.3.bin",
+          "size": 4075182,
+          "sha256": "d2a36cd43e85dff2acdeb502ebee75379eaab6887dfa64fcc609257e6cc74e24",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/atolye-cikis-raporu-v1.0.5/AtolyeCikisRaporu-win-setup.patch-from-1.0.3.bin"
+        },
+        "1.0.2": {
+          "file": "AtolyeCikisRaporu-win-setup.patch-from-1.0.2.bin",
+          "size": 4081566,
+          "sha256": "184197c2f49f57b7520b9b4a6d54c43bb0c591a4c7bf2844663785975c2b5066",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/atolye-cikis-raporu-v1.0.5/AtolyeCikisRaporu-win-setup.patch-from-1.0.2.bin"
+        },
+        "1.0.1": {
+          "file": "AtolyeCikisRaporu-win-setup.patch-from-1.0.1.bin",
+          "size": 4088867,
+          "sha256": "d409ecfc2fa1c9ac347ec344817b323f2025b1a643b0baaba04e428a6b6da5c3",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/atolye-cikis-raporu-v1.0.5/AtolyeCikisRaporu-win-setup.patch-from-1.0.1.bin"
+        },
+        "1.0.0": {
+          "file": "AtolyeCikisRaporu-win-setup.patch-from-1.0.0.bin",
+          "size": 4114237,
+          "sha256": "d03314b0d183d41d9f7d5945eed67fc3b675baabdbbbca4f4aa8e8cf89b07f04",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/atolye-cikis-raporu-v1.0.5/AtolyeCikisRaporu-win-setup.patch-from-1.0.0.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/atolye-cikis-raporu-v1.0.5/AtolyeCikisRaporu-1.0.5-win-setup.exe"
+    }
+  },
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/atolye-cikis-raporu",
+  "tag": "atolye-cikis-raporu-v1.0.5"
+}
