@@ -19,28 +19,33 @@
           "file": "CV-Maker-win-app.patch-from-2.1.3.bin",
           "size": 191571,
           "sha256": "18a257a7cf1421284a64b2139de8e06439aadb99701fe5a638387ad027ceb978",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-win-app.patch-from-2.1.3.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-win-app.patch-from-2.1.3.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-cv-maker/CV-Maker-win-app.patch-from-2.1.3.bin"
         },
         "2.1.2": {
           "file": "CV-Maker-win-app.patch-from-2.1.2.bin",
           "size": 191569,
           "sha256": "5f710c64dfdba5181c865f00c6852701812828b8d787f318b77dbfafe6f6f80d",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-win-app.patch-from-2.1.2.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-win-app.patch-from-2.1.2.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-cv-maker/CV-Maker-win-app.patch-from-2.1.2.bin"
         },
         "2.1.1": {
           "file": "CV-Maker-win-app.patch-from-2.1.1.bin",
           "size": 238809,
           "sha256": "12e5842c5008af61aa04dcb53f6815ebd588c0cb313a1ff4bdfafee6061992c9",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-win-app.patch-from-2.1.1.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-win-app.patch-from-2.1.1.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-cv-maker/CV-Maker-win-app.patch-from-2.1.1.bin"
         },
         "2.1.0": {
           "file": "CV-Maker-win-app.patch-from-2.1.0.bin",
           "size": 238812,
           "sha256": "82d68eda3c67b539985b9cd94e3539e924e08af93e80c9e607c859cb2ea245c4",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-win-app.patch-from-2.1.0.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-win-app.patch-from-2.1.0.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-cv-maker/CV-Maker-win-app.patch-from-2.1.0.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-2.2.0-win-app.asar"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/cv-maker-v2.2.0/CV-Maker-2.2.0-win-app.asar",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-cv-maker/CV-Maker-2.2.0-win-app.asar"
     },
     "win-setup": {
       "file": "CV-Maker-Setup-2.2.0.exe",
