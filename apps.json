@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "apps": [
+    { "id": "falcon-ofis", "sourceRepo": "departures-mil/falcon-ofis" },
+    { "id": "sinav-hazirlama", "sourceRepo": "departures-mil/sinav-hazirlama" },
+    { "id": "kalori-hesaplayici", "sourceRepo": "departures-mil/kalori-hesaplayici" },
+    { "id": "bereket-defter", "sourceRepo": "departures-mil/bereket-defter" },
+    { "id": "baski-hesabi", "sourceRepo": "departures-mil/baski-hesabi" },
+    { "id": "3d-maliyet-arsiv", "sourceRepo": "departures-mil/3d-maliyet-arsiv" },
+    { "id": "kitaplik", "sourceRepo": "departures-mil/kitaplik" },
+    { "id": "aile-ajandasi", "sourceRepo": "departures-mil/aile-ajandasi" },
+    { "id": "organizer", "sourceRepo": "departures-mil/organizer" },
+    { "id": "mahzen", "sourceRepo": "departures-mil/mahzen" },
+    { "id": "ing-mufredat", "sourceRepo": "departures-mil/ing-mufredat-guncelleme" },
+    { "id": "iha-mufredat", "sourceRepo": "departures-mil/iha-mufredat-kaynak" },
+    { "id": "atolye-cikis-raporu", "sourceRepo": "departures-mil/atolye-cikis-raporu" },
+    { "id": "levanten-arapca", "sourceRepo": "departures-mil/levanten-arapca" },
+    { "id": "kalite-teskilati", "sourceRepo": "departures-mil/kalite-teskilati" },
+    { "id": "merkezi-servis", "sourceRepo": "departures-mil/merkezi-servis" },
+    { "id": "pixhawk-log-analiz", "sourceRepo": "departures-mil/pixhawk-log-analiz" },
+    { "id": "desktop-duzen-sabitleyici", "sourceRepo": "departures-mil/DesktopDuzenSabitleyici" },
+    { "id": "comm-calc", "sourceRepo": "departures-mil/comm-calc" },
+    { "id": "cv-maker", "sourceRepo": "departures-mil/cv-maker" },
+    { "id": "tv-bakim", "sourceRepo": "departures-mil/duyurular" },
+    { "id": "ofis-gunlugu", "sourceRepo": "departures-mil/ofis-gunlugu-guncelleme" }
+  ],
+  "electronApps": [
+    { "id": "lokal-ai", "feed": "feeds/lokal-ai/latest.yml" }
+  ]
+}

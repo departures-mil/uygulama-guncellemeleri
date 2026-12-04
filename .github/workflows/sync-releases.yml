@@ -1,0 +1,29 @@
+name: Sync app releases to central store
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: central-release-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate updater and manifest tests
+        run: node --test scripts/sync-releases.test.mjs scripts/publish-electron-update.test.mjs
+      - name: Mirror latest app releases and feeds
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CENTRAL_REPOSITORY: ${{ github.repository }}
+        run: node scripts/sync-releases.mjs
