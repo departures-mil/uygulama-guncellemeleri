@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "app": "kalori-hesaplayici",
+  "version": "1.1.2",
+  "published": "2026-12-04T03:32:13.114Z",
+  "notes": {
+    "tr": "Güncellemeler ve çevrimdışı yemek modeli artık mobil veriyle de iniyor: Wi‑Fi yoksa mobil veri kullanılır.",
+    "en": "Updates and the offline food model now also download over mobile data: when there is no Wi‑Fi, mobile data is used.",
+    "ar": "أصبحت التحديثات ونموذج الأطعمة دون اتصال تُنزَّل أيضاً عبر بيانات الجوال: عند عدم توفر Wi‑Fi تُستخدم بيانات الجوال."
+  },
+  "minVersion": "1.0.0",
+  "assets": {
+    "android": {
+      "file": "KaloriHesaplayici-v1.1.2.apk",
+      "size": 111948086,
+      "sha256": "617eb4dcc31bfac7ac9db4287f4620924148e4216bd37da527fe45bc637f5ed3",
+      "patches": {
+        "1.1.1": {
+          "file": "KaloriHesaplayici-android.patch-from-1.1.1.bin",
+          "size": 11233270,
+          "sha256": "a5131d2de47216969322b9ce4f9fcad377ba64ecf2d83b523ac9778686d28d5e",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalori-hesaplayici-v1.1.2/KaloriHesaplayici-android.patch-from-1.1.1.bin"
+        },
+        "1.1.0": {
+          "file": "KaloriHesaplayici-android.patch-from-1.1.0.bin",
+          "size": 13751684,
+          "sha256": "7ed5b0c4efa0995be3e48d1301cbfc05447aaa59b6debf896c0393d82a62b5cd",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalori-hesaplayici-v1.1.2/KaloriHesaplayici-android.patch-from-1.1.0.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalori-hesaplayici-v1.1.2/KaloriHesaplayici-v1.1.2.apk"
+    }
+  },
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/kalori-hesaplayici",
+  "tag": "kalori-hesaplayici-v1.1.2"
+}
