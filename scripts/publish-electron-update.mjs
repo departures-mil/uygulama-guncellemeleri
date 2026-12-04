@@ -30,12 +30,12 @@ export function createElectronFeed({
   installerUrl,
   sha512,
   size,
-  blockMapSize,
   notes,
   releaseDate,
   centralRepository = CENTRAL_REPOSITORY,
 }) {
   if (!/^\d+\.\d+\.\d+$/.test(version)) throw new Error(`Invalid stable version: ${version}`)
+  if (!/^[A-Za-z0-9.-]+\/[A-Za-z0-9._-]+$/.test(centralRepository)) throw new Error('Invalid central repository')
   if (path.basename(installerName) !== installerName || !installerName.endsWith('.exe')) {
     throw new Error('Installer must be a named .exe file')
   }
@@ -55,9 +55,7 @@ export function createElectronFeed({
   if (Buffer.from(sha512, 'base64').length !== 64 || Buffer.from(sha512, 'base64').toString('base64') !== sha512) {
     throw new Error('Invalid installer SHA-512')
   }
-  if (!Number.isSafeInteger(size) || size <= 0 || !Number.isSafeInteger(blockMapSize) || blockMapSize <= 0) {
-    throw new Error('Invalid installer or blockmap size')
-  }
+  if (!Number.isSafeInteger(size) || size <= 0) throw new Error('Invalid installer size')
 
   const quote = (value) => JSON.stringify(String(value))
   return [
@@ -66,7 +64,6 @@ export function createElectronFeed({
     `  - url: ${quote(installerUrl)}`,
     `    sha512: ${quote(sha512)}`,
     `    size: ${size}`,
-    `    blockMapSize: ${blockMapSize}`,
     `path: ${quote(installerUrl)}`,
     `sha512: ${quote(sha512)}`,
     `releaseDate: ${quote(releaseDate)}`,
@@ -103,10 +100,14 @@ async function main() {
   const blockmapName = path.basename(blockmapPath)
   const installerSize = (await stat(installerPath)).size
   const blockMapSize = (await stat(blockmapPath)).size
+  if (!Number.isSafeInteger(blockMapSize) || blockMapSize <= 0) throw new Error('Blockmap must not be empty')
   const notes = args.get('notes')
   const installerUrl = `https://github.com/${CENTRAL_REPOSITORY}/releases/download/${tag}/${encodeURIComponent(installerName)}`
   const feedRoute = `/repos/${CENTRAL_REPOSITORY}/contents/feeds/${APP_ID}/latest.yml?ref=main`
   const existingFeedFile = await apiRequest(feedRoute, { token, allowNotFound: true })
+  if (existingFeedFile && (existingFeedFile.encoding !== 'base64' || typeof existingFeedFile.content !== 'string')) {
+    throw new Error('Current Lokal AI feed has an unsupported encoding')
+  }
   const existingFeedText = existingFeedFile
     ? Buffer.from(existingFeedFile.content, 'base64').toString('utf8')
     : null
@@ -139,7 +140,6 @@ async function main() {
     installerUrl,
     sha512: await sha512File(installerPath),
     size: installerSize,
-    blockMapSize,
     notes,
     releaseDate,
     centralRepository: CENTRAL_REPOSITORY,
