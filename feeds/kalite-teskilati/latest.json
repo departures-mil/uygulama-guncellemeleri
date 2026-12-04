@@ -19,16 +19,19 @@
           "file": "KaliteTeskilati-win-app.patch-from-1.0.1.bin",
           "size": 13709,
           "sha256": "e349f1c0594243c793204751628cea0a782fc9f72c2e9f0b18e110212944d392",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalite-teskilati-v1.0.2/KaliteTeskilati-win-app.patch-from-1.0.1.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalite-teskilati-v1.0.2/KaliteTeskilati-win-app.patch-from-1.0.1.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kalite-teskilati/KaliteTeskilati-win-app.patch-from-1.0.1.bin"
         },
         "1.0.0": {
           "file": "KaliteTeskilati-win-app.patch-from-1.0.0.bin",
           "size": 20747,
           "sha256": "7a31c60cb073e4c5176caae253eab3cd13d739e6843e02dd75b62d39c8e32341",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalite-teskilati-v1.0.2/KaliteTeskilati-win-app.patch-from-1.0.0.bin"
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalite-teskilati-v1.0.2/KaliteTeskilati-win-app.patch-from-1.0.0.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kalite-teskilati/KaliteTeskilati-win-app.patch-from-1.0.0.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalite-teskilati-v1.0.2/KaliteTeskilati-1.0.2-win-app.asar"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalite-teskilati-v1.0.2/KaliteTeskilati-1.0.2-win-app.asar",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kalite-teskilati/KaliteTeskilati-1.0.2-win-app.asar"
     },
     "win-setup": {
       "file": "KaliteTeskilati-1.0.2-win-setup.exe",
