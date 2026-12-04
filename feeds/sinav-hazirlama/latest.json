@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "app": "sinav-hazirlama",
+  "version": "1.11.4",
+  "published": "2026-12-04T03:31:40.785Z",
+  "notes": {
+    "tr": "Çevrimdışı paketler (OCR, NLLB-200, TranslateGemma) artık bütün programlarda tek indirme: bir program bir paketi indirirken öbür programlar aynı dosyayı ikinci kez indirmez; Ayarlar'daki «Çevrimdışı yapay zekâ» kartında o indirmenin yüzdesi, inen/toplam MB, kalan MB, hız ve süresi «Başka programda iniyor» diye görünür. İndirme bitince bütün programlarda paket kendiliğinden «Kurulu» olur.",
+    "en": "Offline packs (OCR, NLLB-200, TranslateGemma) are now downloaded once for all programs: while one program downloads a pack, the others never download the same files again; their «Offline AI» card in Settings shows that download's percentage, downloaded/total MB, MB left, speed and time as «Downloading in another program». When it finishes, the pack shows as «Installed» in every program.",
+    "ar": "أصبحت الحزم دون اتصال (OCR وNLLB-200 وTranslateGemma) تُنزَّل مرة واحدة لجميع البرامج: عندما ينزّل برنامج حزمةً لا تنزّل البرامج الأخرى الملفات نفسها مرة ثانية، وتعرض بطاقة «الذكاء الاصطناعي دون اتصال» في الإعدادات نسبة ذلك التنزيل والميغابايتات المنزّلة/الإجمالية والمتبقية والسرعة والوقت تحت عنوان «يجري التنزيل في برنامج آخر». وعند الانتهاء تظهر الحزمة «مثبَّتة» في كل البرامج."
+  },
+  "minVersion": "1.10.2",
+  "assets": {
+    "win-app": {
+      "file": "SinavHazirlama-1.11.4-win-app.asar",
+      "size": 45015006,
+      "sha256": "d3a88fb2b93a48f4aa88d91acad9c30b0a98f2fc497329cfd3e26511c4176565",
+      "patches": {
+        "1.11.3": {
+          "file": "SinavHazirlama-win-app.patch-from-1.11.3.bin",
+          "size": 17297,
+          "sha256": "8cb80f31355bb3c3e211896150b7acb3100621a14546a4e874439ba1520d8e7a",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.11.4/SinavHazirlama-win-app.patch-from-1.11.3.bin"
+        },
+        "1.11.2": {
+          "file": "SinavHazirlama-win-app.patch-from-1.11.2.bin",
+          "size": 24513,
+          "sha256": "5899c46fe27484f0786e063b61ad328e9669e943065590141aae5dfa66e80d6d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.11.4/SinavHazirlama-win-app.patch-from-1.11.2.bin"
+        },
+        "1.11.1": {
+          "file": "SinavHazirlama-win-app.patch-from-1.11.1.bin",
+          "size": 93521,
+          "sha256": "a3acb67446ead6314982365b753927ad0624664996099207e0dc52d9c86cd7e7",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.11.4/SinavHazirlama-win-app.patch-from-1.11.1.bin"
+        },
+        "1.11.0": {
+          "file": "SinavHazirlama-win-app.patch-from-1.11.0.bin",
+          "size": 102809,
+          "sha256": "30985c150c7a797fc5f385aae68d033c72ff4bb0f146227297712cfe21588dd0",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.11.4/SinavHazirlama-win-app.patch-from-1.11.0.bin"
+        },
+        "1.10.4": {
+          "file": "SinavHazirlama-win-app.patch-from-1.10.4.bin",
+          "size": 125040,
+          "sha256": "27809bc5480ce81fdc6d26118be40e22703576df6656d721d33afce23fa28795",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.11.4/SinavHazirlama-win-app.patch-from-1.10.4.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.11.4/SinavHazirlama-1.11.4-win-app.asar"
+    },
+    "win-setup": {
+      "file": "SinavHazirlama-1.11.4-win-setup.exe",
+      "size": 107367151,
+      "sha256": "8d551b40919018830cd593c5aedb99fee1aa6ea04e53340d275b6dc5622e792d",
+      "patches": {
+        "1.11.3": {
+          "file": "SinavHazirlama-win-setup.patch-from-1.11.3.bin",
+          "size": 8985021,
+          "sha256": "7e51c84feb2994973c7a98c3517f31089de6d6bd7f6884ecc4b8ea16a97254e7",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.11.4/SinavHazirlama-win-setup.patch-from-1.11.3.bin"
+        },
+        "1.11.2": {
+          "file": "SinavHazirlama-win-setup.patch-from-1.11.2.bin",
+          "size": 12254536,
+          "sha256": "b171e298b2b97925403a4823ea07c202c8255e98e7b92c19e2ffd93cc29f875e",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.11.4/SinavHazirlama-win-setup.patch-from-1.11.2.bin"
+        },
+        "1.11.1": {
+          "file": "SinavHazirlama-win-setup.patch-from-1.11.1.bin",
+          "size": 12671715,
+          "sha256": "97c99191dc6d14860f9fcb35e1c1487132d107cf6803598b9a9f97b4c3588a3f",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.11.4/SinavHazirlama-win-setup.patch-from-1.11.1.bin"
+        },
+        "1.11.0": {
+          "file": "SinavHazirlama-win-setup.patch-from-1.11.0.bin",
+          "size": 12727818,
+          "sha256": "02a636870b18d02106c156149a8e454aa7fdf0210a47b909e450942757e9dad4",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.11.4/SinavHazirlama-win-setup.patch-from-1.11.0.bin"
+        },
+        "1.10.4": {
+          "file": "SinavHazirlama-win-setup.patch-from-1.10.4.bin",
+          "size": 12492143,
+          "sha256": "53b3a74e493a2b65508d5c5a35e2d6ca94df3304795d7d75110c786f9625146d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.11.4/SinavHazirlama-win-setup.patch-from-1.10.4.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.11.4/SinavHazirlama-1.11.4-win-setup.exe"
+    }
+  },
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/sinav-hazirlama",
+  "tag": "sinav-hazirlama-v1.11.4"
+}
