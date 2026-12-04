@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "app": "3d-maliyet-arsiv",
+  "version": "1.1.0",
+  "published": "2026-12-04T03:33:06.420Z",
+  "notes": {
+    "tr": "- Ürün / parça adı artık çok satırlı: Shift+Enter yeni satır açar, Enter bir sonraki alana geçer, kutu yazıya göre büyür (Hesapla ekranı ve proje satırları).\n- Satırlar arşiv listesinde, galeride, tekliflerde ve proje dökümünde (yazdır / PDF) korunuyor.",
+    "en": "- Product / part names can now span several lines: Shift+Enter starts a new line, Enter moves to the next field, and the box grows with the text (Calculate screen and project rows).\n- Line breaks are kept in the archive list, gallery, quotes and project reports (print / PDF).",
+    "ar": "- يمكن الآن كتابة اسم المنتج / القطعة على عدة أسطر: Shift+Enter يبدأ سطراً جديداً، وEnter ينتقل إلى الحقل التالي، ويتمدد المربع مع النص (شاشة الحساب وأسطر المشروع).\n- تُحفظ الأسطر في قائمة الأرشيف والمعرض وعروض الأسعار وتقارير المشاريع (طباعة / PDF)."
+  },
+  "minVersion": "1.0.0",
+  "assets": {
+    "win-app": {
+      "file": "MaliyetArsiv3D-1.1.0-win-app.zip",
+      "size": 708659,
+      "sha256": "1306979eedb959e8cafb8a7cdb9849703c8c9c6c03bc7f094e168e2c3ef6a66a",
+      "patches": {
+        "1.0.5": {
+          "file": "MaliyetArsiv3D-win-app.patch-from-1.0.5.bin",
+          "size": 165728,
+          "sha256": "8e519815313b976a2a133f4056caf2b05839c0b6a5dbb33b14bc0e774d2d5bc6",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/3d-maliyet-arsiv-v1.1.0/MaliyetArsiv3D-win-app.patch-from-1.0.5.bin"
+        },
+        "1.0.4": {
+          "file": "MaliyetArsiv3D-win-app.patch-from-1.0.4.bin",
+          "size": 181074,
+          "sha256": "6244660c7edbee88d0870355ea874b80550d734fab9122a156d8321771c47368",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/3d-maliyet-arsiv-v1.1.0/MaliyetArsiv3D-win-app.patch-from-1.0.4.bin"
+        },
+        "1.0.3": {
+          "file": "MaliyetArsiv3D-win-app.patch-from-1.0.3.bin",
+          "size": 184998,
+          "sha256": "96118036b118bce730a2fcadab2efff8c22cb9673f8642e75ca818ac522ac377",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/3d-maliyet-arsiv-v1.1.0/MaliyetArsiv3D-win-app.patch-from-1.0.3.bin"
+        },
+        "1.0.2": {
+          "file": "MaliyetArsiv3D-win-app.patch-from-1.0.2.bin",
+          "size": 184998,
+          "sha256": "c8c1f2162d982c0b37869da7b599f16a81447657cdafa2a004b836394b4ffc9d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/3d-maliyet-arsiv-v1.1.0/MaliyetArsiv3D-win-app.patch-from-1.0.2.bin"
+        },
+        "1.0.1": {
+          "file": "MaliyetArsiv3D-win-app.patch-from-1.0.1.bin",
+          "size": 184998,
+          "sha256": "d8faa2100eef71a8c579f653acbf05fd9a52b8c948f684ac995888b37aef1c77",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/3d-maliyet-arsiv-v1.1.0/MaliyetArsiv3D-win-app.patch-from-1.0.1.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/3d-maliyet-arsiv-v1.1.0/MaliyetArsiv3D-1.1.0-win-app.zip"
+    },
+    "win-setup": {
+      "file": "MaliyetArsiv3D-Setup-1.1.0.exe",
+      "size": 2923376,
+      "sha256": "d131f8af4898316c6fe5c3ef686a4bff46dd0ad3510bb639106116b1673becc9",
+      "patches": {},
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/3d-maliyet-arsiv-v1.1.0/MaliyetArsiv3D-Setup-1.1.0.exe"
+    }
+  },
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/3d-maliyet-arsiv",
+  "tag": "3d-maliyet-arsiv-v1.1.0"
+}
