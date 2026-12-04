@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "app": "iha-mufredat",
+  "version": "3.5.2",
+  "published": "2026-12-04T03:43:23.271Z",
+  "notes": {
+    "tr": "• Çevrimdışı paketler (OCR, NLLB-200, TranslateGemma) artık bütün programlarda tek indirme: bir program bir paketi indirirken öbür programlar aynı dosyayı ikinci kez indirmez; Ayarlar'daki «Çevrimdışı yapay zekâ» kartında o indirmenin yüzdesi, inen/toplam MB, kalan MB, hız ve süresi «Başka programda iniyor» diye görünür. İndirme bitince bütün programlarda paket kendiliğinden «Kurulu» olur.",
+    "en": "• Offline packs (OCR, NLLB-200, TranslateGemma) are now downloaded once for all programs: while one program downloads a pack, the others never download the same files again; their «Offline AI» card in Settings shows that download's percentage, downloaded/total MB, MB left, speed and time as «Downloading in another program». When it finishes, the pack shows as «Installed» in every program.",
+    "ar": "• أصبحت الحزم دون اتصال (OCR وNLLB-200 وTranslateGemma) تُنزَّل مرة واحدة لجميع البرامج: عندما ينزّل برنامج حزمةً لا تنزّل البرامج الأخرى الملفات نفسها مرة ثانية، وتعرض بطاقة «الذكاء الاصطناعي دون اتصال» في الإعدادات نسبة ذلك التنزيل والميغابايتات المنزّلة/الإجمالية والمتبقية والسرعة والوقت تحت عنوان «يجري التنزيل في برنامج آخر». وعند الانتهاء تظهر الحزمة «مثبَّتة» في كل البرامج."
+  },
+  "minVersion": "3.4.4",
+  "assets": {
+    "win-app": {
+      "file": "IhaMufredat-3.5.2-win-app.asar",
+      "size": 5122642,
+      "sha256": "98d5365363440e02f994bb25030c45e9901654be6ac4236769cef226d88fe5e9",
+      "patches": {
+        "3.5.1": {
+          "file": "IhaMufredat-win-app.patch-from-3.5.1.bin",
+          "size": 16151,
+          "sha256": "23147eac8837f2cc43fdb25cd9e07b386226cf9a9cae94effe9b0cb54add2370",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.2/IhaMufredat-win-app.patch-from-3.5.1.bin"
+        },
+        "3.5.0": {
+          "file": "IhaMufredat-win-app.patch-from-3.5.0.bin",
+          "size": 24148,
+          "sha256": "f5719c416d3e0224131c938fabb50d2561da7cd7f433b861756cc7d949578e89",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.2/IhaMufredat-win-app.patch-from-3.5.0.bin"
+        },
+        "3.4.5": {
+          "file": "IhaMufredat-win-app.patch-from-3.4.5.bin",
+          "size": 44354,
+          "sha256": "86594dfd2722e49499ec71d4685c934c2e7a9fa74bb95f1193752e6bffc2a968",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.2/IhaMufredat-win-app.patch-from-3.4.5.bin"
+        },
+        "3.4.4": {
+          "file": "IhaMufredat-win-app.patch-from-3.4.4.bin",
+          "size": 89948,
+          "sha256": "fb12bf8c0dd323e8f886f1a85d627cbc9edb89e06b17e552c6f219e4d7266336",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.2/IhaMufredat-win-app.patch-from-3.4.4.bin"
+        },
+        "3.4.3": {
+          "file": "IhaMufredat-win-app.patch-from-3.4.3.bin",
+          "size": 90354,
+          "sha256": "a69e17d7bceca5bb470d474f56d7ab8b10826a3acee4a0f275bd09f50075b527",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.2/IhaMufredat-win-app.patch-from-3.4.3.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.2/IhaMufredat-3.5.2-win-app.asar"
+    },
+    "win-setup": {
+      "file": "IhaMufredat-3.5.2-win-setup.exe",
+      "size": 123010119,
+      "sha256": "cb594ebae4fd0ac9c5c121e4a533e1435a7aef899780eabeb0272d812f4815bd",
+      "patches": {
+        "3.5.1": {
+          "file": "IhaMufredat-win-setup.patch-from-3.5.1.bin",
+          "size": 1639164,
+          "sha256": "935eb43b14ed49ae6bac5e41e4e15dfbf1ad44f960dc44171564a1d7f4c54d46",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.2/IhaMufredat-win-setup.patch-from-3.5.1.bin"
+        },
+        "3.5.0": {
+          "file": "IhaMufredat-win-setup.patch-from-3.5.0.bin",
+          "size": 1705664,
+          "sha256": "f0e9e096ab8445e5a59aefe459874869606aeea5dc703c260169f8e656423bd4",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.2/IhaMufredat-win-setup.patch-from-3.5.0.bin"
+        },
+        "3.4.5": {
+          "file": "IhaMufredat-win-setup.patch-from-3.4.5.bin",
+          "size": 2564701,
+          "sha256": "92fc04ef370d005dbbf60b2ffd54e8ab4808fcfcd757d8ebd0afa843694f27e5",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.2/IhaMufredat-win-setup.patch-from-3.4.5.bin"
+        },
+        "3.4.4": {
+          "file": "IhaMufredat-win-setup.patch-from-3.4.4.bin",
+          "size": 2587989,
+          "sha256": "5fbbf27da57d362f299d91c74b2c36a660e4dc4055e184cdcf4f243ed6319142",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.2/IhaMufredat-win-setup.patch-from-3.4.4.bin"
+        },
+        "3.4.3": {
+          "file": "IhaMufredat-win-setup.patch-from-3.4.3.bin",
+          "size": 2536690,
+          "sha256": "05e23957f8510e24026f8c2a72b45f75af6769e6074302f47ede6c29311b3969",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.2/IhaMufredat-win-setup.patch-from-3.4.3.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.2/IhaMufredat-3.5.2-win-setup.exe"
+    }
+  },
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/iha-mufredat-kaynak",
+  "tag": "iha-mufredat-v3.5.2"
+}
