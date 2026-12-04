@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "app": "kalite-teskilati",
+  "version": "1.0.2",
+  "published": "2026-12-04T03:37:02.887Z",
+  "notes": {
+    "tr": "Çevrimdışı paketler (OCR, NLLB-200, TranslateGemma) artık bütün programlarda tek indirme: bir program bir paketi indirirken öbür programlar aynı dosyayı ikinci kez indirmez; Ayarlar'daki «Çevrimdışı yapay zekâ» kartında o indirmenin yüzdesi, inen/toplam MB, kalan MB, hız ve süresi «Başka programda iniyor» diye görünür. İndirme bitince bütün programlarda paket kendiliğinden «Kurulu» olur.",
+    "en": "Offline packs (OCR, NLLB-200, TranslateGemma) are now downloaded once for all programs: while one program downloads a pack, the others never download the same files again; their «Offline AI» card in Settings shows that download's percentage, downloaded/total MB, MB left, speed and time as «Downloading in another program». When it finishes, the pack shows as «Installed» in every program.",
+    "ar": "أصبحت الحزم دون اتصال (OCR وNLLB-200 وTranslateGemma) تُنزَّل مرة واحدة لجميع البرامج: عندما ينزّل برنامج حزمةً لا تنزّل البرامج الأخرى الملفات نفسها مرة ثانية، وتعرض بطاقة «الذكاء الاصطناعي دون اتصال» في الإعدادات نسبة ذلك التنزيل والميغابايتات المنزّلة/الإجمالية والمتبقية والسرعة والوقت تحت عنوان «يجري التنزيل في برنامج آخر». وعند الانتهاء تظهر الحزمة «مثبَّتة» في كل البرامج."
+  },
+  "minVersion": "1.0.0",
+  "assets": {
+    "win-app": {
+      "file": "KaliteTeskilati-1.0.2-win-app.asar",
+      "size": 1053007,
+      "sha256": "55252c6553e06cf6beb4b15e9c6bf45eebe0d5a089c587db4c6f31f71d89f4ab",
+      "patches": {
+        "1.0.1": {
+          "file": "KaliteTeskilati-win-app.patch-from-1.0.1.bin",
+          "size": 13709,
+          "sha256": "e349f1c0594243c793204751628cea0a782fc9f72c2e9f0b18e110212944d392",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalite-teskilati-v1.0.2/KaliteTeskilati-win-app.patch-from-1.0.1.bin"
+        },
+        "1.0.0": {
+          "file": "KaliteTeskilati-win-app.patch-from-1.0.0.bin",
+          "size": 20747,
+          "sha256": "7a31c60cb073e4c5176caae253eab3cd13d739e6843e02dd75b62d39c8e32341",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalite-teskilati-v1.0.2/KaliteTeskilati-win-app.patch-from-1.0.0.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalite-teskilati-v1.0.2/KaliteTeskilati-1.0.2-win-app.asar"
+    },
+    "win-setup": {
+      "file": "KaliteTeskilati-1.0.2-win-setup.exe",
+      "size": 82317672,
+      "sha256": "c4864d19d7eab67fbc7e66582b62ce7058ab09c4f25c13e2f042efbb0aebbe1f",
+      "patches": {
+        "1.0.1": {
+          "file": "KaliteTeskilati-win-setup.patch-from-1.0.1.bin",
+          "size": 472872,
+          "sha256": "5a1c8740ab61d1e148b36453a5e6976c308b6f00a7e2c592ebecf4f3256a4cbe",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalite-teskilati-v1.0.2/KaliteTeskilati-win-setup.patch-from-1.0.1.bin"
+        },
+        "1.0.0": {
+          "file": "KaliteTeskilati-win-setup.patch-from-1.0.0.bin",
+          "size": 535751,
+          "sha256": "bd9f55d5f8a732807a8885a89a6c570f84b8550cb37bf10c9a6b69c1071e0633",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalite-teskilati-v1.0.2/KaliteTeskilati-win-setup.patch-from-1.0.0.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalite-teskilati-v1.0.2/KaliteTeskilati-1.0.2-win-setup.exe"
+    }
+  },
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/kalite-teskilati",
+  "tag": "kalite-teskilati-v1.0.2"
+}
