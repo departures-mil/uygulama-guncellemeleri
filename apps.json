@@ -17,7 +17,7 @@
     { "id": "levanten-arapca", "sourceRepo": "departures-mil/levanten-arapca" },
     { "id": "kalite-teskilati", "sourceRepo": "departures-mil/kalite-teskilati" },
     { "id": "merkezi-servis", "sourceRepo": "departures-mil/merkezi-servis" },
-    { "id": "pixhawk-log-analiz", "sourceRepo": "departures-mil/pixhawk-log-analiz" },
+    { "id": "pixhawk-log-analiz", "sourceRepo": "departures-mil/pixhawk-log-analiz", "browserMirror": false },
     { "id": "desktop-duzen-sabitleyici", "sourceRepo": "departures-mil/DesktopDuzenSabitleyici" },
     { "id": "comm-calc", "sourceRepo": "departures-mil/comm-calc" },
     { "id": "cv-maker", "sourceRepo": "departures-mil/cv-maker" },

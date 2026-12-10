@@ -84,6 +84,23 @@ test('existing feeds are backfilled unless both main and mobile manifests advert
   assert.equal(browserFeedNeedsSync(feed, feed), false)
 })
 
+test('a desktop release can opt out of the browser mirror and keep full and patch URLs', () => {
+  const appId = 'pixhawk-log-analiz'
+  const centralRepository = 'departures-mil/uygulama-guncellemeleri'
+  const centralTag = centralReleaseTag(appId, '1.1.30')
+  const patch = { file: 'patch.bin', size: 2, sha256: 'b'.repeat(64) }
+  const asset = { file: 'app.zip', size: 20, sha256: 'a'.repeat(64), patches: { '1.1.29': patch } }
+  const central = createCentralManifest({
+    schema: 1, app: appId, version: '1.1.30', assets: { 'win-app': asset },
+  }, { appId, centralRepository, centralTag, browserMirror: false })
+  const mirrored = central.assets['win-app']
+  const base = `https://github.com/${centralRepository}/releases/download/${centralTag}`
+  assert.equal(mirrored.url, `${base}/app.zip`)
+  assert.equal(mirrored.corsUrl, undefined)
+  assert.equal(mirrored.patches['1.1.29'].url, `${base}/patch.bin`)
+  assert.equal(mirrored.patches['1.1.29'].corsUrl, undefined)
+})
+
 test('browser payload branch is replaced with hash-checked files and latest manifest', async () => {
   const directory = await mkdtemp(path.join(os.tmpdir(), 'central-mobile-test-'))
   const latestPath = path.join(directory, 'latest.json')

@@ -46,7 +46,7 @@ export function centralReleaseTag(appId, version) {
   return `${appId}-v${version.replace(/^v/, '')}`
 }
 
-export function createCentralManifest(manifest, { appId, centralRepository, sourceRepository, centralTag, publishedAt }) {
+export function createCentralManifest(manifest, { appId, centralRepository, sourceRepository, centralTag, publishedAt, browserMirror = true }) {
   assertAppId(appId)
   if (!manifest || manifest.schema !== 1 || manifest.app !== appId) {
     throw new Error(`Manifest app/schema mismatch for ${appId}`)
@@ -59,13 +59,14 @@ export function createCentralManifest(manifest, { appId, centralRepository, sour
   const browserAssetUrl = (file) => `https://raw.githubusercontent.com/${centralRepository}/mobile-${appId}/${encodeURIComponent(file)}`
 
   for (const [channel, asset] of Object.entries(result.assets || {})) {
+    const mirrorChannel = browserMirror && (channel === 'win-app' || channel === 'android')
     assertAsset(asset, `${appId}/${channel}`)
     asset.url = assetUrl(asset.file)
-    if (channel === 'win-app' || channel === 'android') asset.corsUrl = browserAssetUrl(asset.file)
+    if (mirrorChannel) asset.corsUrl = browserAssetUrl(asset.file)
     for (const [baseVersion, patch] of Object.entries(asset.patches || {})) {
       assertAsset(patch, `${appId}/${channel}/${baseVersion}`)
       patch.url = assetUrl(patch.file)
-      if (channel === 'win-app' || channel === 'android') patch.corsUrl = browserAssetUrl(patch.file)
+      if (mirrorChannel) patch.corsUrl = browserAssetUrl(patch.file)
     }
   }
 
@@ -392,11 +393,11 @@ export async function syncApp(app, { centralRepository, token, dryRun = false, l
     return { appId: app.id, status: 'current', version: currentFeed.version }
   }
 
+  const browserMirror = app.browserMirror !== false
   const backfillMobile = versionOrder === 0
   if (backfillMobile) {
-    const mobileFeed = await getMobileBranchManifest(app.id, centralRepository, token)
-    if (!browserFeedNeedsSync(currentFeed, mobileFeed)) {
-      log(`${app.id}: central feed and mobile branch already at ${currentFeed.version}`)
+    if (!browserMirror || !browserFeedNeedsSync(currentFeed, await getMobileBranchManifest(app.id, centralRepository, token))) {
+      log(`${app.id}: central feed current (${currentFeed.version})`)
       return { appId: app.id, status: 'current', version: currentFeed.version }
     }
   }
@@ -410,6 +411,7 @@ export async function syncApp(app, { centralRepository, token, dryRun = false, l
     sourceRepository: app.sourceRepo,
     centralTag,
     publishedAt: backfillMobile ? (currentFeed.published || new Date().toISOString()) : new Date().toISOString(),
+    browserMirror,
   })
   const assets = collectManifestAssets(manifest, sourceRelease)
   log(`${app.id}: ${sourceRelease.tag_name} -> ${centralTag}; channels=${Object.keys(manifest.assets).join(',')}; assets=${assets.length}`)
@@ -470,13 +472,15 @@ export async function syncApp(app, { centralRepository, token, dryRun = false, l
     }
     await ensureCentralAssets(centralRelease, assets, centralManifestPath, temporaryDirectory, centralRepository, token)
     await publishRelease(centralRelease, centralRepository, token)
-    await publishBrowserAssets({
-      appId: app.id,
-      centralRepository,
-      token,
-      manifestPath: centralManifestPath,
-      assets: browserAssets,
-    })
+    if (browserMirror) {
+      await publishBrowserAssets({
+        appId: app.id,
+        centralRepository,
+        token,
+        manifestPath: centralManifestPath,
+        assets: browserAssets,
+      })
+    }
     await writeFeed(centralManifest, app.id, centralRepository, token)
     return { appId: app.id, status: 'published', version: manifest.version, tag: centralTag }
   } finally {
