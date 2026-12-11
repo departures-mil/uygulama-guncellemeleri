@@ -1,118 +1,118 @@
 {
   "schema": 1,
   "app": "ofis-gunlugu",
-  "version": "1.0.46",
-  "published": "2026-12-10T22:37:21.041Z",
+  "version": "1.0.47",
+  "published": "2026-12-11T05:42:29.002Z",
   "notes": {
-    "tr": "?st ?ubuktaki G?ncelle d??mesi yeni s?r?m? kontrol eder ve tek t?klamayla indirmeyi ba?lat?r.",
-    "en": "The Update button checks for a new version and starts downloading it in one click.",
-    "ar": "????? ?? ??????? ?? ???? ????? ???? ????? ?????? ????? ?????."
+    "tr": "Masa?st?, Falcon Ofis ile ayn? ?evrimd??? OCR ve ?eviri paketlerini kullan?r. Kurulu paketler yeniden indirilmez.",
+    "en": "The desktop app shares its offline OCR and translation packs with Falcon Ofis and reuses installed packs.",
+    "ar": "????? ????? ??? ?????? ?? Falcon Ofis ?? ??? ??????? ???????? ??? ????? ????? ??????? ????? ???????."
   },
   "minVersion": "1.0.0",
   "assets": {
     "win-app": {
-      "file": "OfisGunlugu-1.0.46-win-app.zip",
-      "size": 12838996,
-      "sha256": "8dca74cd621f49b2189ef6e99b83135a7c40335140cfec74170739461e783e09",
+      "file": "OfisGunlugu-1.0.47-win-app.zip",
+      "size": 12846100,
+      "sha256": "3f8ddbc516453811607e840883d9b41951db6eace37560759a8ddc47cd564e14",
       "patches": {
+        "1.0.46": {
+          "file": "OfisGunlugu-win-app.patch-from-1.0.46.bin",
+          "size": 441216,
+          "sha256": "d143ae993993e0883aa67b1e8019ca91f4affe6a44d8d812d3c35d4511756311",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.47/OfisGunlugu-win-app.patch-from-1.0.46.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ofis-gunlugu/OfisGunlugu-win-app.patch-from-1.0.46.bin"
+        },
         "1.0.44": {
           "file": "OfisGunlugu-win-app.patch-from-1.0.44.bin",
-          "size": 3696386,
-          "sha256": "7b25fabf2e6f19297b09e65317aae35fe90ef826f7aadb7204b9b5a9293d41aa",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.46/OfisGunlugu-win-app.patch-from-1.0.44.bin",
+          "size": 3703341,
+          "sha256": "87d7b6bb53c83ecc6adbad83f47d7e9afa7c43a1d397c1447478b92ab5cd78ad",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.47/OfisGunlugu-win-app.patch-from-1.0.44.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ofis-gunlugu/OfisGunlugu-win-app.patch-from-1.0.44.bin"
         },
         "1.0.43": {
           "file": "OfisGunlugu-win-app.patch-from-1.0.43.bin",
-          "size": 3696386,
-          "sha256": "cc2ae8e957a2a9fa41808dd3d0953aee3b40867e92053d1c0664e41e09da96e2",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.46/OfisGunlugu-win-app.patch-from-1.0.43.bin",
+          "size": 3703341,
+          "sha256": "910e56f7a74173b38e51d0b0acc2ae076a479bb06ccab7554da498ddfeaecd69",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.47/OfisGunlugu-win-app.patch-from-1.0.43.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ofis-gunlugu/OfisGunlugu-win-app.patch-from-1.0.43.bin"
         },
         "1.0.42": {
           "file": "OfisGunlugu-win-app.patch-from-1.0.42.bin",
-          "size": 3696386,
-          "sha256": "9c6e28ef4483efabe4a4715602d5b80c7ecde2c888d22534e3d4c50731b37d8b",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.46/OfisGunlugu-win-app.patch-from-1.0.42.bin",
+          "size": 3703341,
+          "sha256": "69f375fa819b3d0205a0c0198a430283c38f56186b4a82affd90754100912db7",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.47/OfisGunlugu-win-app.patch-from-1.0.42.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ofis-gunlugu/OfisGunlugu-win-app.patch-from-1.0.42.bin"
         },
         "1.0.41": {
           "file": "OfisGunlugu-win-app.patch-from-1.0.41.bin",
-          "size": 3696386,
-          "sha256": "65bcbe5778a89520cd8934ce6babcb30d07c1860e8a0977e5b01ed5a4b59ec8a",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.46/OfisGunlugu-win-app.patch-from-1.0.41.bin",
+          "size": 3703341,
+          "sha256": "c9bb3a501eb667e23d4ec1262b4da6f2a0a389140ca3a7d8810a2744b784a02e",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.47/OfisGunlugu-win-app.patch-from-1.0.41.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ofis-gunlugu/OfisGunlugu-win-app.patch-from-1.0.41.bin"
-        },
-        "1.0.40": {
-          "file": "OfisGunlugu-win-app.patch-from-1.0.40.bin",
-          "size": 3696385,
-          "sha256": "ce64723926b824d016abfc1c8bb6bb636bc56f76fe70be70a39a0dfa0aeeb6b5",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.46/OfisGunlugu-win-app.patch-from-1.0.40.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ofis-gunlugu/OfisGunlugu-win-app.patch-from-1.0.40.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.46/OfisGunlugu-1.0.46-win-app.zip",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ofis-gunlugu/OfisGunlugu-1.0.46-win-app.zip"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.47/OfisGunlugu-1.0.47-win-app.zip",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ofis-gunlugu/OfisGunlugu-1.0.47-win-app.zip"
     },
     "win-setup": {
-      "file": "OfisGunlugu-1.0.46-win-setup.exe",
-      "size": 129537446,
-      "sha256": "5aa1e6bd1ff1abaab7c5c4da8427df63fecdfc904a81bdfde3d2e69df9e47524",
+      "file": "OfisGunlugu-1.0.47-win-setup.exe",
+      "size": 129631306,
+      "sha256": "c6ebf28aca27a851b868f71637cc96e50ed114503066b43f8203527580294a47",
       "patches": {},
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.46/OfisGunlugu-1.0.46-win-setup.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.47/OfisGunlugu-1.0.47-win-setup.exe"
     },
     "android": {
-      "file": "OfisGunlugu-1.0.46-android.apk",
-      "size": 18614236,
-      "sha256": "127c8b9fd70fd2909252051ecbdba0e86323f66c98fd2247be542e041514c8f8",
+      "file": "OfisGunlugu-1.0.47-android.apk",
+      "size": 18614235,
+      "sha256": "1242b211c04b4fb74db244156bef6b684a1fa601f440e9c628ee5845a636feea",
       "patches": {
+        "1.0.46": {
+          "file": "OfisGunlugu-android.patch-from-1.0.46.bin",
+          "size": 698087,
+          "sha256": "d8ce8d1979baf899c173243045777a1341d4349cdf3bed0135f753a856589110",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.47/OfisGunlugu-android.patch-from-1.0.46.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ofis-gunlugu/OfisGunlugu-android.patch-from-1.0.46.bin"
+        },
         "1.0.44": {
           "file": "OfisGunlugu-android.patch-from-1.0.44.bin",
-          "size": 6239586,
-          "sha256": "c5182c7f8506d64a6e44f623a00efca640a33a72df65a2ddf87f8fa03661fa1f",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.46/OfisGunlugu-android.patch-from-1.0.44.bin",
+          "size": 6239700,
+          "sha256": "da33894cd8f5d798a9b16748916ba839b195ad21d5903b1a9296fb1a26340a7c",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.47/OfisGunlugu-android.patch-from-1.0.44.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ofis-gunlugu/OfisGunlugu-android.patch-from-1.0.44.bin"
         },
         "1.0.43": {
           "file": "OfisGunlugu-android.patch-from-1.0.43.bin",
-          "size": 6239585,
-          "sha256": "3ea4df531a8a78c087c6e418d10d86d96feec12897ac078eba1819d403edf4ce",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.46/OfisGunlugu-android.patch-from-1.0.43.bin",
+          "size": 6239699,
+          "sha256": "33d0f86983c05bb99a74302287259729cf1118d8bd1614884234f5df35265cc1",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.47/OfisGunlugu-android.patch-from-1.0.43.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ofis-gunlugu/OfisGunlugu-android.patch-from-1.0.43.bin"
         },
         "1.0.42": {
           "file": "OfisGunlugu-android.patch-from-1.0.42.bin",
-          "size": 6239570,
-          "sha256": "ffc48bfff513bdb63f082414544211490c6351db0ff88e90a0fe2073a964fd5f",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.46/OfisGunlugu-android.patch-from-1.0.42.bin",
+          "size": 6239679,
+          "sha256": "ac41a86526e8e6b47ff755e7a71b63cf14e1ad48f8a09915b2a96ebe99c00c60",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.47/OfisGunlugu-android.patch-from-1.0.42.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ofis-gunlugu/OfisGunlugu-android.patch-from-1.0.42.bin"
         },
         "1.0.41": {
           "file": "OfisGunlugu-android.patch-from-1.0.41.bin",
-          "size": 6252286,
-          "sha256": "7f9aa9edf113609e6696fee0228af548c42bbb8e2725fbc6710024a5b0c9e446",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.46/OfisGunlugu-android.patch-from-1.0.41.bin",
+          "size": 6252394,
+          "sha256": "a5cf3f66dd6b108efc4f4e56d8b7b322c251a18c9cf508e8ccef67e3b380fdb4",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.47/OfisGunlugu-android.patch-from-1.0.41.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ofis-gunlugu/OfisGunlugu-android.patch-from-1.0.41.bin"
-        },
-        "1.0.40": {
-          "file": "OfisGunlugu-android.patch-from-1.0.40.bin",
-          "size": 6239560,
-          "sha256": "8607f72d8fd936a7a071f25cba865e8594eaac0a66c78bf9afc020ef2d37f726",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.46/OfisGunlugu-android.patch-from-1.0.40.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ofis-gunlugu/OfisGunlugu-android.patch-from-1.0.40.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.46/OfisGunlugu-1.0.46-android.apk",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ofis-gunlugu/OfisGunlugu-1.0.46-android.apk"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.47/OfisGunlugu-1.0.47-android.apk",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-ofis-gunlugu/OfisGunlugu-1.0.47-android.apk"
     }
   },
-  "build": 75,
+  "build": 76,
   "minNative": 15,
-  "apkCode": 67,
+  "apkCode": 68,
   "sig": {
-    "win-app": "MEUCIQDLCl1IO65vefgPnqsJVD7l1JRlAJulrZqqmXTJ7Jt15gIgLVISrWgrdFMKnh1aigNt4EHJu6XU6RVvXmQ2RLn9fxo="
+    "win-app": "MEYCIQDeD8md4ocjGqoLba3LYUG+Xl2CEC+DKTPmdeiXizOC5QIhAOhAcHDkRzUCh8floJRF0hn1PlMNymIbJylZyy6+Qhnu"
   },
   "repo": "uygulama-guncellemeleri",
   "sourceRepo": "departures-mil/ofis-gunlugu-guncelleme",
-  "tag": "ofis-gunlugu-v1.0.46"
+  "tag": "ofis-gunlugu-v1.0.47"
 }
