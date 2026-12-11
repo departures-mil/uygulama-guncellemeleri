@@ -1,6 +1,7 @@
+import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { createReadStream, createWriteStream, openAsBlob } from 'node:fs'
-import { mkdtemp, readFile, rm, stat, writeFile } from 'node:fs/promises'
+import { copyFile, mkdtemp, readFile, rm, stat, writeFile } from 'node:fs/promises'
 import os from 'node:os'
 import path from 'node:path'
 import { Readable } from 'node:stream'
@@ -10,6 +11,7 @@ import { fileURLToPath } from 'node:url'
 const API_ROOT = 'https://api.github.com'
 const RAW_ROOT = 'https://raw.githubusercontent.com'
 const DEFAULT_REPOSITORY = 'departures-mil/uygulama-guncellemeleri'
+const MAX_BROWSER_ASSET_BYTES = 100 * 1024 * 1024
 const USER_AGENT = 'departures-mil-central-update-sync'
 
 export function compareVersions(left, right) {
@@ -62,11 +64,13 @@ export function createCentralManifest(manifest, { appId, centralRepository, sour
     const mirrorChannel = browserMirror && (channel === 'win-app' || channel === 'android')
     assertAsset(asset, `${appId}/${channel}`)
     asset.url = assetUrl(asset.file)
-    if (mirrorChannel) asset.corsUrl = browserAssetUrl(asset.file)
+    if (mirrorChannel && Number(asset.size) <= MAX_BROWSER_ASSET_BYTES) asset.corsUrl = browserAssetUrl(asset.file)
+    else delete asset.corsUrl
     for (const [baseVersion, patch] of Object.entries(asset.patches || {})) {
       assertAsset(patch, `${appId}/${channel}/${baseVersion}`)
       patch.url = assetUrl(patch.file)
-      if (mirrorChannel) patch.corsUrl = browserAssetUrl(patch.file)
+      if (mirrorChannel && Number(patch.size) <= MAX_BROWSER_ASSET_BYTES) patch.corsUrl = browserAssetUrl(patch.file)
+      else delete patch.corsUrl
     }
   }
 
@@ -187,9 +191,8 @@ function browserManifestReady(feed) {
   for (const channel of ['win-app', 'android']) {
     const asset = feed.assets?.[channel]
     if (!asset) continue
-    if (!asset.corsUrl) return false
-    for (const [baseVersion] of Object.entries(asset.patches || {})) {
-      if (!asset.patches[baseVersion]?.corsUrl) return false
+    for (const entry of [asset, ...Object.values(asset.patches || {})]) {
+      if (Boolean(entry.corsUrl) !== (Number(entry.size) <= MAX_BROWSER_ASSET_BYTES)) return false
     }
   }
   return true
@@ -254,11 +257,15 @@ export async function uploadAsset(release, name, filePath, token) {
   throw new Error(`Central asset upload failed for ${name} after retries`)
 }
 
-async function ensureCentralAssets(release, assets, manifestPath, tempDir, centralRepository, token) {
-  const required = [...assets, { file: 'latest.json', filePath: manifestPath }]
+async function ensureCentralAssets(release, assets, manifestPath, tempDir, centralRepository, token, browserFiles) {
+  if (!release.draft) findReleaseAsset(release, 'latest.json')
+  const required = release.draft ? [...assets, { file: 'latest.json', filePath: manifestPath }] : assets
   const existingByName = new Map((release.assets || []).map((asset) => [asset.name, asset]))
 
   for (const item of required) {
+    const existing = existingByName.get(item.file)
+    const expectedDigest = item.sha256 && 'sha256:' + item.sha256.toLowerCase()
+    if (!browserFiles.has(item.file) && expectedDigest && existing?.digest === expectedDigest && Number(existing.size) === item.size) continue
     let filePath = item.filePath
     if (!filePath) {
       filePath = path.join(tempDir, item.file)
@@ -271,7 +278,6 @@ async function ensureCentralAssets(release, assets, manifestPath, tempDir, centr
 
     const actualSize = (await stat(filePath)).size
     const actualDigest = `sha256:${await sha256File(filePath)}`
-    const existing = existingByName.get(item.file)
     if (existing && Number(existing.size) === actualSize && existing.digest === actualDigest) continue
     if (!release.draft) {
       throw new Error(`Published release asset '${item.file}' is missing or does not match its verified source`)
@@ -308,61 +314,49 @@ export async function writeCentralFile(filePath, content, message, centralReposi
   await apiRequest(route, { token, method: 'PUT', body })
 }
 
-export async function publishBrowserAssets({ appId, centralRepository, token, manifestPath, assets }) {
+export async function publishBrowserAssets({
+  appId, centralRepository, token, manifestPath, assets,
+  remoteUrl = `https://github.com/${centralRepository}.git`,
+}) {
   assertAppId(appId)
   const branch = `mobile-${appId}`
-  const tree = []
-  const files = [...assets, { file: 'latest.json', filePath: manifestPath }]
-
-  for (const item of files) {
-    if (item.file !== 'latest.json') assertAsset(item, `${appId}/mobile`)
-    const data = await readFile(item.filePath)
-    if (item.size != null && data.length !== Number(item.size)) {
-      throw new Error(`${appId}: mobile asset size mismatch for ${item.file}`)
-    }
-    if (item.sha256 && (await sha256File(item.filePath)) !== item.sha256.toLowerCase()) {
-      throw new Error(`${appId}: mobile asset SHA-256 mismatch for ${item.file}`)
-    }
-    const blob = await apiRequest(`/repos/${centralRepository}/git/blobs`, {
-      token,
-      method: 'POST',
-      body: { content: data.toString('base64'), encoding: 'base64' },
-    })
-    tree.push({ path: item.file, mode: '100644', type: 'blob', sha: blob.sha })
-  }
-
-  const treeResult = await apiRequest(`/repos/${centralRepository}/git/trees`, {
-    token,
-    method: 'POST',
-    body: { tree },
-  })
-  const commit = await apiRequest(`/repos/${centralRepository}/git/commits`, {
-    token,
-    method: 'POST',
-    body: {
-      message: `Refresh ${branch} browser assets`,
-      tree: treeResult.sha,
-      parents: [],
-    },
-  })
-  const prior = await apiRequest(`/repos/${centralRepository}/git/ref/heads/${branch}`, {
-    token,
-    allowNotFound: true,
-  })
-  if (prior) {
-    await apiRequest(`/repos/${centralRepository}/git/refs/heads/${branch}`, {
-      token,
-      method: 'PATCH',
-      body: { sha: commit.sha, force: true },
-    })
-  } else {
-    await apiRequest(`/repos/${centralRepository}/git/refs`, {
-      token,
-      method: 'POST',
-      body: { ref: `refs/heads/${branch}`, sha: commit.sha },
+  const ref = `refs/heads/${branch}`
+  const directory = await mkdtemp(path.join(os.tmpdir(), `central-git-${appId}-`))
+  const env = { ...process.env, GIT_TERMINAL_PROMPT: '0' }
+  if (token) {
+    const basic = Buffer.from('x-access-token:' + token).toString('base64')
+    Object.assign(env, {
+      GIT_CONFIG_COUNT: '2',
+      GIT_CONFIG_KEY_0: 'http.https://github.com/.extraheader',
+      GIT_CONFIG_VALUE_0: '',
+      GIT_CONFIG_KEY_1: 'http.https://github.com/.extraheader',
+      GIT_CONFIG_VALUE_1: `AUTHORIZATION: basic ${basic}`,
     })
   }
-  return { branch, commit: commit.sha }
+  const git = (...args) => execFileSync('git', args, { cwd: directory, env, encoding: 'utf8' }).trim()
+  const manifest = { file: 'latest.json', filePath: manifestPath }
+  const files = [...assets, manifest]
+  try {
+    for (const item of assets) {
+      assertAsset(item, `${appId}/mobile`)
+      if ((await stat(item.filePath)).size !== Number(item.size)) {
+        throw new Error(`${appId}: mobile asset size mismatch for ${item.file}`)
+      }
+      if ((await sha256File(item.filePath)) !== item.sha256.toLowerCase()) {
+        throw new Error(`${appId}: mobile asset SHA-256 mismatch for ${item.file}`)
+      }
+    }
+    git('init', '--quiet')
+    for (const item of files) await copyFile(item.filePath, path.join(directory, item.file))
+    git('-c', 'core.autocrlf=false', 'add', '--force', '--', ...files.map(({ file }) => file))
+    git('-c', 'user.name=central-release-sync', '-c', 'user.email=central-release-sync@users.noreply.github.com',
+      '-c', 'commit.gpgsign=false', 'commit', '--quiet', '-m', `Refresh ${branch} browser assets`)
+    const prior = git('ls-remote', '--refs', remoteUrl, ref).split('	')[0]
+    git('push', '--quiet', `--force-with-lease=${ref}:${prior}`, remoteUrl, `HEAD:${ref}`)
+    return { branch, commit: git('rev-parse', 'HEAD') }
+  } finally {
+    await rm(directory, { recursive: true, force: true })
+  }
 }
 
 async function writeFeed(manifest, appId, centralRepository, token) {
@@ -430,10 +424,11 @@ export async function syncApp(app, { centralRepository, token, dryRun = false, l
     await writeFile(centralManifestPath, `${JSON.stringify(centralManifest, null, 2)}\n`, 'utf8')
     const browserFiles = new Set()
     for (const channel of ['win-app', 'android']) {
-      const asset = manifest.assets[channel]
+      const asset = centralManifest.assets[channel]
       if (!asset) continue
-      browserFiles.add(asset.file)
-      for (const patch of Object.values(asset.patches || {})) browserFiles.add(patch.file)
+      for (const entry of [asset, ...Object.values(asset.patches || {})]) {
+        if (entry.corsUrl) browserFiles.add(entry.file)
+      }
     }
     const browserAssets = assets
       .filter((asset) => browserFiles.has(asset.file))
@@ -470,7 +465,7 @@ export async function syncApp(app, { centralRepository, token, dryRun = false, l
         token,
       )
     }
-    await ensureCentralAssets(centralRelease, assets, centralManifestPath, temporaryDirectory, centralRepository, token)
+    await ensureCentralAssets(centralRelease, assets, centralManifestPath, temporaryDirectory, centralRepository, token, browserFiles)
     await publishRelease(centralRelease, centralRepository, token)
     if (browserMirror) {
       await publishBrowserAssets({

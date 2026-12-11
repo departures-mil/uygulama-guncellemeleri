@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process'
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
@@ -76,11 +77,11 @@ test('central manifest points every full and delta asset to the app-scoped relea
 test('existing feeds are backfilled unless both main and mobile manifests advertise the CORS branch', () => {
   const feed = {
     version: '1.0.0',
-    assets: { android: { corsUrl: 'https://raw.example/app.apk', patches: {} } },
+    assets: { android: { size: 20, corsUrl: 'https://raw.example/app.apk', patches: {} } },
   }
   assert.equal(browserFeedNeedsSync(feed, null), true)
   assert.equal(browserFeedNeedsSync(feed, { ...feed, version: '0.9.0' }), true)
-  assert.equal(browserFeedNeedsSync({ version: '1.0.0', assets: { android: { patches: {} } } }, feed), true)
+  assert.equal(browserFeedNeedsSync({ version: '1.0.0', assets: { android: { size: 20, patches: {} } } }, feed), true)
   assert.equal(browserFeedNeedsSync(feed, feed), false)
 })
 
@@ -101,51 +102,53 @@ test('a desktop release can opt out of the browser mirror and keep full and patc
   assert.equal(mirrored.patches['1.1.29'].corsUrl, undefined)
 })
 
-test('browser payload branch is replaced with hash-checked files and latest manifest', async () => {
+test('a large full package keeps its release URL and eligible patches keep their browser URLs', () => {
+  const appId = 'demo-app'
+  const centralRepository = 'departures-mil/updates'
+  const centralTag = 'demo-app-v2.0.0'
+  const android = {
+    file: 'large.apk', size: 101 * 1024 * 1024, sha256: 'a'.repeat(64), corsUrl: 'https://old.example/large.apk',
+    patches: { '1.0.0': { file: 'small.patch', size: 20, sha256: 'b'.repeat(64) } },
+  }
+  const central = createCentralManifest({
+    schema: 1, app: appId, version: '2.0.0', assets: { android },
+  }, { appId, centralRepository, centralTag })
+  assert.equal(central.assets.android.url, 'https://github.com/departures-mil/updates/releases/download/demo-app-v2.0.0/large.apk')
+  assert.equal(central.assets.android.corsUrl, undefined)
+  assert.equal(central.assets.android.patches['1.0.0'].corsUrl, 'https://raw.githubusercontent.com/departures-mil/updates/mobile-demo-app/small.patch')
+  assert.equal(browserFeedNeedsSync(central, central), false)
+  assert.equal(browserFeedNeedsSync(central, { ...central, assets: { android } }), true)
+})
+
+test('Git publishes a verified browser snapshot and replaces an existing snapshot', async () => {
   const directory = await mkdtemp(path.join(os.tmpdir(), 'central-mobile-test-'))
   const latestPath = path.join(directory, 'latest.json')
   const assetPath = path.join(directory, 'app.zip')
+  const remoteUrl = path.join(directory, 'remote.git')
   const asset = Buffer.from('verified payload')
   const assetSha = createHash('sha256').update(asset).digest('hex')
-  const originalFetch = globalThis.fetch
-  const requests = []
+  const git = (...args) => execFileSync('git', args, { cwd: directory, encoding: 'utf8' }).trim()
   try {
+    git('init', '--bare', '--quiet', remoteUrl)
     await writeFile(latestPath, '{"version":"1.0.0"}\n')
     await writeFile(assetPath, asset)
-    globalThis.fetch = async (url, options = {}) => {
-      const method = options.method || 'GET'
-      const body = options.body ? JSON.parse(options.body) : null
-      requests.push({ url: String(url), method, body })
-      if (String(url).endsWith('/git/ref/heads/mobile-demo-app')) {
-        return new Response('missing', { status: 404 })
-      }
-      if (String(url).endsWith('/git/blobs')) {
-        return new Response(JSON.stringify({ sha: `blob-${requests.length}` }), { status: 201 })
-      }
-      if (String(url).endsWith('/git/trees')) {
-        return new Response(JSON.stringify({ sha: 'tree-sha' }), { status: 201 })
-      }
-      if (String(url).endsWith('/git/commits')) {
-        return new Response(JSON.stringify({ sha: 'commit-sha' }), { status: 201 })
-      }
-      if (String(url).endsWith('/git/refs')) {
-        return new Response(JSON.stringify({ ref: 'refs/heads/mobile-demo-app' }), { status: 201 })
-      }
-      return new Response('unexpected request', { status: 500 })
-    }
-    const result = await publishBrowserAssets({
-      appId: 'demo-app',
-      centralRepository: 'departures-mil/updates',
-      token: 'test-token',
-      manifestPath: latestPath,
+    const options = {
+      appId: 'demo-app', centralRepository: 'departures-mil/updates', manifestPath: latestPath, remoteUrl,
       assets: [{ file: 'app.zip', filePath: assetPath, size: asset.length, sha256: assetSha }],
-    })
-    assert.deepEqual(result, { branch: 'mobile-demo-app', commit: 'commit-sha' })
-    const treeRequest = requests.find((request) => request.url.endsWith('/git/trees'))
-    assert.deepEqual(treeRequest.body.tree.map((item) => item.path), ['app.zip', 'latest.json'])
-    assert.equal(requests.at(-1).body.ref, 'refs/heads/mobile-demo-app')
+    }
+    const first = await publishBrowserAssets(options)
+    assert.equal(first.branch, 'mobile-demo-app')
+    assert.equal(git('--git-dir', remoteUrl, 'show', 'mobile-demo-app:app.zip'), asset.toString())
+    await writeFile(latestPath, '{"version":"2.0.0"}\n')
+    const second = await publishBrowserAssets({ ...options, assets: [] })
+    assert.notEqual(first.commit, second.commit)
+    assert.equal(git('--git-dir', remoteUrl, 'ls-tree', '--name-only', second.branch), 'latest.json')
+    assert.equal(git('--git-dir', remoteUrl, 'show', 'mobile-demo-app:latest.json'), '{"version":"2.0.0"}')
+    await assert.rejects(publishBrowserAssets({
+      ...options, assets: [{ ...options.assets[0], sha256: '0'.repeat(64) }],
+    }), /SHA-256 mismatch/)
+    assert.equal(git('--git-dir', remoteUrl, 'rev-parse', second.branch), second.commit)
   } finally {
-    globalThis.fetch = originalFetch
     await rm(directory, { recursive: true, force: true })
   }
 })
