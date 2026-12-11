@@ -1,62 +1,62 @@
 {
   "schema": 1,
   "app": "desktop-duzen-sabitleyici",
-  "version": "1.2.0",
-  "published": "2026-12-04T03:39:55.054Z",
+  "version": "1.2.1",
+  "published": "2026-12-11T14:11:48.338Z",
   "notes": {
-    "tr": "- Ekran düzenleri artık anlaşılır adlarla görünür (Sadece dizüstü ekranı, Dizüstü + harici monitör gibi). Listede sağ tıklayıp istediğiniz adı verebilirsiniz. Hiç görülmemiş bir ekranda en çok benzeyen kayıt seçilir: aynı monitör, çözünürlük, oran ve ölçek dikkate alınır. Explorer yeniden başladığında düzen beklemeden geri gelir. Windows'un “Simgeleri otomatik düzenle” ve “Kılavuza hizala” ayarları açıksa uyarı çıkar ve tek tıkla kapatılabilir. Kayıt geçmişinde her kaydın küçük önizlemesi görünür. Program bilgisayar açılırken Windows'u yavaşlatmaz ve arka planda daha az bellek ile işlemci kullanır.",
-    "en": "- Display setups now have clear names (Laptop screen only, Laptop + external monitor and so on). Right-click a record to give it your own name. On a screen never seen before, the most similar record is chosen by monitor, resolution, aspect ratio and scaling. When Explorer restarts, the layout comes back right away. If Windows “Auto arrange icons” or “Align icons to grid” is on, you get a warning and can turn it off with one click. Each record in the history shows a small preview. The program no longer slows Windows down at startup and uses less memory and CPU in the background.",
-    "ar": "- أصبحت إعدادات الشاشات تظهر بأسماء واضحة (شاشة الحاسوب المحمول فقط، الحاسوب المحمول + شاشة خارجية وغيرها). انقر بزر الفأرة الأيمن على أي سجل لتسميته كما تشاء. على شاشة لم تُرَ من قبل يُختار أقرب سجل حسب الشاشة والدقة ونسبة العرض والتحجيم. عند إعادة تشغيل المستكشف (Explorer) يعود الترتيب فوراً. إذا كان خيار «ترتيب الأيقونات تلقائياً» أو «محاذاة الأيقونات إلى الشبكة» مفعّلاً في ويندوز يظهر تنبيه ويمكن إيقافه بنقرة واحدة. يعرض كل سجل في السجل معاينة مصغّرة. لم يعد البرنامج يُبطئ بدء تشغيل ويندوز، ويستهلك ذاكرة ومعالجاً أقل في الخلفية."
+    "tr": "- Güncelle düğmesi tek tıklamayla son sürümü kontrol eder ve yeni sürüm varsa indirmeyi başlatır. Arka plan güncellemesiyle çakışmalar önlendi.",
+    "en": "- The Update button checks for the latest version and starts the download in one click. Manual and automatic updates no longer overlap.",
+    "ar": "- يتحقق زر التحديث من أحدث إصدار ويبدأ تنزيله بنقرة واحدة. لا تتداخل التحديثات اليدوية والتلقائية الآن."
   },
   "minVersion": "1.0.0",
   "assets": {
     "win-exe": {
       "file": "DesktopDuzenSabitleyici.exe",
-      "size": 66522877,
-      "sha256": "5393c815ff462b2868c1b0a32cf2caeb348e956c1c19aeacde8898896251b76a",
+      "size": 66522865,
+      "sha256": "9d1786ef6c988622799bcef19e540c1215d969c0c17b73e84f76ac86a5c3c2c8",
       "patches": {
+        "1.2.0": {
+          "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.2.0.bin",
+          "size": 653421,
+          "sha256": "164c07699a22583c4b860a3fab0ec92e45a32713aa5462ba2c9ca16e685e4dc8",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.1/DesktopDuzenSabitleyici-win-exe.patch-from-1.2.0.bin"
+        },
         "1.1.3": {
           "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.1.3.bin",
-          "size": 653712,
-          "sha256": "f09d62e62c0aefd1b7103d4b9339d0e01cd19d105fd03e6fa4eadeb3a4507812",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.0/DesktopDuzenSabitleyici-win-exe.patch-from-1.1.3.bin"
+          "size": 653613,
+          "sha256": "1c274a297170aec2448c66f754ae75a041a9d5a7e0e060fde275dbdebb701151",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.1/DesktopDuzenSabitleyici-win-exe.patch-from-1.1.3.bin"
         },
         "1.1.2": {
           "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.1.2.bin",
-          "size": 653712,
-          "sha256": "872263b00a4be29642c1efed5fc6702302fa989df496d679d4e9d2fa5b3dd465",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.0/DesktopDuzenSabitleyici-win-exe.patch-from-1.1.2.bin"
+          "size": 653613,
+          "sha256": "696fb3c0f9b8b7c3ac2a21db40c11665041a22595262fd41d4afbc95f1ef14d6",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.1/DesktopDuzenSabitleyici-win-exe.patch-from-1.1.2.bin"
         },
         "1.1.1": {
           "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.1.1.bin",
-          "size": 653712,
-          "sha256": "0ab66d2e6ce20c8278a7f000017df63a363248782482c0200a49f7ecc4a8d1ad",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.0/DesktopDuzenSabitleyici-win-exe.patch-from-1.1.1.bin"
+          "size": 653613,
+          "sha256": "28011e0a3e6f59aa9af2f07d73502799e9742d61af0f36cc9429b851643fbaf3",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.1/DesktopDuzenSabitleyici-win-exe.patch-from-1.1.1.bin"
         },
         "1.1.0": {
           "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.1.0.bin",
-          "size": 653712,
-          "sha256": "ec9544d434023f8b4fba329dc9a47aa691b806764beed7623e2cb72cae3519b0",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.0/DesktopDuzenSabitleyici-win-exe.patch-from-1.1.0.bin"
-        },
-        "1.0.12": {
-          "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.0.12.bin",
-          "size": 654308,
-          "sha256": "dc0a5d3b91819cc9b6ebc33477ff45df0fead7426e81f9e5cf550b081028d7ea",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.0/DesktopDuzenSabitleyici-win-exe.patch-from-1.0.12.bin"
+          "size": 653613,
+          "sha256": "86a4032d24b41dc690a2f633b983dfb4f8f2173df586feb9e97a73ac453f3ce8",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.1/DesktopDuzenSabitleyici-win-exe.patch-from-1.1.0.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.0/DesktopDuzenSabitleyici.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.1/DesktopDuzenSabitleyici.exe"
     },
     "win-setup": {
-      "file": "DesktopDuzenSabitleyici-Setup-1.2.0.exe",
-      "size": 60251607,
-      "sha256": "f225ecb27465957141da471a68c091618b71c07c9ecce53420d2530cec422587",
+      "file": "DesktopDuzenSabitleyici-Setup-1.2.1.exe",
+      "size": 60250835,
+      "sha256": "1251a0d350822f965262062a630752daba73bc6f0fb20a2f53fe76f570557dad",
       "patches": {},
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.0/DesktopDuzenSabitleyici-Setup-1.2.0.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.1/DesktopDuzenSabitleyici-Setup-1.2.1.exe"
     }
   },
   "repo": "uygulama-guncellemeleri",
   "sourceRepo": "departures-mil/DesktopDuzenSabitleyici",
-  "tag": "desktop-duzen-sabitleyici-v1.2.0"
+  "tag": "desktop-duzen-sabitleyici-v1.2.1"
 }
