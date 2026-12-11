@@ -1,100 +1,100 @@
 {
   "schema": 1,
   "app": "pixhawk-log-analiz",
-  "version": "1.1.30",
-  "published": "2026-12-10T22:35:44.047Z",
+  "version": "1.1.31",
+  "published": "2026-12-11T08:06:08.730Z",
   "notes": {
-    "tr": "Güncelle düğmesi tek tıklamayla yeni sürümü denetler ve varsa indirmeyi başlatır. Ayarlar’daki güncelleme düğmesi de aynı şekilde çalışır.",
-    "en": "One click on Update checks for a new version and starts downloading it when available. The update button in Settings works the same way.",
-    "ar": "تتحقق نقرة واحدة على زر التحديث من وجود إصدار جديد وتبدأ تنزيله عند توفره. ويعمل زر التحديث في الإعدادات بالطريقة نفسها."
+    "tr": "Uçuş bilgileri formu açılan logun parametreleri ve kayıtlarıyla otomatik doldurulur. Olay Zaman Çizelgesi, ARM, ilk motor testi, kalkış, uçuş ve iniş için kanıtları, ilgili parametre değerlerini ve grafiği gösterir. Grafiklerde sürükleyerek aralık seçin. İlk kullanım yardımı ve Ayarlar’da İpuçları ve Püf Noktaları eklendi.",
+    "en": "The flight information form fills from the current log. Event Timeline shows evidence, related parameter values and charts for arming, the first motor test, takeoff, flight and landing. Drag to focus a chart range. First-use guidance and Tips and Tricks in Settings are available.",
+    "ar": "يُملأ نموذج معلومات الرحلة من السجل الحالي. يعرض الخط الزمني أدلة التسليح وأول اختبار للمحرك والإقلاع والطيران والهبوط مع المعاملات والرسوم المرتبطة. اسحب لتحديد نطاق الرسم. أضيف شرح عند أول استخدام وقسم نصائح وحيل في الإعدادات."
   },
   "minVersion": "1.1.6",
   "assets": {
     "win-app": {
-      "file": "PixhawkLogAnaliz-1.1.30-win-app.zip",
-      "size": 325801136,
-      "sha256": "417ed67af0b8fab59d2525ef298aa597d8c3fce538472ceaa023c0e35976f4bf",
+      "file": "PixhawkLogAnaliz-1.1.31-win-app.zip",
+      "size": 325821696,
+      "sha256": "5e6dee7d586c07ec2b3cae8af83b4818484dd92a089de0b314a73ef645e70ba8",
       "patches": {
+        "1.1.30": {
+          "file": "PixhawkLogAnaliz-win-app.patch-from-1.1.30.bin",
+          "size": 23707159,
+          "sha256": "fedf968190aec52420d62d0f2e2c2f3d7a83a053ae82f3bd451df9147bcebe10",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.31/PixhawkLogAnaliz-win-app.patch-from-1.1.30.bin"
+        },
         "1.1.29": {
           "file": "PixhawkLogAnaliz-win-app.patch-from-1.1.29.bin",
-          "size": 79044604,
-          "sha256": "05a0c55facb1e94b4d7d4c3cdc2e942fc854cdec141a87cd19e7ae28f65b984d",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.30/PixhawkLogAnaliz-win-app.patch-from-1.1.29.bin"
+          "size": 82011210,
+          "sha256": "f4c13385c89e0b9705bb2eda9095902f129625e98a859f49edd44961c24142bb",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.31/PixhawkLogAnaliz-win-app.patch-from-1.1.29.bin"
         },
         "1.1.28": {
           "file": "PixhawkLogAnaliz-win-app.patch-from-1.1.28.bin",
-          "size": 78498554,
-          "sha256": "0f61c56dd38efa038d9e4821a2283b9cf98e22a78eca2fa8ff07d9c4be4041a2",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.30/PixhawkLogAnaliz-win-app.patch-from-1.1.28.bin"
+          "size": 79128470,
+          "sha256": "fea4ac53ea7a1f03ee5bec4bd8668bb6d4a7ff81daf6b308847837a5de2cfca8",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.31/PixhawkLogAnaliz-win-app.patch-from-1.1.28.bin"
         },
         "1.1.27": {
           "file": "PixhawkLogAnaliz-win-app.patch-from-1.1.27.bin",
-          "size": 142043188,
-          "sha256": "3da409632fa4d459df05ee4a41067f51979f859f553f5cbc4bbba50ad095ac9c",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.30/PixhawkLogAnaliz-win-app.patch-from-1.1.27.bin"
+          "size": 141435105,
+          "sha256": "7956bdfae3e4ca1580e6f36c1784f2296435ceb1a56bd788946296e2735effda",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.31/PixhawkLogAnaliz-win-app.patch-from-1.1.27.bin"
         },
         "1.1.26": {
           "file": "PixhawkLogAnaliz-win-app.patch-from-1.1.26.bin",
-          "size": 141488098,
-          "sha256": "80402561e870083fcf0ed498b59bfa92a3554e0a8f1d2254a7be4943121199b4",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.30/PixhawkLogAnaliz-win-app.patch-from-1.1.26.bin"
-        },
-        "1.1.25": {
-          "file": "PixhawkLogAnaliz-win-app.patch-from-1.1.25.bin",
-          "size": 140534931,
-          "sha256": "b8865572afd1a4a5bf91d3fbf39abb2cfa8c0b45e9fbd804c034923eb7235a5d",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.30/PixhawkLogAnaliz-win-app.patch-from-1.1.25.bin"
+          "size": 141499848,
+          "sha256": "8f5e85f4cbcf0208e45d408fd6f2d8701b86dd935512e34dfa0561e5b178c8ef",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.31/PixhawkLogAnaliz-win-app.patch-from-1.1.26.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.30/PixhawkLogAnaliz-1.1.30-win-app.zip"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.31/PixhawkLogAnaliz-1.1.31-win-app.zip"
     },
     "win-setup": {
-      "file": "PixhawkLogAnaliz_Setup_1.1.30.exe",
-      "size": 233121662,
-      "sha256": "d02dee3a47b19bdabac9a5ccc1a1e97e8d7ed961e4b8c417f85bc507eeaa63a9",
+      "file": "PixhawkLogAnaliz_Setup_1.1.31.exe",
+      "size": 233156140,
+      "sha256": "bd81aa6f381137db884ec5148c38e5f8100da9225492398d63354d69f1ab45b9",
       "patches": {},
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.30/PixhawkLogAnaliz_Setup_1.1.30.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.31/PixhawkLogAnaliz_Setup_1.1.31.exe"
     },
     "win-exe": {
       "file": "PixhawkLogAnaliz.exe",
-      "size": 325014918,
-      "sha256": "5c55fa4b9830eb3c9b03f94618e66d6e27f5d86fe90fbcc7da8289563707a5e0",
+      "size": 325037405,
+      "sha256": "64ecccc177d3ba790547fbf3919e0a290dd3e0541f64e9fefb0913d6f3e9bce4",
       "patches": {
+        "1.1.30": {
+          "file": "PixhawkLogAnaliz-win-exe.patch-from-1.1.30.bin",
+          "size": 891529,
+          "sha256": "39256bddf2b04efa41fb92305ae8106ccfc7adfc42f0c41810a34ae20a8fa5e5",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.31/PixhawkLogAnaliz-win-exe.patch-from-1.1.30.bin"
+        },
         "1.1.29": {
           "file": "PixhawkLogAnaliz-win-exe.patch-from-1.1.29.bin",
-          "size": 57085381,
-          "sha256": "2eb9d4a9e36a2eb427c1ab66bd3854b3af9a6290901fc752fc57b648a062b675",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.30/PixhawkLogAnaliz-win-exe.patch-from-1.1.29.bin"
+          "size": 57357867,
+          "sha256": "966129a7778e289a5dfe3234b9ede044ebf6f07e282ea82be561bc1a06e4da1c",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.31/PixhawkLogAnaliz-win-exe.patch-from-1.1.29.bin"
         },
         "1.1.28": {
           "file": "PixhawkLogAnaliz-win-exe.patch-from-1.1.28.bin",
-          "size": 57182540,
-          "sha256": "05eaaf63f25ec2c6a5e9c77724b3d911ef736a900c7771bacf8b5f1decd01632",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.30/PixhawkLogAnaliz-win-exe.patch-from-1.1.28.bin"
+          "size": 57423505,
+          "sha256": "6a7ea404919ac14332845168b7bb95f9b52677bd31d9eb309c3511a7d81c043f",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.31/PixhawkLogAnaliz-win-exe.patch-from-1.1.28.bin"
         },
         "1.1.27": {
           "file": "PixhawkLogAnaliz-win-exe.patch-from-1.1.27.bin",
-          "size": 124865977,
-          "sha256": "01419cbd0ff4ec39f6ca3a4f6ec0ba180a2b266203c8f18eaa1145abde1278ae",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.30/PixhawkLogAnaliz-win-exe.patch-from-1.1.27.bin"
+          "size": 125117372,
+          "sha256": "8c5af15a5a7c1d260861b627d51a786fa6d1bbade2352974ac849bd271c20c72",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.31/PixhawkLogAnaliz-win-exe.patch-from-1.1.27.bin"
         },
         "1.1.26": {
           "file": "PixhawkLogAnaliz-win-exe.patch-from-1.1.26.bin",
-          "size": 124865905,
-          "sha256": "81c46272b744d3d1d70b29721db2678043fa8e75b5843416a9319d65b8705d3d",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.30/PixhawkLogAnaliz-win-exe.patch-from-1.1.26.bin"
-        },
-        "1.1.25": {
-          "file": "PixhawkLogAnaliz-win-exe.patch-from-1.1.25.bin",
-          "size": 124961130,
-          "sha256": "735c0db113d70ed3df28d508dbab474749cb5608dc18fb114af955b2d31b5129",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.30/PixhawkLogAnaliz-win-exe.patch-from-1.1.25.bin"
+          "size": 125117301,
+          "sha256": "bb87b092392d76166e17f60322ee029f0816f4749c9a2a415535e88458833838",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.31/PixhawkLogAnaliz-win-exe.patch-from-1.1.26.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.30/PixhawkLogAnaliz.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-log-analiz-v1.1.31/PixhawkLogAnaliz.exe"
     }
   },
   "repo": "uygulama-guncellemeleri",
   "sourceRepo": "departures-mil/pixhawk-log-analiz",
-  "tag": "pixhawk-log-analiz-v1.1.30"
+  "tag": "pixhawk-log-analiz-v1.1.31"
 }
