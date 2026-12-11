@@ -2,6 +2,11 @@ name: Sync app releases to central store
 
 on:
   workflow_dispatch:
+    inputs:
+      app_id:
+        description: Optional app ID to sync on its own
+        type: string
+        required: false
   schedule:
     - cron: '17 * * * *'
 
@@ -26,4 +31,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CENTRAL_REPOSITORY: ${{ github.repository }}
-        run: node scripts/sync-releases.mjs
+          SYNC_APP_ID: ${{ inputs.app_id }}
+        run: |
+          if [ -n "$SYNC_APP_ID" ]; then
+            node scripts/sync-releases.mjs --only "$SYNC_APP_ID"
+          else
+            node scripts/sync-releases.mjs
+          fi
