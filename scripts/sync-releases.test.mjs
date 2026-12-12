@@ -200,3 +200,16 @@ test('release asset uploads retry transient server errors', async () => {
     await rm(directory, { recursive: true, force: true })
   }
 })
+
+test('WebView pages and their patches have a raw mirror separate from APKs', () => {
+  const page = { file: 'page.html', size: 12, sha256: 'a'.repeat(64) }
+  const input = { schema: 1, app: 'mahzen', version: '3.9.3', assets: {
+    'android-web': { ...page, patches: { '3.9.2': { ...page, file: 'change.bin' } } }
+  } }
+  const feed = createCentralManifest(input, { appId: 'mahzen', centralRepository: 'owner/store', centralTag: 'mahzen-v3.9.3' })
+  const asset = feed.assets['android-web']
+  assert.equal(asset.corsUrl, 'https://raw.githubusercontent.com/owner/store/mobile-mahzen/page.html')
+  assert.equal(asset.patches['3.9.2'].corsUrl, 'https://raw.githubusercontent.com/owner/store/mobile-mahzen/change.bin')
+  assert.equal(browserFeedNeedsSync(feed, input), true)
+  assert.equal(browserFeedNeedsSync(feed, feed), false)
+})

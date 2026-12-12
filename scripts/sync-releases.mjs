@@ -14,6 +14,8 @@ const DEFAULT_REPOSITORY = 'departures-mil/uygulama-guncellemeleri'
 const MAX_BROWSER_ASSET_BYTES = 100 * 1024 * 1024
 const USER_AGENT = 'departures-mil-central-update-sync'
 
+const browserChannels = ['win-app', 'android', 'android-web']
+
 export function compareVersions(left, right) {
   const pattern = /^v?(\d+)\.(\d+)\.(\d+)$/
   const a = pattern.exec(String(left))
@@ -61,7 +63,7 @@ export function createCentralManifest(manifest, { appId, centralRepository, sour
   const browserAssetUrl = (file) => `https://raw.githubusercontent.com/${centralRepository}/mobile-${appId}/${encodeURIComponent(file)}`
 
   for (const [channel, asset] of Object.entries(result.assets || {})) {
-    const mirrorChannel = browserMirror && (channel === 'win-app' || channel === 'android')
+    const mirrorChannel = browserMirror && browserChannels.includes(channel)
     assertAsset(asset, `${appId}/${channel}`)
     asset.url = assetUrl(asset.file)
     if (mirrorChannel && Number(asset.size) <= MAX_BROWSER_ASSET_BYTES) asset.corsUrl = browserAssetUrl(asset.file)
@@ -188,7 +190,7 @@ async function getMobileBranchManifest(appId, centralRepository, token) {
 
 function browserManifestReady(feed) {
   if (!feed) return false
-  for (const channel of ['win-app', 'android']) {
+  for (const channel of browserChannels) {
     const asset = feed.assets?.[channel]
     if (!asset) continue
     for (const entry of [asset, ...Object.values(asset.patches || {})]) {
@@ -423,7 +425,7 @@ export async function syncApp(app, { centralRepository, token, dryRun = false, l
     const centralManifestPath = path.join(temporaryDirectory, 'latest.json')
     await writeFile(centralManifestPath, `${JSON.stringify(centralManifest, null, 2)}\n`, 'utf8')
     const browserFiles = new Set()
-    for (const channel of ['win-app', 'android']) {
+    for (const channel of browserChannels) {
       const asset = centralManifest.assets[channel]
       if (!asset) continue
       for (const entry of [asset, ...Object.values(asset.patches || {})]) {
