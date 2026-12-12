@@ -1,54 +1,88 @@
 {
   "schema": 1,
   "app": "mahzen",
-  "version": "3.9.1",
-  "published": "2026-12-04T03:35:07.673Z",
+  "version": "3.9.3",
+  "published": "2026-12-12T10:16:19.165Z",
   "notes": {
-    "tr": "Güncellemeler artık tamamen kendiliğinden: yeni sürüm arka planda sessizce indirilir, program kapanınca pencere açmadan kurulur; bir sonraki açılışta yeni sürüm gelir. Hemen kurmak için Güncelle → «Şimdi kur ve yeniden aç». Kurulum gereken güncellemeler de sessiz yapılır. Kayıtlara dokunulmaz.",
-    "en": "Updates are now fully automatic: the new version downloads quietly in the background and installs without any window when the program closes; the next start opens the new version. To install right away: Update → «Install now and reopen». Updates that need the installer also run silently. Records are not touched.",
-    "ar": "أصبحت التحديثات تلقائية بالكامل: يُنزَّل الإصدار الجديد بهدوء في الخلفية ويُثبَّت دون أي نافذة عند إغلاق البرنامج، ويُفتح الإصدار الجديد في المرة التالية. للتثبيت فوراً: تحديث ← «ثبّت الآن وأعد الفتح». التحديثات التي تحتاج إلى برنامج التثبيت تتم بصمت أيضاً. لا تُمَسّ السجلات."
+    "tr": "Android ve Windows artık aynı sürümden güncellenir. Kişi, hesap ve başlık formları dar ekranlara uyum sağlar. Kaydet ve İptal görünür kalır. Geri tuşu parola penceresini güvenle kapatır. Güncelle düğmesi tek tıkla denetler ve indirmeyi başlatır.",
+    "en": "Android and Windows now share a single release. Contact, account and title forms fit smaller screens. Save and Cancel stay visible. Back cancels password prompts. Click Update once to check and download.",
+    "ar": "يستخدم أندرويد وويندوز الآن إصدارًا موحدًا. تتكيف نماذج جهات الاتصال والحسابات والعناوين مع الشاشات الصغيرة. يبقى زرا الحفظ والإلغاء ظاهرين. يلغي زر الرجوع طلب كلمة المرور، ويبدأ التحقق والتنزيل بنقرة واحدة على التحديث."
   },
   "minVersion": "3.9.1",
   "assets": {
+    "android-web": {
+      "file": "Mahzen-3.9.3-android-web.html",
+      "size": 715024,
+      "sha256": "729ed757e5c42bb06890f20d5ae7766d880cb96a97ef63b7817e4da6543a17f9",
+      "patches": {},
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.3/Mahzen-3.9.3-android-web.html",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-mahzen/Mahzen-3.9.3-android-web.html"
+    },
     "win-app": {
-      "file": "Mahzen-3.9.1-win-app.zip",
-      "size": 747780,
-      "sha256": "21354aefb609c32091b6b69d1b633d8c1c4bd0753dcaeda04840f9ccc6bd8053",
+      "file": "Mahzen-3.9.3-win-app.zip",
+      "size": 748609,
+      "sha256": "94abbccc134210679b6223f3fa3129be27d3348fa67fd8657d7695ed9def21f5",
       "patches": {
+        "3.9.2": {
+          "file": "Mahzen-win-app.patch-from-3.9.2.bin",
+          "size": 155497,
+          "sha256": "25f0b72456764215b4464913300862aa6fa3e20f10668315743a220ae4bcd319",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.3/Mahzen-win-app.patch-from-3.9.2.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-mahzen/Mahzen-win-app.patch-from-3.9.2.bin"
+        },
+        "3.9.1": {
+          "file": "Mahzen-win-app.patch-from-3.9.1.bin",
+          "size": 245805,
+          "sha256": "0ffbfc85082125da1c6e1a8b7ed55c385a053c33e4af3da2776dd399f2afda58",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.3/Mahzen-win-app.patch-from-3.9.1.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-mahzen/Mahzen-win-app.patch-from-3.9.1.bin"
+        },
         "3.9.0": {
           "file": "Mahzen-win-app.patch-from-3.9.0.bin",
-          "size": 70449,
-          "sha256": "1597bf7ff7149be4535f61a3585215a513b47ee353868a576ce0443dedccb715",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.1/Mahzen-win-app.patch-from-3.9.0.bin",
+          "size": 245804,
+          "sha256": "0c7fbc294c18d13c2f50d970df6afe3783a1d4816db654a8cc9c16a342c1d992",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.3/Mahzen-win-app.patch-from-3.9.0.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-mahzen/Mahzen-win-app.patch-from-3.9.0.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.1/Mahzen-3.9.1-win-app.zip",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-mahzen/Mahzen-3.9.1-win-app.zip"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.3/Mahzen-3.9.3-win-app.zip",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-mahzen/Mahzen-3.9.3-win-app.zip"
     },
     "win-setup": {
-      "file": "Mahzen-3.9.1-win-setup.exe",
-      "size": 3406462,
-      "sha256": "7708140a83f1d0cd477da9fe244ef36bb958e890501bcb36a9b2f028226e8a0c",
+      "file": "Mahzen-3.9.3-win-setup.exe",
+      "size": 3406322,
+      "sha256": "434c1587a07b7c45f2ede854eab92d20376afa09c4b697cc871a9254d43c5ec6",
       "patches": {},
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.1/Mahzen-3.9.1-win-setup.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.3/Mahzen-3.9.3-win-setup.exe"
     },
     "win-exe": {
-      "file": "Mahzen-3.9.1-win-exe.exe",
-      "size": 8320000,
-      "sha256": "36f9754532dfb49c20c2ac10200a03128e84b730fdd2a3dfa9a94ed4b764d637",
+      "file": "Mahzen-3.9.3-win-exe.exe",
+      "size": 8320512,
+      "sha256": "62279e9a20041998d1aafc38407d368af8ebebaad031b98894dd6f53675c62aa",
       "patches": {
+        "3.9.2": {
+          "file": "Mahzen-win-exe.patch-from-3.9.2.bin",
+          "size": 1542520,
+          "sha256": "a063a8840842df709e7201534d0c09473379604c599067be1c9ff277be33d6da",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.3/Mahzen-win-exe.patch-from-3.9.2.bin"
+        },
+        "3.9.1": {
+          "file": "Mahzen-win-exe.patch-from-3.9.1.bin",
+          "size": 1623558,
+          "sha256": "a393b51834185082ecc50bb3089288fe78214e6e190aa75a6e86985cf9551de4",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.3/Mahzen-win-exe.patch-from-3.9.1.bin"
+        },
         "3.9.0": {
           "file": "Mahzen-win-exe.patch-from-3.9.0.bin",
-          "size": 2163635,
-          "sha256": "a8804f13c9a276ae24ebc0f04f348cda8d7c763e81f4c9f4698180f4c6fd2d21",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.1/Mahzen-win-exe.patch-from-3.9.0.bin"
+          "size": 2339378,
+          "sha256": "f6e8fe94e2ee359242c1260138bdd03fa3c778522f3ffcac62a58460289cfebf",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.3/Mahzen-win-exe.patch-from-3.9.0.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.1/Mahzen-3.9.1-win-exe.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/mahzen-v3.9.3/Mahzen-3.9.3-win-exe.exe"
     }
   },
   "repo": "uygulama-guncellemeleri",
   "sourceRepo": "departures-mil/mahzen",
-  "tag": "mahzen-v3.9.1"
+  "tag": "mahzen-v3.9.3"
 }
