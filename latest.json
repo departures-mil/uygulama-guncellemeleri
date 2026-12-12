@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "app": "tv-bakim",
+  "version": "1.1.3",
+  "published": "2026-12-12T10:17:21.827Z",
+  "notes": {
+    "tr": "Sağ üstteki Güncelle düğmesine bir kez dokunduğunuzda yeni sürüm kontrol edilir ve varsa indirme başlar.",
+    "en": "Tap Update once in the top right to check for a new version and start downloading it if available.",
+    "ar": "اضغط على زر التحديث أعلى الشاشة مرة واحدة للتحقق من وجود إصدار جديد وبدء تنزيله إن توفر."
+  },
+  "minVersion": "1.0.0",
+  "assets": {
+    "android": {
+      "file": "TV-Bakim-1.1.3-android.apk",
+      "size": 609103,
+      "sha256": "62cdbeede5d9a24c1fb1cdb82b39f392a1540f05ab9e116649f32e90fe2e99d4",
+      "patches": {
+        "1.1.2": {
+          "file": "TV-Bakim-android.patch-from-1.1.2.bin",
+          "size": 48436,
+          "sha256": "6a32b5c677278e271e4496a59615c2cf1dc1b75b48644c21a9ebb4d5c338272d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/tv-bakim-v1.1.3/TV-Bakim-android.patch-from-1.1.2.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-tv-bakim/TV-Bakim-android.patch-from-1.1.2.bin"
+        },
+        "1.1.1": {
+          "file": "TV-Bakim-android.patch-from-1.1.1.bin",
+          "size": 96209,
+          "sha256": "ded788d1a78674f7bf6c36146945b29f20ee8ec1f44d0266f7f1dd5eba2bc20d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/tv-bakim-v1.1.3/TV-Bakim-android.patch-from-1.1.1.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-tv-bakim/TV-Bakim-android.patch-from-1.1.1.bin"
+        },
+        "1.1.0": {
+          "file": "TV-Bakim-android.patch-from-1.1.0.bin",
+          "size": 151380,
+          "sha256": "327464dfc7e56f7278ff39cc955119ffe87accf937b8276921eeba9a3cb90b06",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/tv-bakim-v1.1.3/TV-Bakim-android.patch-from-1.1.0.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-tv-bakim/TV-Bakim-android.patch-from-1.1.0.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/tv-bakim-v1.1.3/TV-Bakim-1.1.3-android.apk",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-tv-bakim/TV-Bakim-1.1.3-android.apk"
+    }
+  },
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/duyurular",
+  "tag": "tv-bakim-v1.1.3"
+}
