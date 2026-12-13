@@ -1,0 +1,32 @@
+{
+  "app": "pixhawk-analyzer",
+  "assets": {
+    "win-setup": {
+      "file": "Pixhawk-Analyzer-Setup-0.5.0-x64.exe",
+      "patches": {
+        "0.4.0": {
+          "baseTree": "a9276b7ed1a220c55beb30f649a0ea2e04dac085558aa06745599fddc4b7773d",
+          "file": "Pixhawk-Analyzer-Patch-0.4.0-to-0.5.0-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "761984d67ef4c0aaa7b297033dc98a0a566b8e7f296e1187abd0f33ba7a7fcac",
+          "size": 2198245,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.5.0/Pixhawk-Analyzer-Patch-0.4.0-to-0.5.0-x64.exe"
+        }
+      },
+      "sha256": "dbff75720aeb0a094e4a2704cfc0bbd41b88f3f355ea1e780e7ce79f179c06c2",
+      "size": 56141992,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.5.0/Pixhawk-Analyzer-Setup-0.5.0-x64.exe"
+    }
+  },
+  "notes": {
+    "ar": "تحديث بنقرة واحدة من مجلد محلي أو GitHub. تُنزّل الإصدارات المتوافقة التغييرات فقط، مع حفظ السجل والإعدادات.",
+    "en": "One-click updates from a local folder or GitHub. Compatible versions download only the changes. Test history and settings are kept.",
+    "tr": "Yerel klasör ve GitHub üzerinden tek tıkla güncelleme. Uyumlu sürümlerde yalnızca değişen bölümler indirilir. Test arşivi ve ayarlar korunur."
+  },
+  "published": "2026-12-13T20:23:17+00:00",
+  "repo": "uygulama-guncellemeleri",
+  "schema": 1,
+  "tag": "pixhawk-analyzer-v0.5.0",
+  "version": "0.5.0",
+  "signature": "C2NfgS/epJ7XwKcON4LF7gmLjnBJD7+iCyNLm7TSBDWRzB3J7Bae9E1rv2JnKvEDTIw/O7sZLasRK2rbA6B9Tw=="
+}
