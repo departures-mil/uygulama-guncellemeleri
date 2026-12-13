@@ -2,31 +2,39 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.5.0-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.6.0-x64.exe",
       "patches": {
         "0.4.0": {
           "baseTree": "a9276b7ed1a220c55beb30f649a0ea2e04dac085558aa06745599fddc4b7773d",
-          "file": "Pixhawk-Analyzer-Patch-0.4.0-to-0.5.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.4.0-to-0.6.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "761984d67ef4c0aaa7b297033dc98a0a566b8e7f296e1187abd0f33ba7a7fcac",
-          "size": 2198245,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.5.0/Pixhawk-Analyzer-Patch-0.4.0-to-0.5.0-x64.exe"
+          "sha256": "0a1383d94de72f506b2d5aa1735aae1d92c8a5f3c3accc4cc814baf508e1f76f",
+          "size": 2282029,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.6.0/Pixhawk-Analyzer-Patch-0.4.0-to-0.6.0-x64.exe"
+        },
+        "0.5.0": {
+          "baseTree": "0e39022f8164d1c3b55a2c5edabcb63c8aa8a46995e5478bc03a27f2b2601bed",
+          "file": "Pixhawk-Analyzer-Patch-0.5.0-to-0.6.0-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "cd8465f6b5e64f1ad27359ae99091788120da2410d00b950a8808e628ded3a58",
+          "size": 2230707,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.6.0/Pixhawk-Analyzer-Patch-0.5.0-to-0.6.0-x64.exe"
         }
       },
-      "sha256": "dbff75720aeb0a094e4a2704cfc0bbd41b88f3f355ea1e780e7ce79f179c06c2",
-      "size": 56141992,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.5.0/Pixhawk-Analyzer-Setup-0.5.0-x64.exe"
+      "sha256": "1196855c5af1f06e42297348e8a1a1c1ddd5c62f00160ddcee87879575ebe392",
+      "size": 56164829,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.6.0/Pixhawk-Analyzer-Setup-0.6.0-x64.exe"
     }
   },
   "notes": {
-    "ar": "تحديث بنقرة واحدة من مجلد محلي أو GitHub. تُنزّل الإصدارات المتوافقة التغييرات فقط، مع حفظ السجل والإعدادات.",
-    "en": "One-click updates from a local folder or GitHub. Compatible versions download only the changes. Test history and settings are kept.",
-    "tr": "Yerel klasör ve GitHub üzerinden tek tıkla güncelleme. Uyumlu sürümlerde yalnızca değişen bölümler indirilir. Test arşivi ve ayarlar korunur."
+    "ar": "يُفحص كل مصدر من ArduPilot وPX4 على حدة، وتُستخدم النسخة المحلية الموثوقة عند انقطاع الاتصال. أُضيف اختيار نماذج LM Studio واختبار الاستجابة وترتيب النتائج تلقائياً. يعمل التحليل المدمج دون إنترنت.",
+    "en": "ArduPilot and PX4 sources are checked independently with verified local copies available offline. Added LM Studio model selection, a response test and automatic prioritization of findings. Built-in analysis works offline.",
+    "tr": "ArduPilot ve PX4 kaynakları ayrı ayrı kontrol edilir. Bağlantı kesilirse doğrulanmış yerel kopya kullanılır. LM Studio model seçimi, yanıt testi ve otomatik bulgu sıralaması eklendi. Yerleşik analiz çevrimdışı çalışır."
   },
-  "published": "2026-12-13T20:23:17+00:00",
+  "published": "2026-12-13T22:29:18+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "tag": "pixhawk-analyzer-v0.5.0",
-  "version": "0.5.0",
-  "signature": "C2NfgS/epJ7XwKcON4LF7gmLjnBJD7+iCyNLm7TSBDWRzB3J7Bae9E1rv2JnKvEDTIw/O7sZLasRK2rbA6B9Tw=="
+  "tag": "pixhawk-analyzer-v0.6.0",
+  "version": "0.6.0",
+  "signature": "kF26487OjB0sdF3gS/RYTHq613IU5C8qnO8LPSWGxIvNc0LIHqVJbZEgwUeEzU2ULKiXUbMiO5xEDOisglHbKw=="
 }
