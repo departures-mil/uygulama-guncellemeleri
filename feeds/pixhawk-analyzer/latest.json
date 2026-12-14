@@ -2,47 +2,47 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.7.0-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.8.0-x64.exe",
       "patches": {
-        "0.4.0": {
-          "baseTree": "a9276b7ed1a220c55beb30f649a0ea2e04dac085558aa06745599fddc4b7773d",
-          "file": "Pixhawk-Analyzer-Patch-0.4.0-to-0.7.0-x64.exe",
-          "format": "inno-msdelta-v1",
-          "sha256": "fd3ccfe981ab7df2e7482a40604c4aa35ca4ed00bcfacf8b780f8dc3f3392d27",
-          "size": 2322602,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.7.0/Pixhawk-Analyzer-Patch-0.4.0-to-0.7.0-x64.exe"
-        },
         "0.5.0": {
           "baseTree": "0e39022f8164d1c3b55a2c5edabcb63c8aa8a46995e5478bc03a27f2b2601bed",
-          "file": "Pixhawk-Analyzer-Patch-0.5.0-to-0.7.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.5.0-to-0.8.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "54b37c86ddf8408f031acce2c54aa37731cb2999dbb3729fdc733f9824c4a5ee",
-          "size": 2270750,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.7.0/Pixhawk-Analyzer-Patch-0.5.0-to-0.7.0-x64.exe"
+          "sha256": "23335b133c19fb23eb1fa4e208c44c5e95d6d49fe649a3492b728ed747ac6802",
+          "size": 2327960,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.8.0/Pixhawk-Analyzer-Patch-0.5.0-to-0.8.0-x64.exe"
         },
         "0.6.0": {
           "baseTree": "dc4d55d91601db4419dcac59f8a180d752ed62f2b224bc8bbdd707f6687ae04a",
-          "file": "Pixhawk-Analyzer-Patch-0.6.0-to-0.7.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.6.0-to-0.8.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "8dacb07100bacb8045f7f8d2729d688299014f16639858ec290a0de974906161",
-          "size": 2249348,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.7.0/Pixhawk-Analyzer-Patch-0.6.0-to-0.7.0-x64.exe"
+          "sha256": "4e31af06f21e3e9b67faa8e5b0ff5b5b1c9030fd75002ef6ac553aa6a648ac25",
+          "size": 2307170,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.8.0/Pixhawk-Analyzer-Patch-0.6.0-to-0.8.0-x64.exe"
+        },
+        "0.7.0": {
+          "baseTree": "fedd649e589beb82d8fd56dc4f22ec8facb5768eae43c3ea403608e8d31e80d9",
+          "file": "Pixhawk-Analyzer-Patch-0.7.0-to-0.8.0-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "94ba8142d78fec672d91618d9de65475fd6363d0407b89490c4ffe4da08fb35d",
+          "size": 2232259,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.8.0/Pixhawk-Analyzer-Patch-0.7.0-to-0.8.0-x64.exe"
         }
       },
-      "sha256": "73b2e257d6501c5121ed002e7242ce491ecb64bea2fbe3543c0c24f3bdca6361",
-      "size": 56186338,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.7.0/Pixhawk-Analyzer-Setup-0.7.0-x64.exe"
+      "sha256": "383e931956d289afa010aff5ef348a5d134c6e502bc8b7d26fe4998b0b1cd8d5",
+      "size": 56201204,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.8.0/Pixhawk-Analyzer-Setup-0.8.0-x64.exe"
     }
   },
   "notes": {
-    "ar": "يمكن تنزيل PaddleOCR وTranslateGemma وNLLB-200 مباشرةً من نافذة الاتصال والذكاء الاصطناعي. تُعاد الاستفادة من الحزم المشتركة المثبّتة، ويمكن إيقاف التنزيل مؤقتًا واستئنافه.",
-    "en": "Download PaddleOCR, TranslateGemma and NLLB-200 directly from the Connection and AI window. Existing shared packages are reused. Downloads can be paused and resumed.",
-    "tr": "Bağlantı ve yapay zekâ penceresinden PaddleOCR, TranslateGemma ve NLLB-200 doğrudan indirilebilir. Kurulu ortak paketler yeniden kullanılır. İndirmeler duraklatılıp sürdürülebilir."
+    "ar": "أُضيفت مكتبة عتاد دون اتصال لـ 27 طرازًا ومراجعة، وروابط للوثائق الرسمية ومقارنة في تقارير PDF. تُقارن السجلات السابقة والجديدة باستعمال قراءاتها الخاصة، وتُعرض القطع الخارجية وغير المقروءة بشكل منفصل.",
+    "en": "Added an offline hardware library for 27 model and revision profiles, official document links, and PDF comparison. New and historical archive entries are compared using their own readings. External and unreported parts are shown separately.",
+    "tr": "27 model ve revizyon için çevrimdışı donanım kütüphanesi, resmî belge bağlantıları ve PDF karşılaştırması eklendi. Eski ve yeni arşiv kayıtları kendi sensör okumalarıyla karşılaştırılır. Haricî ve okunamayan parçalar ayrı gösterilir."
   },
-  "published": "2026-12-14T13:16:10+00:00",
+  "published": "2026-12-14T13:47:24+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "tag": "pixhawk-analyzer-v0.7.0",
-  "version": "0.7.0",
-  "signature": "YeebYjAM9IFHLoMluki/ARrugzgrlgu+AS+Q9WEMVPCgjid2jAzZUnnhNfSnasQr25WFaWyui5cfivTw2v/5uQ=="
+  "tag": "pixhawk-analyzer-v0.8.0",
+  "version": "0.8.0",
+  "signature": "MQR4WrHTAb01QzLpfm1s7RHCikcIXHyi6hdxFUnD63Y+ccf9myWv1JUVD47q4n+GVw8vKrLWfbDlnq6zU+OipQ=="
 }
