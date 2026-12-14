@@ -2,47 +2,48 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.9.0-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.10.0-x64.exe",
       "patches": {
-        "0.6.0": {
-          "baseTree": "dc4d55d91601db4419dcac59f8a180d752ed62f2b224bc8bbdd707f6687ae04a",
-          "file": "Pixhawk-Analyzer-Patch-0.6.0-to-0.9.0-x64.exe",
-          "format": "inno-msdelta-v1",
-          "sha256": "9d9336cf4e8643a1ec0f465759e31f12a0f5d2daf94dcbac0bacdb3c1395a176",
-          "size": 2300006,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.9.0/Pixhawk-Analyzer-Patch-0.6.0-to-0.9.0-x64.exe"
-        },
         "0.7.0": {
           "baseTree": "fedd649e589beb82d8fd56dc4f22ec8facb5768eae43c3ea403608e8d31e80d9",
-          "file": "Pixhawk-Analyzer-Patch-0.7.0-to-0.9.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.7.0-to-0.10.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "f838286ea845b649d5efa552accfc59185cb00e142747dde78f9fe6a0f4aa6bd",
-          "size": 2246724,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.9.0/Pixhawk-Analyzer-Patch-0.7.0-to-0.9.0-x64.exe"
+          "sha256": "c112295b074ba8f1c82a9ac086e6a2a358aebfb66f7e4a98e0b54cf86905d222",
+          "size": 6334821,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.10.0/Pixhawk-Analyzer-Patch-0.7.0-to-0.10.0-x64.exe"
         },
         "0.8.0": {
           "baseTree": "66324ed15b0bb94a1884c315dd579c3695e25b56d1396162af48f588e7998279",
-          "file": "Pixhawk-Analyzer-Patch-0.8.0-to-0.9.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.8.0-to-0.10.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "641cc8b39819cf3530cc2a23f6a0a1d21537a34e3e00bdede16f93fc33113bfe",
-          "size": 2224366,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.9.0/Pixhawk-Analyzer-Patch-0.8.0-to-0.9.0-x64.exe"
+          "sha256": "a2374fa952f2fec338a8d90fd9a8acde05a46b782ee3a533487a041efa7efa06",
+          "size": 6312347,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.10.0/Pixhawk-Analyzer-Patch-0.8.0-to-0.10.0-x64.exe"
+        },
+        "0.9.0": {
+          "baseTree": "66c6ff2d6613e1d24fa569a4236957453e847e6e1e698ee929b67a20958ae3d4",
+          "file": "Pixhawk-Analyzer-Patch-0.9.0-to-0.10.0-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "f868c3d4799b34284741818877f3dc8014f580e917780d6ad99a6c2ff0133656",
+          "size": 6308418,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.10.0/Pixhawk-Analyzer-Patch-0.9.0-to-0.10.0-x64.exe"
         }
       },
-      "sha256": "c721551de0ff531e0ea238e478b12f8c6099ce5965fe1e57210fb8966099197d",
-      "size": 56203692,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.9.0/Pixhawk-Analyzer-Setup-0.9.0-x64.exe"
+      "sha256": "7b479e5a521a3df72ad1213c5593937c5ee2753c8c66fc23955fb94b9733c628",
+      "size": 60287290,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.10.0/Pixhawk-Analyzer-Setup-0.10.0-x64.exe"
     }
   },
   "notes": {
-    "ar": "يمكن حفظ مقارنة العتاد الرسمية لأي اختبار مؤرشف بصيغة PDF. يتضمن التقرير نتائج الاختبار المسجلة وروابط الوثائق الرسمية.",
-    "en": "Export the official hardware comparison for any archived test directly to PDF. Reports include recorded test results and links to the source documents.",
-    "tr": "Test geçmişindeki eski ve yeni kayıtların resmî donanım karşılaştırması doğrudan PDF olarak kaydedilebilir. Rapor kayıtlı test sonuçlarını ve resmî belge bağlantılarını içerir."
+    "ar": "أُضيفت معارض صور للملفات الـ27 دون اتصال، وصور ورسومات تقنية قابلة للتكبير، ورسوم توضيحية بجانب المستشعرات.",
+    "en": "Added offline board galleries for all 27 profiles, enlarged photographs and technical drawings, and illustrative component images beside the sensors.",
+    "tr": "27 kart profili için çevrimdışı galeri, yakınlaştırılabilir fotoğraflar ve teknik çizimler ile sensörlerin yanında temsili parça görselleri eklendi."
   },
-  "published": "2026-12-14T14:00:55+00:00",
+  "published": "2026-12-14T14:34:24+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "tag": "pixhawk-analyzer-v0.9.0",
-  "version": "0.9.0",
-  "signature": "SBFsQ+LyHU3zRfvFWBCAYSYZKmxrEq6Y3MlBs+QmMvit93u0XoUAi1Pbj8uBPk0VEI+y7WaNA37aNg1fLQajgw=="
+  "sourceRevision": "sha256:d6ed1a75627e37b7de72a99a828c5f9ad54ad83ecc759f0eb0dec788fb507e44",
+  "tag": "pixhawk-analyzer-v0.10.0",
+  "version": "0.10.0",
+  "signature": "LQjiPqq6Dj1qYhaVIDNpQUBywk9qSTiL1qHsNKB6tyU4TmI89WmRqsQy3dwWOQoP6Qx1hd4zyvqQZP3ow7bM7w=="
 }
