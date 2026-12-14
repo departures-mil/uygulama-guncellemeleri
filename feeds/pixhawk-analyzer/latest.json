@@ -2,48 +2,48 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.10.0-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.11.0-x64.exe",
       "patches": {
-        "0.7.0": {
-          "baseTree": "fedd649e589beb82d8fd56dc4f22ec8facb5768eae43c3ea403608e8d31e80d9",
-          "file": "Pixhawk-Analyzer-Patch-0.7.0-to-0.10.0-x64.exe",
+        "0.10.0": {
+          "baseTree": "e3d53e481256e5bc2e8791e88d416294ccc95cbc85fa47716370abf53c486b12",
+          "file": "Pixhawk-Analyzer-Patch-0.10.0-to-0.11.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "c112295b074ba8f1c82a9ac086e6a2a358aebfb66f7e4a98e0b54cf86905d222",
-          "size": 6334821,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.10.0/Pixhawk-Analyzer-Patch-0.7.0-to-0.10.0-x64.exe"
+          "sha256": "3c74be9d47108537da8d857e8bbb21ec964794f7ad84c936a4a2a7777442e8b0",
+          "size": 7935953,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.11.0/Pixhawk-Analyzer-Patch-0.10.0-to-0.11.0-x64.exe"
         },
         "0.8.0": {
           "baseTree": "66324ed15b0bb94a1884c315dd579c3695e25b56d1396162af48f588e7998279",
-          "file": "Pixhawk-Analyzer-Patch-0.8.0-to-0.10.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.8.0-to-0.11.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "a2374fa952f2fec338a8d90fd9a8acde05a46b782ee3a533487a041efa7efa06",
-          "size": 6312347,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.10.0/Pixhawk-Analyzer-Patch-0.8.0-to-0.10.0-x64.exe"
+          "sha256": "ee4312979cef520da2384fc9de0e0b0b6a7a97a68a42bdd4792370cf14e10026",
+          "size": 12055134,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.11.0/Pixhawk-Analyzer-Patch-0.8.0-to-0.11.0-x64.exe"
         },
         "0.9.0": {
           "baseTree": "66c6ff2d6613e1d24fa569a4236957453e847e6e1e698ee929b67a20958ae3d4",
-          "file": "Pixhawk-Analyzer-Patch-0.9.0-to-0.10.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.9.0-to-0.11.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "f868c3d4799b34284741818877f3dc8014f580e917780d6ad99a6c2ff0133656",
-          "size": 6308418,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.10.0/Pixhawk-Analyzer-Patch-0.9.0-to-0.10.0-x64.exe"
+          "sha256": "df91bd02603d72a9c29e412e009799b380e471e4fa029e0c7c2c3b664b61a5f1",
+          "size": 12051529,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.11.0/Pixhawk-Analyzer-Patch-0.9.0-to-0.11.0-x64.exe"
         }
       },
-      "sha256": "7b479e5a521a3df72ad1213c5593937c5ee2753c8c66fc23955fb94b9733c628",
-      "size": 60287290,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.10.0/Pixhawk-Analyzer-Setup-0.10.0-x64.exe"
+      "sha256": "d411bd6f24102c06358d33002ba37a1a61c973da9dd0f402741bb0ad27eba90a",
+      "size": 66031117,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.11.0/Pixhawk-Analyzer-Setup-0.11.0-x64.exe"
     }
   },
   "notes": {
-    "ar": "أُضيفت معارض صور للملفات الـ27 دون اتصال، وصور ورسومات تقنية قابلة للتكبير، ورسوم توضيحية بجانب المستشعرات.",
-    "en": "Added offline board galleries for all 27 profiles, enlarged photographs and technical drawings, and illustrative component images beside the sensors.",
-    "tr": "27 kart profili için çevrimdışı galeri, yakınlaştırılabilir fotoğraflar ve teknik çizimler ile sensörlerin yanında temsili parça görselleri eklendi."
+    "ar": "أُضيف البحث في توزيع السنون لـ27 طرازًا مع اختيار اللوحة الحاملة، و304 جداول و1865 صفًا و69 صورة قابلة للتكبير دون اتصال.",
+    "en": "Added searchable pinouts for 27 profiles with carrier-board selection. Includes 304 connector tables, 1,865 pin rows and 69 sourced images zoomable offline.",
+    "tr": "27 profil için aranabilir pin dizilimi ve taşıyıcı kart seçimi. 304 bağlantı tablosu, 1865 pin satırı ve çevrimdışı yakınlaştırılabilen 69 kaynaklı görsel eklendi."
   },
-  "published": "2026-12-14T14:34:24+00:00",
+  "published": "2026-12-14T15:08:57+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "sourceRevision": "sha256:d6ed1a75627e37b7de72a99a828c5f9ad54ad83ecc759f0eb0dec788fb507e44",
-  "tag": "pixhawk-analyzer-v0.10.0",
-  "version": "0.10.0",
-  "signature": "LQjiPqq6Dj1qYhaVIDNpQUBywk9qSTiL1qHsNKB6tyU4TmI89WmRqsQy3dwWOQoP6Qx1hd4zyvqQZP3ow7bM7w=="
+  "sourceRevision": "sha256:850bacb4bdfbb749fcfed28217e481514a76003a4b2c44412506f29b5e6ac407",
+  "tag": "pixhawk-analyzer-v0.11.0",
+  "version": "0.11.0",
+  "signature": "kDUBkW26ASJoN0qf5DOkoaFv7EplXBtNvLAKVoLzxVknwhwey0EgO/nKXW0bPXKTEFYrK1JjVPlA9lyg/7jmoQ=="
 }
