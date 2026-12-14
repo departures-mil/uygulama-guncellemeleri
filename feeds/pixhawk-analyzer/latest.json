@@ -2,47 +2,47 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.8.0-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.9.0-x64.exe",
       "patches": {
-        "0.5.0": {
-          "baseTree": "0e39022f8164d1c3b55a2c5edabcb63c8aa8a46995e5478bc03a27f2b2601bed",
-          "file": "Pixhawk-Analyzer-Patch-0.5.0-to-0.8.0-x64.exe",
-          "format": "inno-msdelta-v1",
-          "sha256": "23335b133c19fb23eb1fa4e208c44c5e95d6d49fe649a3492b728ed747ac6802",
-          "size": 2327960,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.8.0/Pixhawk-Analyzer-Patch-0.5.0-to-0.8.0-x64.exe"
-        },
         "0.6.0": {
           "baseTree": "dc4d55d91601db4419dcac59f8a180d752ed62f2b224bc8bbdd707f6687ae04a",
-          "file": "Pixhawk-Analyzer-Patch-0.6.0-to-0.8.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.6.0-to-0.9.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "4e31af06f21e3e9b67faa8e5b0ff5b5b1c9030fd75002ef6ac553aa6a648ac25",
-          "size": 2307170,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.8.0/Pixhawk-Analyzer-Patch-0.6.0-to-0.8.0-x64.exe"
+          "sha256": "9d9336cf4e8643a1ec0f465759e31f12a0f5d2daf94dcbac0bacdb3c1395a176",
+          "size": 2300006,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.9.0/Pixhawk-Analyzer-Patch-0.6.0-to-0.9.0-x64.exe"
         },
         "0.7.0": {
           "baseTree": "fedd649e589beb82d8fd56dc4f22ec8facb5768eae43c3ea403608e8d31e80d9",
-          "file": "Pixhawk-Analyzer-Patch-0.7.0-to-0.8.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.7.0-to-0.9.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "94ba8142d78fec672d91618d9de65475fd6363d0407b89490c4ffe4da08fb35d",
-          "size": 2232259,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.8.0/Pixhawk-Analyzer-Patch-0.7.0-to-0.8.0-x64.exe"
+          "sha256": "f838286ea845b649d5efa552accfc59185cb00e142747dde78f9fe6a0f4aa6bd",
+          "size": 2246724,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.9.0/Pixhawk-Analyzer-Patch-0.7.0-to-0.9.0-x64.exe"
+        },
+        "0.8.0": {
+          "baseTree": "66324ed15b0bb94a1884c315dd579c3695e25b56d1396162af48f588e7998279",
+          "file": "Pixhawk-Analyzer-Patch-0.8.0-to-0.9.0-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "641cc8b39819cf3530cc2a23f6a0a1d21537a34e3e00bdede16f93fc33113bfe",
+          "size": 2224366,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.9.0/Pixhawk-Analyzer-Patch-0.8.0-to-0.9.0-x64.exe"
         }
       },
-      "sha256": "383e931956d289afa010aff5ef348a5d134c6e502bc8b7d26fe4998b0b1cd8d5",
-      "size": 56201204,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.8.0/Pixhawk-Analyzer-Setup-0.8.0-x64.exe"
+      "sha256": "c721551de0ff531e0ea238e478b12f8c6099ce5965fe1e57210fb8966099197d",
+      "size": 56203692,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.9.0/Pixhawk-Analyzer-Setup-0.9.0-x64.exe"
     }
   },
   "notes": {
-    "ar": "أُضيفت مكتبة عتاد دون اتصال لـ 27 طرازًا ومراجعة، وروابط للوثائق الرسمية ومقارنة في تقارير PDF. تُقارن السجلات السابقة والجديدة باستعمال قراءاتها الخاصة، وتُعرض القطع الخارجية وغير المقروءة بشكل منفصل.",
-    "en": "Added an offline hardware library for 27 model and revision profiles, official document links, and PDF comparison. New and historical archive entries are compared using their own readings. External and unreported parts are shown separately.",
-    "tr": "27 model ve revizyon için çevrimdışı donanım kütüphanesi, resmî belge bağlantıları ve PDF karşılaştırması eklendi. Eski ve yeni arşiv kayıtları kendi sensör okumalarıyla karşılaştırılır. Haricî ve okunamayan parçalar ayrı gösterilir."
+    "ar": "يمكن حفظ مقارنة العتاد الرسمية لأي اختبار مؤرشف بصيغة PDF. يتضمن التقرير نتائج الاختبار المسجلة وروابط الوثائق الرسمية.",
+    "en": "Export the official hardware comparison for any archived test directly to PDF. Reports include recorded test results and links to the source documents.",
+    "tr": "Test geçmişindeki eski ve yeni kayıtların resmî donanım karşılaştırması doğrudan PDF olarak kaydedilebilir. Rapor kayıtlı test sonuçlarını ve resmî belge bağlantılarını içerir."
   },
-  "published": "2026-12-14T13:47:24+00:00",
+  "published": "2026-12-14T14:00:55+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "tag": "pixhawk-analyzer-v0.8.0",
-  "version": "0.8.0",
-  "signature": "MQR4WrHTAb01QzLpfm1s7RHCikcIXHyi6hdxFUnD63Y+ccf9myWv1JUVD47q4n+GVw8vKrLWfbDlnq6zU+OipQ=="
+  "tag": "pixhawk-analyzer-v0.9.0",
+  "version": "0.9.0",
+  "signature": "SBFsQ+LyHU3zRfvFWBCAYSYZKmxrEq6Y3MlBs+QmMvit93u0XoUAi1Pbj8uBPk0VEI+y7WaNA37aNg1fLQajgw=="
 }
