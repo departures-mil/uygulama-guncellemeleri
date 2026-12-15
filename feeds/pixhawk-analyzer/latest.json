@@ -2,48 +2,48 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.11.1-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.11.2-x64.exe",
       "patches": {
         "0.10.0": {
           "baseTree": "e3d53e481256e5bc2e8791e88d416294ccc95cbc85fa47716370abf53c486b12",
-          "file": "Pixhawk-Analyzer-Patch-0.10.0-to-0.11.1-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.10.0-to-0.11.2-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "6e84c4f70b9cb728737db402a87747b7d96a8277e06aaceaafd1d6f9e383aec1",
-          "size": 7935957,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.11.1/Pixhawk-Analyzer-Patch-0.10.0-to-0.11.1-x64.exe"
+          "sha256": "4f0c500c5bb03582a8a2482908dde9a209576cbaff997db01ec4580a8e961094",
+          "size": 7941460,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.11.2/Pixhawk-Analyzer-Patch-0.10.0-to-0.11.2-x64.exe"
         },
         "0.11.0": {
           "baseTree": "e36cfa7111fa57ee5ecf57d07f24c778253ca53c36c75a2b158c1b43006cb2cc",
-          "file": "Pixhawk-Analyzer-Patch-0.11.0-to-0.11.1-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.11.0-to-0.11.2-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "b0e98c583f256a5e3445b0303966dc367c7d24624209abebbbe2a166963fe214",
-          "size": 2145313,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.11.1/Pixhawk-Analyzer-Patch-0.11.0-to-0.11.1-x64.exe"
+          "sha256": "d933457fcdc9bfafba29ff7036f0c04d1c04bf09dae865f0430dc6aaaa51d8e7",
+          "size": 2175073,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.11.2/Pixhawk-Analyzer-Patch-0.11.0-to-0.11.2-x64.exe"
         },
-        "0.9.0": {
-          "baseTree": "66c6ff2d6613e1d24fa569a4236957453e847e6e1e698ee929b67a20958ae3d4",
-          "file": "Pixhawk-Analyzer-Patch-0.9.0-to-0.11.1-x64.exe",
+        "0.11.1": {
+          "baseTree": "d9d0f757a6b485cb63bd1dc1b118fc01a0fccdddf2fa3f0d26f22a7bd9453450",
+          "file": "Pixhawk-Analyzer-Patch-0.11.1-to-0.11.2-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "9582c60340ff5dbba5c38da5439434dbb35bf591caaca11e7c812ba67aba1e94",
-          "size": 12051546,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.11.1/Pixhawk-Analyzer-Patch-0.9.0-to-0.11.1-x64.exe"
+          "sha256": "1a8028ef9e23a6d39fbc1e27ef9ed51e7569b6fbbbea67ae574b08934e24de97",
+          "size": 2173698,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.11.2/Pixhawk-Analyzer-Patch-0.11.1-to-0.11.2-x64.exe"
         }
       },
-      "sha256": "de2099a3eb236465359c13873bacd45470cf328088ce6c17adcfe45a8d74e20e",
-      "size": 66031159,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.11.1/Pixhawk-Analyzer-Setup-0.11.1-x64.exe"
+      "sha256": "5930bbcb99308a8e6dbbb6e006481eef08b35148b76c56090a499215f0c434ee",
+      "size": 66037366,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.11.2/Pixhawk-Analyzer-Setup-0.11.2-x64.exe"
     }
   },
   "notes": {
-    "ar": "يبدأ Pixhawk Analyzer بملء الشاشة عند كل تشغيل. اضغط F11 أو Esc للعودة إلى وضع النافذة.",
-    "en": "Pixhawk Analyzer starts in full screen every time. Press F11 or Esc to return to windowed mode.",
-    "tr": "Pixhawk Analyzer her açılışta tam ekran başlar. F11 veya Esc ile pencere görünümüne dönülebilir."
+    "ar": "يمكنك البحث عن الكلمات في الشاشة الحالية لتطبيق ويندوز باستخدام Ctrl+F.",
+    "en": "Use Ctrl+F to find words on the current screen in the Windows app.",
+    "tr": "Windows uygulamasında Ctrl+F ile ekrandaki kelimeleri arayabilirsiniz."
   },
-  "published": "2026-12-14T15:15:59+00:00",
+  "published": "2026-12-15T20:26:08+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "sourceRevision": "sha256:653242699beedb7088ed01fc8134f73026d7103440081c736db4d0cf8ed5d049",
-  "tag": "pixhawk-analyzer-v0.11.1",
-  "version": "0.11.1",
-  "signature": "bC/VUEBIo+kdCh3ivHAzXTY/RpKKAbdsEdI2V2Rsh9sMqr7pJ6AH+ZlnWyVvoNhNVdT698dGXDbTq6ZTIJ3byw=="
+  "sourceRevision": "sha256:912286a83f98c3219650aaf45b14c274dea3c0182c89408ca197572eff6bff45",
+  "tag": "pixhawk-analyzer-v0.11.2",
+  "version": "0.11.2",
+  "signature": "w+KFEeTILlIvXdXFb+I9zzanjjieozhc/WoUke8A7C9XjL3an/HhafEL0CqaI9jAOTTEQgZ1mnPPE9ezO6JaGQ=="
 }
