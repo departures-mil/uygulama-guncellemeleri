@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "app": "merkezi-servis",
+  "version": "1.3.1",
+  "published": "2026-12-15T20:32:57.167Z",
+  "notes": {
+    "tr": "Windows uygulamasında Ctrl+F ile ekrandaki kelimeleri arayabilirsiniz.",
+    "en": "Use Ctrl+F to find words on the current screen in the Windows app.",
+    "ar": "يمكنك البحث عن الكلمات في الشاشة الحالية لتطبيق ويندوز باستخدام Ctrl+F."
+  },
+  "minVersion": "1.2.3",
+  "assets": {
+    "win-app": {
+      "file": "MerkeziServis-1.3.1-win-app.asar",
+      "size": 2387751,
+      "sha256": "75df78b6d6ac9126e746fafde4a2f216cd570bc6e7e98ded27ff634eb98c67e4",
+      "patches": {
+        "1.3.0": {
+          "file": "MerkeziServis-win-app.patch-from-1.3.0.bin",
+          "size": 7056,
+          "sha256": "87c90dd7cb8cfe1d4733797b67d05131e1c6608f257057a5a9798ba9a966f25b",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-app.patch-from-1.3.0.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-merkezi-servis/MerkeziServis-win-app.patch-from-1.3.0.bin"
+        },
+        "1.2.4": {
+          "file": "MerkeziServis-win-app.patch-from-1.2.4.bin",
+          "size": 37325,
+          "sha256": "3ef979b1e04a03f66e9baf6980367ea56f067bdde15be9600d4a114e7f268956",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-app.patch-from-1.2.4.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-merkezi-servis/MerkeziServis-win-app.patch-from-1.2.4.bin"
+        },
+        "1.2.3": {
+          "file": "MerkeziServis-win-app.patch-from-1.2.3.bin",
+          "size": 37325,
+          "sha256": "7b0a95b498d62beacb5489b37f0bb6cf7978474b88354dc94e04495bbef5e38d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-app.patch-from-1.2.3.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-merkezi-servis/MerkeziServis-win-app.patch-from-1.2.3.bin"
+        },
+        "1.2.2": {
+          "file": "MerkeziServis-win-app.patch-from-1.2.2.bin",
+          "size": 81182,
+          "sha256": "251cdaaf52f1d63e19d54ac795b5e3fb2e55a6008e258ffdd9cad81c84c7c59d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-app.patch-from-1.2.2.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-merkezi-servis/MerkeziServis-win-app.patch-from-1.2.2.bin"
+        },
+        "1.2.1": {
+          "file": "MerkeziServis-win-app.patch-from-1.2.1.bin",
+          "size": 85010,
+          "sha256": "071569c6b7aa234022b719a1bf2feb1a22567ef9ea5e2e3323910e0dabc065a5",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-app.patch-from-1.2.1.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-merkezi-servis/MerkeziServis-win-app.patch-from-1.2.1.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-1.3.1-win-app.asar",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-merkezi-servis/MerkeziServis-1.3.1-win-app.asar"
+    },
+    "win-setup": {
+      "file": "MerkeziServis-1.3.1-win-setup.exe",
+      "size": 82743865,
+      "sha256": "2955368f74a3bfee7db31f5ff83f310ee59792c56304d93b8b81b74a9bc7a909",
+      "patches": {
+        "1.3.0": {
+          "file": "MerkeziServis-win-setup.patch-from-1.3.0.bin",
+          "size": 863375,
+          "sha256": "e89f59c04a9e07911f4d2e70778f0e94eff5b994b49747fb71753509cac5d845",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-setup.patch-from-1.3.0.bin"
+        },
+        "1.2.4": {
+          "file": "MerkeziServis-win-setup.patch-from-1.2.4.bin",
+          "size": 863341,
+          "sha256": "6c889d2196c8fa8132fc093e8056f72b3e9c775e71af3cdf49e28cf9a5fae127",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-setup.patch-from-1.2.4.bin"
+        },
+        "1.2.3": {
+          "file": "MerkeziServis-win-setup.patch-from-1.2.3.bin",
+          "size": 863287,
+          "sha256": "536c25296cd841a3b138ab1f1518deaf36b9ff84a0e1fe24090d514b3cfe32fb",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-setup.patch-from-1.2.3.bin"
+        },
+        "1.2.2": {
+          "file": "MerkeziServis-win-setup.patch-from-1.2.2.bin",
+          "size": 895020,
+          "sha256": "1b0c10217e9e5c0a4721d4765e38bc707c95e1c16be96ffbedcebab70b70dcef",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-setup.patch-from-1.2.2.bin"
+        },
+        "1.2.1": {
+          "file": "MerkeziServis-win-setup.patch-from-1.2.1.bin",
+          "size": 895183,
+          "sha256": "575002e44739e17bff588c0694f0518b036730c0e5182ab0afa7585d553d1bc9",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-setup.patch-from-1.2.1.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-1.3.1-win-setup.exe"
+    }
+  },
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/merkezi-servis",
+  "tag": "merkezi-servis-v1.3.1"
+}
