@@ -1,99 +1,99 @@
 {
   "schema": 1,
   "app": "merkezi-servis",
-  "version": "1.3.0",
-  "published": "2026-12-04T03:37:19.462Z",
+  "version": "1.3.1",
+  "published": "2026-12-15T20:32:57.167Z",
   "notes": {
-    "tr": "Yeni: ✦ Danışman — kayıtlarınız hakkında soru sorun (kim nerede, değişim günleri, gruplar, hatlar, nöbetteki şoförler, süresi dolan araç belgeleri). İnternet ve kendi yapay zekâ anahtarınız varsa çevrim içi yanıt verir (Gemini, OpenAI, Claude ya da Groq); yoksa yerleşik danışman kayıtlardan çevrim dışı yanıtlar. Yanıt sorunun dilinde verilir. Anahtar Ayarlar → Danışman kartından girilir ve yalnız bu bilgisayarda saklanır; yapay zekâ kullanımınız Kullanım Limitleri kartında görünür. Danışman, Ayarlar → Modüller'den kapatılabilir. Kayıtlara dokunulmaz.",
-    "en": "New: ✦ Advisor — ask about your records (who is where, changeover days, groups, lines, drivers on duty, expiring vehicle documents). With internet and your own AI key it answers online (Gemini, OpenAI, Claude or Groq); otherwise the built-in advisor answers offline from the records. Answers come in the language of the question. The key is entered in Settings → Advisor and stored only on this computer; your AI usage is shown in the Usage Limits card. The Advisor can be turned off in Settings → Modules. Records are not touched.",
-    "ar": "جديد: ✦ المستشار — اسأل عن سجلاتك (من أين، أيام التبديل، المجموعات، الخطوط، السائقون المناوبون، وثائق المركبات التي تنتهي). عند توفر الإنترنت ومفتاح الذكاء الاصطناعي الخاص بك يجيب عبر الإنترنت (Gemini أو OpenAI أو Claude أو Groq)؛ وإلا يجيب المستشار المدمج دون اتصال من السجلات. تأتي الإجابة بلغة السؤال. يُدخل المفتاح من الإعدادات ← بطاقة المستشار ويُحفظ على هذا الحاسوب فقط؛ ويظهر استخدامك للذكاء الاصطناعي في بطاقة حدود الاستخدام. يمكن إيقاف المستشار من الإعدادات ← الوحدات. لا تُمَسّ السجلات."
+    "tr": "Windows uygulamasında Ctrl+F ile ekrandaki kelimeleri arayabilirsiniz.",
+    "en": "Use Ctrl+F to find words on the current screen in the Windows app.",
+    "ar": "يمكنك البحث عن الكلمات في الشاشة الحالية لتطبيق ويندوز باستخدام Ctrl+F."
   },
   "minVersion": "1.2.3",
   "assets": {
     "win-app": {
-      "file": "MerkeziServis-1.3.0-win-app.asar",
-      "size": 2379591,
-      "sha256": "8b5c86b508c56fa5f1143e4a98ff027161a824ede45f7bf199db6cc542a4ae6a",
+      "file": "MerkeziServis-1.3.1-win-app.asar",
+      "size": 2387751,
+      "sha256": "75df78b6d6ac9126e746fafde4a2f216cd570bc6e7e98ded27ff634eb98c67e4",
       "patches": {
+        "1.3.0": {
+          "file": "MerkeziServis-win-app.patch-from-1.3.0.bin",
+          "size": 7056,
+          "sha256": "87c90dd7cb8cfe1d4733797b67d05131e1c6608f257057a5a9798ba9a966f25b",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-app.patch-from-1.3.0.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-merkezi-servis/MerkeziServis-win-app.patch-from-1.3.0.bin"
+        },
         "1.2.4": {
           "file": "MerkeziServis-win-app.patch-from-1.2.4.bin",
-          "size": 33874,
-          "sha256": "fccf9cf767413272aeb0c16129ca41f37338a28e033f13606ff987b7fe24cedd",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.0/MerkeziServis-win-app.patch-from-1.2.4.bin",
+          "size": 37325,
+          "sha256": "3ef979b1e04a03f66e9baf6980367ea56f067bdde15be9600d4a114e7f268956",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-app.patch-from-1.2.4.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-merkezi-servis/MerkeziServis-win-app.patch-from-1.2.4.bin"
         },
         "1.2.3": {
           "file": "MerkeziServis-win-app.patch-from-1.2.3.bin",
-          "size": 33853,
-          "sha256": "faa1c10f34fcc1b1e0f4feadfcb206c41cb57d4c480f755aa800e741f1f7addc",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.0/MerkeziServis-win-app.patch-from-1.2.3.bin",
+          "size": 37325,
+          "sha256": "7b0a95b498d62beacb5489b37f0bb6cf7978474b88354dc94e04495bbef5e38d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-app.patch-from-1.2.3.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-merkezi-servis/MerkeziServis-win-app.patch-from-1.2.3.bin"
         },
         "1.2.2": {
           "file": "MerkeziServis-win-app.patch-from-1.2.2.bin",
-          "size": 77738,
-          "sha256": "6388806114abc2cfab28662bef6795ba040509a66987907e5397fc8d13823f9e",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.0/MerkeziServis-win-app.patch-from-1.2.2.bin",
+          "size": 81182,
+          "sha256": "251cdaaf52f1d63e19d54ac795b5e3fb2e55a6008e258ffdd9cad81c84c7c59d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-app.patch-from-1.2.2.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-merkezi-servis/MerkeziServis-win-app.patch-from-1.2.2.bin"
         },
         "1.2.1": {
           "file": "MerkeziServis-win-app.patch-from-1.2.1.bin",
-          "size": 81488,
-          "sha256": "c0062c75346aee0d72e629fa917ec864f2e943d35ef9cd275ea5201b920cd371",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.0/MerkeziServis-win-app.patch-from-1.2.1.bin",
+          "size": 85010,
+          "sha256": "071569c6b7aa234022b719a1bf2feb1a22567ef9ea5e2e3323910e0dabc065a5",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-app.patch-from-1.2.1.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-merkezi-servis/MerkeziServis-win-app.patch-from-1.2.1.bin"
-        },
-        "1.2.0": {
-          "file": "MerkeziServis-win-app.patch-from-1.2.0.bin",
-          "size": 259789,
-          "sha256": "ddb95219a0e4d4ea662304bdf028635e4db8f280bd80e4026441811fcfcf092d",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.0/MerkeziServis-win-app.patch-from-1.2.0.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-merkezi-servis/MerkeziServis-win-app.patch-from-1.2.0.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.0/MerkeziServis-1.3.0-win-app.asar",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-merkezi-servis/MerkeziServis-1.3.0-win-app.asar"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-1.3.1-win-app.asar",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-merkezi-servis/MerkeziServis-1.3.1-win-app.asar"
     },
     "win-setup": {
-      "file": "MerkeziServis-1.3.0-win-setup.exe",
-      "size": 82741530,
-      "sha256": "b8a111a85a7b1555c2dd45cda2336711e173a3daec24750dda3d17cabd05e3e8",
+      "file": "MerkeziServis-1.3.1-win-setup.exe",
+      "size": 82743865,
+      "sha256": "2955368f74a3bfee7db31f5ff83f310ee59792c56304d93b8b81b74a9bc7a909",
       "patches": {
+        "1.3.0": {
+          "file": "MerkeziServis-win-setup.patch-from-1.3.0.bin",
+          "size": 863375,
+          "sha256": "e89f59c04a9e07911f4d2e70778f0e94eff5b994b49747fb71753509cac5d845",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-setup.patch-from-1.3.0.bin"
+        },
         "1.2.4": {
           "file": "MerkeziServis-win-setup.patch-from-1.2.4.bin",
-          "size": 860647,
-          "sha256": "2d22272cc264cbdbb4ecc98343594c09a091042fa8edd8a51272a2280decce06",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.0/MerkeziServis-win-setup.patch-from-1.2.4.bin"
+          "size": 863341,
+          "sha256": "6c889d2196c8fa8132fc093e8056f72b3e9c775e71af3cdf49e28cf9a5fae127",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-setup.patch-from-1.2.4.bin"
         },
         "1.2.3": {
           "file": "MerkeziServis-win-setup.patch-from-1.2.3.bin",
-          "size": 860694,
-          "sha256": "a7e2c9e2faca19dcef48df90f0d12fb4461e29bcdbc00d967aaa03728640829f",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.0/MerkeziServis-win-setup.patch-from-1.2.3.bin"
+          "size": 863287,
+          "sha256": "536c25296cd841a3b138ab1f1518deaf36b9ff84a0e1fe24090d514b3cfe32fb",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-setup.patch-from-1.2.3.bin"
         },
         "1.2.2": {
           "file": "MerkeziServis-win-setup.patch-from-1.2.2.bin",
-          "size": 859352,
-          "sha256": "94fa859aa413df7566346e9c681066a5d81dfe83bf1fc5903d53493305cda6d8",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.0/MerkeziServis-win-setup.patch-from-1.2.2.bin"
+          "size": 895020,
+          "sha256": "1b0c10217e9e5c0a4721d4765e38bc707c95e1c16be96ffbedcebab70b70dcef",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-setup.patch-from-1.2.2.bin"
         },
         "1.2.1": {
           "file": "MerkeziServis-win-setup.patch-from-1.2.1.bin",
-          "size": 859519,
-          "sha256": "fef2e161953c8fc057f420db70ecdbc9b8fbf81e139ae27b4675f0c415ebcaa1",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.0/MerkeziServis-win-setup.patch-from-1.2.1.bin"
-        },
-        "1.2.0": {
-          "file": "MerkeziServis-win-setup.patch-from-1.2.0.bin",
-          "size": 1896181,
-          "sha256": "e0cddcc12364083f7c5a65199046da119746c97960a1a1ee7ac301c71c801a20",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.0/MerkeziServis-win-setup.patch-from-1.2.0.bin"
+          "size": 895183,
+          "sha256": "575002e44739e17bff588c0694f0518b036730c0e5182ab0afa7585d553d1bc9",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-win-setup.patch-from-1.2.1.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.0/MerkeziServis-1.3.0-win-setup.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/merkezi-servis-v1.3.1/MerkeziServis-1.3.1-win-setup.exe"
     }
   },
   "repo": "uygulama-guncellemeleri",
   "sourceRepo": "departures-mil/merkezi-servis",
-  "tag": "merkezi-servis-v1.3.0"
+  "tag": "merkezi-servis-v1.3.1"
 }
