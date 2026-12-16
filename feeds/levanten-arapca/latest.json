@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "app": "levanten-arapca",
-  "version": "1.0.8",
-  "published": "2026-12-15T20:32:15.795Z",
+  "version": "1.0.10",
+  "published": "2026-12-16T14:23:31.057Z",
   "notes": {
     "tr": "Windows uygulamasında Ctrl+F ile ekrandaki kelimeleri arayabilirsiniz.",
     "en": "Use Ctrl+F to find words on the current screen in the Windows app.",
@@ -11,89 +11,89 @@
   "minVersion": "1.0.0",
   "assets": {
     "win-app": {
-      "file": "LevantenArapca-1.0.8-win-app.asar",
-      "size": 1713487,
-      "sha256": "5cad156eff87868eec4757534be5057c4c7ce60db73cb8fc9a619b2dca06c578",
+      "file": "LevantenArapca-1.0.10-win-app.asar",
+      "size": 1719235,
+      "sha256": "d046e626c946e5794ba97f09fab2333ccb572c1d4f6882d1150759d5856952e8",
       "patches": {
+        "1.0.9": {
+          "file": "LevantenArapca-win-app.patch-from-1.0.9.bin",
+          "size": 4527,
+          "sha256": "7dfd8d02df8c568ebaa782aa39a2ba760c2abc466801058e1c9f6b237196edba",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.10/LevantenArapca-win-app.patch-from-1.0.9.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-levanten-arapca/LevantenArapca-win-app.patch-from-1.0.9.bin"
+        },
+        "1.0.8": {
+          "file": "LevantenArapca-win-app.patch-from-1.0.8.bin",
+          "size": 12441,
+          "sha256": "ed296c2f3d1142aee5ad69b1a402e6d35d94e4fd1224a81630a994cc899a7031",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.10/LevantenArapca-win-app.patch-from-1.0.8.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-levanten-arapca/LevantenArapca-win-app.patch-from-1.0.8.bin"
+        },
         "1.0.7": {
           "file": "LevantenArapca-win-app.patch-from-1.0.7.bin",
-          "size": 7613,
-          "sha256": "7c425e76c17c4bcaf0c938e5be62a90b7678153251b55a0832eca518de61f4ae",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.8/LevantenArapca-win-app.patch-from-1.0.7.bin",
+          "size": 17035,
+          "sha256": "87132c319d0a54e4f6fa52822159e8a1872f9b93b0b07f63994ecb153eda137d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.10/LevantenArapca-win-app.patch-from-1.0.7.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-levanten-arapca/LevantenArapca-win-app.patch-from-1.0.7.bin"
         },
         "1.0.6": {
           "file": "LevantenArapca-win-app.patch-from-1.0.6.bin",
-          "size": 27603,
-          "sha256": "40830b420de7203a4b4269bed22e88f7f91f02ee64545b1d548db8eb7cabab2c",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.8/LevantenArapca-win-app.patch-from-1.0.6.bin",
+          "size": 36471,
+          "sha256": "acd71798ca4ca9abd1e6126429c40fe05f9edd0c1a5b0a11d12f9f96bf998433",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.10/LevantenArapca-win-app.patch-from-1.0.6.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-levanten-arapca/LevantenArapca-win-app.patch-from-1.0.6.bin"
         },
         "1.0.5": {
           "file": "LevantenArapca-win-app.patch-from-1.0.5.bin",
-          "size": 49181,
-          "sha256": "4f4a95003c9eee86d63ac7b839de0b0889f4863ee60b372c1f334718a3651306",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.8/LevantenArapca-win-app.patch-from-1.0.5.bin",
+          "size": 58039,
+          "sha256": "43ef668e1789d86d371cd2ac96e686c278dcc9883aa198e6376ffae89b2a10e3",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.10/LevantenArapca-win-app.patch-from-1.0.5.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-levanten-arapca/LevantenArapca-win-app.patch-from-1.0.5.bin"
-        },
-        "1.0.4": {
-          "file": "LevantenArapca-win-app.patch-from-1.0.4.bin",
-          "size": 56308,
-          "sha256": "6246132ca4e90e4afb96bba9e4151a8585c9299bf2c0aa3a2f79efe913a19fcd",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.8/LevantenArapca-win-app.patch-from-1.0.4.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-levanten-arapca/LevantenArapca-win-app.patch-from-1.0.4.bin"
-        },
-        "1.0.3": {
-          "file": "LevantenArapca-win-app.patch-from-1.0.3.bin",
-          "size": 58437,
-          "sha256": "2aedb49a2d699784178dc7a9d06518d280d2e04c59e52bf170764e0e49cd94e5",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.8/LevantenArapca-win-app.patch-from-1.0.3.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-levanten-arapca/LevantenArapca-win-app.patch-from-1.0.3.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.8/LevantenArapca-1.0.8-win-app.asar",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-levanten-arapca/LevantenArapca-1.0.8-win-app.asar"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.10/LevantenArapca-1.0.10-win-app.asar",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-levanten-arapca/LevantenArapca-1.0.10-win-app.asar"
     },
     "win-setup": {
-      "file": "LevantenArapca-1.0.8-win-setup.exe",
-      "size": 82544886,
-      "sha256": "21f5f2ffb4eda5e5504f53290b6db7c297aa99f69777ccc657f9740161af37db",
+      "file": "LevantenArapca-1.0.10-win-setup.exe",
+      "size": 82546176,
+      "sha256": "8877dc55f7f835e30a64ad54859eb8c09ed251cafa0a9e9a4e45bdc82ecec414",
       "patches": {
+        "1.0.9": {
+          "file": "LevantenArapca-win-setup.patch-from-1.0.9.bin",
+          "size": 1752002,
+          "sha256": "5ce58fa3fbaf140d0cd24ace0ac2ba4a205243f30ab4a4c96d568baa993eb95f",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.10/LevantenArapca-win-setup.patch-from-1.0.9.bin"
+        },
+        "1.0.8": {
+          "file": "LevantenArapca-win-setup.patch-from-1.0.8.bin",
+          "size": 1757521,
+          "sha256": "82d69690097938151532828782999dada165342d48c70e3a9a1aebd2201d62bf",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.10/LevantenArapca-win-setup.patch-from-1.0.8.bin"
+        },
         "1.0.7": {
           "file": "LevantenArapca-win-setup.patch-from-1.0.7.bin",
-          "size": 671619,
-          "sha256": "f8bc7e143640e7f1c87a2d46b21869de40e3696b2ccd0eec35f5b0a170e1b08e",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.8/LevantenArapca-win-setup.patch-from-1.0.7.bin"
+          "size": 1759037,
+          "sha256": "477b975afebf6473d0c1ed17c32a7637c21cb50390705633eb6b876f02a9e752",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.10/LevantenArapca-win-setup.patch-from-1.0.7.bin"
         },
         "1.0.6": {
           "file": "LevantenArapca-win-setup.patch-from-1.0.6.bin",
-          "size": 690805,
-          "sha256": "43b2a736b82cb562372ffa39b413484b400c107e499f105aaa6c69dc673c0736",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.8/LevantenArapca-win-setup.patch-from-1.0.6.bin"
+          "size": 1778208,
+          "sha256": "30e46eb6712cfd625f4ff91b151c05996afdb3e95594d448e3f2f243095bedc2",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.10/LevantenArapca-win-setup.patch-from-1.0.6.bin"
         },
         "1.0.5": {
           "file": "LevantenArapca-win-setup.patch-from-1.0.5.bin",
-          "size": 694589,
-          "sha256": "ca441cc74c6ae5fc54860382d8924663ae53ab7a2bd6e2ce954874bd4cf21800",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.8/LevantenArapca-win-setup.patch-from-1.0.5.bin"
-        },
-        "1.0.4": {
-          "file": "LevantenArapca-win-setup.patch-from-1.0.4.bin",
-          "size": 699311,
-          "sha256": "12adac0f092244004cd1151fe8568414a6faad3385b6dc1fa57fbc671204d8ac",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.8/LevantenArapca-win-setup.patch-from-1.0.4.bin"
-        },
-        "1.0.3": {
-          "file": "LevantenArapca-win-setup.patch-from-1.0.3.bin",
-          "size": 731866,
-          "sha256": "a89e4b9e32964d92b53d7f9d847cec019acd518d5069dee3f6788a3e1dda80aa",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.8/LevantenArapca-win-setup.patch-from-1.0.3.bin"
+          "size": 1778969,
+          "sha256": "eec7a139dc4919917fe4e688e688a85a05e31e5f79ce99c55329993d496e790d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.10/LevantenArapca-win-setup.patch-from-1.0.5.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.8/LevantenArapca-1.0.8-win-setup.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/levanten-arapca-v1.0.10/LevantenArapca-1.0.10-win-setup.exe"
     }
   },
   "repo": "uygulama-guncellemeleri",
   "sourceRepo": "departures-mil/levanten-arapca",
-  "tag": "levanten-arapca-v1.0.8"
+  "tag": "levanten-arapca-v1.0.10"
 }
