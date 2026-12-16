@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "app": "sinav-hazirlama",
+  "version": "1.12.0",
+  "published": "2026-12-16T14:30:06.969Z",
+  "notes": {
+    "tr": "Sınav hazırlama sihirbazı sınıf ve konu planından taslak çıkarır, uyarıları gösterir ve kitapçıkları, cevap anahtarını ve optik formları tek klasöre kaydeder. Puan düzeltme, optik ve canlı sınav puanlarını önce ve sonra gösterir, iptalleri ve birden fazla doğru şıkkı gerekçesiyle saklar.",
+    "en": "The exam wizard creates a draft from a class and topic plan, shows review warnings, and saves booklets, answer keys, and answer sheets in one folder. Score correction previews old and new scores for scanned sheets and live exams, recording exclusions and multiple accepted choices with a reason.",
+    "ar": "ينشئ معالج الاختبار مسودة من خطة الصف والمواضيع ويعرض التنبيهات ويحفظ الكتيبات ومفاتيح الإجابة والنماذج في مجلد واحد. يعرض تصحيح الدرجات النتيجة قبل التعديل وبعده للأوراق والجلسات المباشرة ويسجل الأسئلة المستبعدة والخيارات المقبولة مع السبب."
+  },
+  "minVersion": "1.10.2",
+  "assets": {
+    "win-app": {
+      "file": "SinavHazirlama-1.12.0-win-app.asar",
+      "size": 45038154,
+      "sha256": "082e40124979c6b99f0c6aaa8630074e4bb1e0988ca52a30d18071d871906d9e",
+      "patches": {
+        "1.11.5": {
+          "file": "SinavHazirlama-win-app.patch-from-1.11.5.bin",
+          "size": 48811,
+          "sha256": "2af3f63fa73ac2492b26ea92878a94caba0242d52d64b0a8282503df0fa163d6",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.12.0/SinavHazirlama-win-app.patch-from-1.11.5.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-sinav-hazirlama/SinavHazirlama-win-app.patch-from-1.11.5.bin"
+        },
+        "1.11.4": {
+          "file": "SinavHazirlama-win-app.patch-from-1.11.4.bin",
+          "size": 56188,
+          "sha256": "3810836b9786a73e8363e76bd9ee360eb891d598aca5fa1c76b43c4ddc0ad07f",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.12.0/SinavHazirlama-win-app.patch-from-1.11.4.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-sinav-hazirlama/SinavHazirlama-win-app.patch-from-1.11.4.bin"
+        },
+        "1.11.3": {
+          "file": "SinavHazirlama-win-app.patch-from-1.11.3.bin",
+          "size": 66723,
+          "sha256": "75b981db59babd2cd3c008ee4e04a7578cf488b4e29e143f905ae3fe1fbf709d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.12.0/SinavHazirlama-win-app.patch-from-1.11.3.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-sinav-hazirlama/SinavHazirlama-win-app.patch-from-1.11.3.bin"
+        },
+        "1.11.2": {
+          "file": "SinavHazirlama-win-app.patch-from-1.11.2.bin",
+          "size": 73783,
+          "sha256": "728cf94f0ac42a132200de810ba92673d3f1e25a1f894dc807d0caf02353413d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.12.0/SinavHazirlama-win-app.patch-from-1.11.2.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-sinav-hazirlama/SinavHazirlama-win-app.patch-from-1.11.2.bin"
+        },
+        "1.11.1": {
+          "file": "SinavHazirlama-win-app.patch-from-1.11.1.bin",
+          "size": 130199,
+          "sha256": "a24cff7b529dadb56a5b83fa26141e184031035c367543f62b3fffc1474b3e15",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.12.0/SinavHazirlama-win-app.patch-from-1.11.1.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-sinav-hazirlama/SinavHazirlama-win-app.patch-from-1.11.1.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.12.0/SinavHazirlama-1.12.0-win-app.asar",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-sinav-hazirlama/SinavHazirlama-1.12.0-win-app.asar"
+    },
+    "win-setup": {
+      "file": "SinavHazirlama-1.12.0-win-setup.exe",
+      "size": 107373569,
+      "sha256": "007d320660295601472b0bdbad2b59893d9e117b9dd7ff35e7d6a2ead47037fd",
+      "patches": {
+        "1.11.5": {
+          "file": "SinavHazirlama-win-setup.patch-from-1.11.5.bin",
+          "size": 12059583,
+          "sha256": "e19a124c001e15a7bf39ffde9b027fb4bb72e56cc0d032749dc3c21872990425",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.12.0/SinavHazirlama-win-setup.patch-from-1.11.5.bin"
+        },
+        "1.11.4": {
+          "file": "SinavHazirlama-win-setup.patch-from-1.11.4.bin",
+          "size": 12261165,
+          "sha256": "792c9476ae1068cf0f5cf24e7bb9f6b4639c53986b78c294679e34e76c8f5345",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.12.0/SinavHazirlama-win-setup.patch-from-1.11.4.bin"
+        },
+        "1.11.3": {
+          "file": "SinavHazirlama-win-setup.patch-from-1.11.3.bin",
+          "size": 12171190,
+          "sha256": "0ae5c6135d637648fada1bf7140b083b673128ff1682d1022ff8d76df51904af",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.12.0/SinavHazirlama-win-setup.patch-from-1.11.3.bin"
+        },
+        "1.11.2": {
+          "file": "SinavHazirlama-win-setup.patch-from-1.11.2.bin",
+          "size": 12450749,
+          "sha256": "4b042eda44829543559f4f2cf62b68aa69274e764ec583e9369f8d86478a5b9d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.12.0/SinavHazirlama-win-setup.patch-from-1.11.2.bin"
+        },
+        "1.11.1": {
+          "file": "SinavHazirlama-win-setup.patch-from-1.11.1.bin",
+          "size": 12642487,
+          "sha256": "72a0aa3d2a27862b512ec77351533e3b0f24b0fc1af1ca8e0dc7a524a5b02160",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.12.0/SinavHazirlama-win-setup.patch-from-1.11.1.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/sinav-hazirlama-v1.12.0/SinavHazirlama-1.12.0-win-setup.exe"
+    }
+  },
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/sinav-hazirlama",
+  "tag": "sinav-hazirlama-v1.12.0"
+}
