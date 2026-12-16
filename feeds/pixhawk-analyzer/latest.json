@@ -2,48 +2,48 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.11.2-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.12.0-x64.exe",
       "patches": {
-        "0.10.0": {
-          "baseTree": "e3d53e481256e5bc2e8791e88d416294ccc95cbc85fa47716370abf53c486b12",
-          "file": "Pixhawk-Analyzer-Patch-0.10.0-to-0.11.2-x64.exe",
-          "format": "inno-msdelta-v1",
-          "sha256": "4f0c500c5bb03582a8a2482908dde9a209576cbaff997db01ec4580a8e961094",
-          "size": 7941460,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.11.2/Pixhawk-Analyzer-Patch-0.10.0-to-0.11.2-x64.exe"
-        },
         "0.11.0": {
           "baseTree": "e36cfa7111fa57ee5ecf57d07f24c778253ca53c36c75a2b158c1b43006cb2cc",
-          "file": "Pixhawk-Analyzer-Patch-0.11.0-to-0.11.2-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.11.0-to-0.12.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "d933457fcdc9bfafba29ff7036f0c04d1c04bf09dae865f0430dc6aaaa51d8e7",
-          "size": 2175073,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.11.2/Pixhawk-Analyzer-Patch-0.11.0-to-0.11.2-x64.exe"
+          "sha256": "9965bd4dbb07b661e1f28448cf93257973c55ea54e20daebde65cc0ea279fd91",
+          "size": 2290042,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.12.0/Pixhawk-Analyzer-Patch-0.11.0-to-0.12.0-x64.exe"
         },
         "0.11.1": {
           "baseTree": "d9d0f757a6b485cb63bd1dc1b118fc01a0fccdddf2fa3f0d26f22a7bd9453450",
-          "file": "Pixhawk-Analyzer-Patch-0.11.1-to-0.11.2-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.11.1-to-0.12.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "1a8028ef9e23a6d39fbc1e27ef9ed51e7569b6fbbbea67ae574b08934e24de97",
-          "size": 2173698,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.11.2/Pixhawk-Analyzer-Patch-0.11.1-to-0.11.2-x64.exe"
+          "sha256": "4a72b1e9dffba125e5487cd83417319a25a1de59c2e863a53effe92fb4de3636",
+          "size": 2289165,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.12.0/Pixhawk-Analyzer-Patch-0.11.1-to-0.12.0-x64.exe"
+        },
+        "0.11.2": {
+          "baseTree": "70487431bc974e565f917758824bb50465df0fe976cb3abf6606f17ff57d9829",
+          "file": "Pixhawk-Analyzer-Patch-0.11.2-to-0.12.0-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "17c6790dc65e232aba9eff8e6cf40a95c39fb570921229096c29c6d0752df38f",
+          "size": 2283346,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.12.0/Pixhawk-Analyzer-Patch-0.11.2-to-0.12.0-x64.exe"
         }
       },
-      "sha256": "5930bbcb99308a8e6dbbb6e006481eef08b35148b76c56090a499215f0c434ee",
-      "size": 66037366,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.11.2/Pixhawk-Analyzer-Setup-0.11.2-x64.exe"
+      "sha256": "059c733812eb7851f7ee112cbe1b092e43f2a339468753473fc026e3f6097381",
+      "size": 66076343,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.12.0/Pixhawk-Analyzer-Setup-0.12.0-x64.exe"
     }
   },
   "notes": {
-    "ar": "يمكنك البحث عن الكلمات في الشاشة الحالية لتطبيق ويندوز باستخدام Ctrl+F.",
-    "en": "Use Ctrl+F to find words on the current screen in the Windows app.",
-    "tr": "Windows uygulamasında Ctrl+F ile ekrandaki kelimeleri arayabilirsiniz."
+    "ar": "منصة الاختبار ومقارنة المستشعرات ومرشحات EKF بين الجلسات والمخطط الزمني وخريطة منافذ Pixhawk 1 وتقارير خدمة PDF قابلة للمشاركة.",
+    "en": "Test Bench, session sensor and EKF comparison, measurement timeline, Pixhawk 1 connector map, and shareable PDF service reports.",
+    "tr": "Test Tezgâhı, sensör ve EKF oturum karşılaştırması, ölçüm zaman çizelgesi, Pixhawk 1 port haritası ve paylaşılabilir PDF servis raporu."
   },
-  "published": "2026-12-15T20:26:08+00:00",
+  "published": "2026-12-16T14:25:57+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "sourceRevision": "sha256:912286a83f98c3219650aaf45b14c274dea3c0182c89408ca197572eff6bff45",
-  "tag": "pixhawk-analyzer-v0.11.2",
-  "version": "0.11.2",
-  "signature": "w+KFEeTILlIvXdXFb+I9zzanjjieozhc/WoUke8A7C9XjL3an/HhafEL0CqaI9jAOTTEQgZ1mnPPE9ezO6JaGQ=="
+  "sourceRevision": "sha256:e8f314a99b74854c33bbbca7805df9802499ceaa265a6ca2cb6df648d588caaa",
+  "tag": "pixhawk-analyzer-v0.12.0",
+  "version": "0.12.0",
+  "signature": "QD7yTq9YhEUnIGkDG+sG5slyz/4zO/qZIYTLwjbQIsu3oq5kjLCg8cNMQYoy9Vlqt3tUQcpiluh3W9EJCu417g=="
 }
