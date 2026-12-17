@@ -2,48 +2,48 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.12.0-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.13.0-x64.exe",
       "patches": {
-        "0.11.0": {
-          "baseTree": "e36cfa7111fa57ee5ecf57d07f24c778253ca53c36c75a2b158c1b43006cb2cc",
-          "file": "Pixhawk-Analyzer-Patch-0.11.0-to-0.12.0-x64.exe",
-          "format": "inno-msdelta-v1",
-          "sha256": "9965bd4dbb07b661e1f28448cf93257973c55ea54e20daebde65cc0ea279fd91",
-          "size": 2290042,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.12.0/Pixhawk-Analyzer-Patch-0.11.0-to-0.12.0-x64.exe"
-        },
         "0.11.1": {
           "baseTree": "d9d0f757a6b485cb63bd1dc1b118fc01a0fccdddf2fa3f0d26f22a7bd9453450",
-          "file": "Pixhawk-Analyzer-Patch-0.11.1-to-0.12.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.11.1-to-0.13.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "4a72b1e9dffba125e5487cd83417319a25a1de59c2e863a53effe92fb4de3636",
-          "size": 2289165,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.12.0/Pixhawk-Analyzer-Patch-0.11.1-to-0.12.0-x64.exe"
+          "sha256": "7d71754a09901363c849ba982fc325f82161349925ecd6a4039f18186cf43eef",
+          "size": 2335701,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.13.0/Pixhawk-Analyzer-Patch-0.11.1-to-0.13.0-x64.exe"
         },
         "0.11.2": {
           "baseTree": "70487431bc974e565f917758824bb50465df0fe976cb3abf6606f17ff57d9829",
-          "file": "Pixhawk-Analyzer-Patch-0.11.2-to-0.12.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.11.2-to-0.13.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "17c6790dc65e232aba9eff8e6cf40a95c39fb570921229096c29c6d0752df38f",
-          "size": 2283346,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.12.0/Pixhawk-Analyzer-Patch-0.11.2-to-0.12.0-x64.exe"
+          "sha256": "63a1eca41418bacef836fee9123429ab7e9ea732ad1b01494b9c4f8243ca31a0",
+          "size": 2330223,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.13.0/Pixhawk-Analyzer-Patch-0.11.2-to-0.13.0-x64.exe"
+        },
+        "0.12.0": {
+          "baseTree": "331a867bc8392e115c06e71d713dec352d94ca32f779421286080dbb08d4131f",
+          "file": "Pixhawk-Analyzer-Patch-0.12.0-to-0.13.0-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "5274975042607884dee16869d9a02b029f86e67c5b795d3058dfbeba070b9a70",
+          "size": 2226944,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.13.0/Pixhawk-Analyzer-Patch-0.12.0-to-0.13.0-x64.exe"
         }
       },
-      "sha256": "059c733812eb7851f7ee112cbe1b092e43f2a339468753473fc026e3f6097381",
-      "size": 66076343,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.12.0/Pixhawk-Analyzer-Setup-0.12.0-x64.exe"
+      "sha256": "03035206b74205872a2cf677c046007e17670a630ab095a84e68d36784b6ba01",
+      "size": 66113270,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.13.0/Pixhawk-Analyzer-Setup-0.13.0-x64.exe"
     }
   },
   "notes": {
-    "ar": "منصة الاختبار ومقارنة المستشعرات ومرشحات EKF بين الجلسات والمخطط الزمني وخريطة منافذ Pixhawk 1 وتقارير خدمة PDF قابلة للمشاركة.",
-    "en": "Test Bench, session sensor and EKF comparison, measurement timeline, Pixhawk 1 connector map, and shareable PDF service reports.",
-    "tr": "Test Tezgâhı, sensör ve EKF oturum karşılaştırması, ölçüm zaman çizelgesi, Pixhawk 1 port haritası ve paylaşılabilir PDF servis raporu."
+    "ar": "قياسات الطاقة والمخارج وسجلات تحميل البرنامج الثابت والتحقق قبل التحميل وبعده وتقارير PDF قابلة للأرشفة.",
+    "en": "Test Bench power and output measurements, firmware loader logs, before/after verification, and archivable PDF reports.",
+    "tr": "Test Tezgâhında güç ve çıkış ölçümleri, firmware yükleyici günlüğü, yükleme öncesi ve sonrası doğrulaması ve arşivlenebilir PDF raporları."
   },
-  "published": "2026-12-16T14:25:57+00:00",
+  "published": "2026-12-17T05:57:06+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "sourceRevision": "sha256:e8f314a99b74854c33bbbca7805df9802499ceaa265a6ca2cb6df648d588caaa",
-  "tag": "pixhawk-analyzer-v0.12.0",
-  "version": "0.12.0",
-  "signature": "QD7yTq9YhEUnIGkDG+sG5slyz/4zO/qZIYTLwjbQIsu3oq5kjLCg8cNMQYoy9Vlqt3tUQcpiluh3W9EJCu417g=="
+  "sourceRevision": "sha256:98b6feae694e68198ec68cddc3fe589112fee009737bbe42321e9f0d5a09873c",
+  "tag": "pixhawk-analyzer-v0.13.0",
+  "version": "0.13.0",
+  "signature": "xA2C7BvwBnZFLJ+pCJKpu1bX8hMUJCMwKpxeEl6UMxyMM8e9Se04uORfeuojp/RyjpJx5wmgYviZOJlBqZRsAA=="
 }
