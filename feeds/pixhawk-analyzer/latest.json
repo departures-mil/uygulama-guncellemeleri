@@ -2,48 +2,48 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.14.0-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.14.1-x64.exe",
       "patches": {
-        "0.11.2": {
-          "baseTree": "70487431bc974e565f917758824bb50465df0fe976cb3abf6606f17ff57d9829",
-          "file": "Pixhawk-Analyzer-Patch-0.11.2-to-0.14.0-x64.exe",
-          "format": "inno-msdelta-v1",
-          "sha256": "386f4df75dcfcb19957a473df06aac5dd2d45301b2bb7defb1b09d742391673c",
-          "size": 2375734,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.14.0/Pixhawk-Analyzer-Patch-0.11.2-to-0.14.0-x64.exe"
-        },
         "0.12.0": {
           "baseTree": "331a867bc8392e115c06e71d713dec352d94ca32f779421286080dbb08d4131f",
-          "file": "Pixhawk-Analyzer-Patch-0.12.0-to-0.14.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.12.0-to-0.14.1-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "24d53cad286ee2489f99af81829d02ff77c7a33b3af31ba73d0c83a5bc9e9009",
-          "size": 2338214,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.14.0/Pixhawk-Analyzer-Patch-0.12.0-to-0.14.0-x64.exe"
+          "sha256": "38d457df91910413cfab1e2776d4b6b0e6751c252ff72614a9d6cb10c9dfb968",
+          "size": 2341305,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.14.1/Pixhawk-Analyzer-Patch-0.12.0-to-0.14.1-x64.exe"
         },
         "0.13.0": {
           "baseTree": "0f201a61d17eb4fdb4678c76951962be142c50efaa8cb3b6ed34dd5d801145c8",
-          "file": "Pixhawk-Analyzer-Patch-0.13.0-to-0.14.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.13.0-to-0.14.1-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "0bd40436c81518203081a67c6c3641c8a97e184af6a69ae55394f93e5391dd64",
-          "size": 2313784,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.14.0/Pixhawk-Analyzer-Patch-0.13.0-to-0.14.0-x64.exe"
+          "sha256": "bc19d163422507e70efcf93e078edec6e180c9c6ba093102b26dcf7ccd4ecb5d",
+          "size": 2317614,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.14.1/Pixhawk-Analyzer-Patch-0.13.0-to-0.14.1-x64.exe"
+        },
+        "0.14.0": {
+          "baseTree": "e54489a23dfb7a42d6f4ad3b473e308607c4e802e97c5f6ad2bddcbde710d950",
+          "file": "Pixhawk-Analyzer-Patch-0.14.0-to-0.14.1-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "d8a64fc032ecd91225a7b3551e089830a08334d2aaa0b8747c0a84c8d4250c75",
+          "size": 2254040,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.14.1/Pixhawk-Analyzer-Patch-0.14.0-to-0.14.1-x64.exe"
         }
       },
-      "sha256": "af62b1153b1082044baf3ee9e5bfe25e330573c3d03df192ad136ad1dd36504d",
-      "size": 66130810,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.14.0/Pixhawk-Analyzer-Setup-0.14.0-x64.exe"
+      "sha256": "0a35631b76a1ec35cb2a71d3f9195a435429b2649c6365d8f4e5ca56c468802f",
+      "size": 66136093,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.14.1/Pixhawk-Analyzer-Setup-0.14.1-x64.exe"
     }
   },
   "notes": {
-    "ar": "تحديث بنقرة دون نافذة ومراقبة Mission Planner في الخلفية وفحص أطراف RC IN وS.BUS والسيرفو وعرض خلايا البطارية والجهد والتيار.",
-    "en": "One-click update without a dialog, background Mission Planner monitoring, RC IN, S.BUS and servo pin checks, and battery cells, voltage and current.",
-    "tr": "Penceresiz tek tıkla güncelleme, Mission Planner arka plan izlemesi, RC IN, S.BUS ve servo pin kontrolü, batarya hücresi, voltaj ve akım bilgisi."
+    "ar": "جهد حزمة البطارية ومصدر القراءة وعمرها أعلى تبويب GPS والطاقة، مع توضيح القراءات المفقودة أو القديمة.",
+    "en": "Battery pack voltage, source and reading age at the top of GPS and power. Missing and stale battery telemetry is shown explicitly.",
+    "tr": "GPS ve güç sekmesinin üstünde batarya paket voltajı, kaynak ve veri yaşı. Eksik ve güncelliğini yitirmiş batarya telemetrisi açıkça gösterilir."
   },
-  "published": "2026-12-17T06:56:21+00:00",
+  "published": "2026-12-17T07:06:04+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "sourceRevision": "sha256:308947d7ac647743611a84ec1f1aa04c9da509c0ab77bbcb6e78b4b0d6672b31",
-  "tag": "pixhawk-analyzer-v0.14.0",
-  "version": "0.14.0",
-  "signature": "hYPqxZ7zI++zeBSjTjqHA8PXriv45RdxbnZN1vh+Km5ii/Ga6k1huayidlRQKPjC1WqjdhgbL0CGkbzA2LNmeg=="
+  "sourceRevision": "sha256:36bbfaf5fa6bb882c0f71713219f06ca93d69232faaef75cdd32c8191455f3a7",
+  "tag": "pixhawk-analyzer-v0.14.1",
+  "version": "0.14.1",
+  "signature": "y9vyborEus6c/wy+X1j730o3AkURZ+6UyiiQ6JEznoCOL+QwNozU5B+/GWeby2HmMpqkyqhGgv3Av/5X1Igtug=="
 }
