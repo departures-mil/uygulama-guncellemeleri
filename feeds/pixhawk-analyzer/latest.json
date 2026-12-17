@@ -2,48 +2,48 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.14.1-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.15.0-x64.exe",
       "patches": {
-        "0.12.0": {
-          "baseTree": "331a867bc8392e115c06e71d713dec352d94ca32f779421286080dbb08d4131f",
-          "file": "Pixhawk-Analyzer-Patch-0.12.0-to-0.14.1-x64.exe",
-          "format": "inno-msdelta-v1",
-          "sha256": "38d457df91910413cfab1e2776d4b6b0e6751c252ff72614a9d6cb10c9dfb968",
-          "size": 2341305,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.14.1/Pixhawk-Analyzer-Patch-0.12.0-to-0.14.1-x64.exe"
-        },
         "0.13.0": {
           "baseTree": "0f201a61d17eb4fdb4678c76951962be142c50efaa8cb3b6ed34dd5d801145c8",
-          "file": "Pixhawk-Analyzer-Patch-0.13.0-to-0.14.1-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.13.0-to-0.15.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "bc19d163422507e70efcf93e078edec6e180c9c6ba093102b26dcf7ccd4ecb5d",
-          "size": 2317614,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.14.1/Pixhawk-Analyzer-Patch-0.13.0-to-0.14.1-x64.exe"
+          "sha256": "c9215c016373f903687fd10a27b0b5251278f74774b6bea03cf1680fb1f2f04d",
+          "size": 12391987,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.15.0/Pixhawk-Analyzer-Patch-0.13.0-to-0.15.0-x64.exe"
         },
         "0.14.0": {
           "baseTree": "e54489a23dfb7a42d6f4ad3b473e308607c4e802e97c5f6ad2bddcbde710d950",
-          "file": "Pixhawk-Analyzer-Patch-0.14.0-to-0.14.1-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.14.0-to-0.15.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "d8a64fc032ecd91225a7b3551e089830a08334d2aaa0b8747c0a84c8d4250c75",
-          "size": 2254040,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.14.1/Pixhawk-Analyzer-Patch-0.14.0-to-0.14.1-x64.exe"
+          "sha256": "9dc679c68cc20d912d4f00e06698c6d2ed1ab6ed7a08187a18da4578acde42b6",
+          "size": 12358005,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.15.0/Pixhawk-Analyzer-Patch-0.14.0-to-0.15.0-x64.exe"
+        },
+        "0.14.1": {
+          "baseTree": "82c6b582855cfd3308bc456d34367e208ca587d55f394c9739c75bff56d66877",
+          "file": "Pixhawk-Analyzer-Patch-0.14.1-to-0.15.0-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "3ca38868cfb215339786bf7129f96942fbeb43b085b1ef4d203a3782c1ba2453",
+          "size": 12329279,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.15.0/Pixhawk-Analyzer-Patch-0.14.1-to-0.15.0-x64.exe"
         }
       },
-      "sha256": "0a35631b76a1ec35cb2a71d3f9195a435429b2649c6365d8f4e5ca56c468802f",
-      "size": 66136093,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.14.1/Pixhawk-Analyzer-Setup-0.14.1-x64.exe"
+      "sha256": "c777888212f4de7439b34ab57a99505a25dfb2099a4bf23ae5eaea9e4f400b94",
+      "size": 76184435,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.15.0/Pixhawk-Analyzer-Setup-0.15.0-x64.exe"
     }
   },
   "notes": {
-    "ar": "جهد حزمة البطارية ومصدر القراءة وعمرها أعلى تبويب GPS والطاقة، مع توضيح القراءات المفقودة أو القديمة.",
-    "en": "Battery pack voltage, source and reading age at the top of GPS and power. Missing and stale battery telemetry is shown explicitly.",
-    "tr": "GPS ve güç sekmesinin üstünde batarya paket voltajı, kaynak ve veri yaşı. Eksik ve güncelliğini yitirmiş batarya telemetrisi açıkça gösterilir."
+    "ar": "إقران الهاتف عبر رمز QR، وملخص للقراءة فقط عبر الشبكة المحلية أو Firebase، وإدخال البطارية يدويًا وتقييمها بالأدلة.",
+    "en": "QR phone pairing, read-only summaries over Wi-Fi or Firebase, manual battery records, and evidence-based battery assessment.",
+    "tr": "Telefonla QR eşleştirme, aynı ağda veya Firebase üzerinden salt okunur test özeti, manuel batarya bilgileri ve kanıta dayalı batarya değerlendirmesi."
   },
-  "published": "2026-12-17T07:06:04+00:00",
+  "published": "2026-12-17T07:26:12+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "sourceRevision": "sha256:36bbfaf5fa6bb882c0f71713219f06ca93d69232faaef75cdd32c8191455f3a7",
-  "tag": "pixhawk-analyzer-v0.14.1",
-  "version": "0.14.1",
-  "signature": "y9vyborEus6c/wy+X1j730o3AkURZ+6UyiiQ6JEznoCOL+QwNozU5B+/GWeby2HmMpqkyqhGgv3Av/5X1Igtug=="
+  "sourceRevision": "sha256:5da75a03ca94992c56bd8d49e0a5befe19939d7b78a0f174e7b283c4c323c26f",
+  "tag": "pixhawk-analyzer-v0.15.0",
+  "version": "0.15.0",
+  "signature": "0q1IzAH6b/MnHtu2+J/66K3f/95ozcchlEaipeZDOiIOe61yznyhX1EMnuGclD8VL/OFMB+c5SSxuEGnj1mADQ=="
 }
