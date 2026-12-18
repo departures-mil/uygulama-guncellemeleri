@@ -1,6 +1,8 @@
-# Sham VPN Support 1.0.7
+# Sham VPN Support 1.0.8
 
-[Tarayıcı sürümünü indir](https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/main/downloads/sham-vpn-support/Sham-VPN-Support-1.0.7.zip)
+[Android kurulumu ve uygulama içi güncelleme](ANDROID.md)
+
+[Tarayıcı sürümünü indir](https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/main/downloads/sham-vpn-support/Sham-VPN-Support-1.0.8.zip)
 
 ZIP dosyasını açın ve içindeki `sham-vpn-support.html` dosyasını güncel bir tarayıcıda çalıştırın. Bu sürüm çevrimdışı çalışır. Yıldızlar, kullanım sayıları ve düzenlemeler kullandığınız tarayıcıda saklanır. Aynı dosyayı aynı konumdan açın. Tarayıcı verileri silinirse değişiklikler kaybolabilir.
 

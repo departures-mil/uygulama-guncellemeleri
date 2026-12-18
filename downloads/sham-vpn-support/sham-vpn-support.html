@@ -33,10 +33,38 @@ p[lang=en]{font-size:calc(18px * var(--scale, 1));line-height:1.6}button:disable
 #list .star:focus-visible{outline:2px solid #086651}
 #list .usage{font-size:.82em;color:#516777;margin-inline-end:auto}
 #list h2{overflow-wrap:anywhere}
+header .brand{padding-bottom:12px}
+header .bar,header .states{gap:8px;flex-wrap:wrap;padding-block:0}
+.bar button{display:flex;align-items:center;justify-content:center;min-height:44px;background:#224854;border:1px solid #41616c;color:#fff;padding:8px 14px;font-size:calc(15px * var(--scale,1))}
+.bar button:hover{background:#315c67}
+.bar #update{background:#82edc8;color:#103a37;border-color:transparent}
+header .states{font-size:calc(13px * var(--scale,1));padding-block:10px 14px;color:#c6e8df;justify-content:space-between}
+#versionState{color:white;font-weight:600}
+#settings{max-width:390px}
+#settings h2{margin-top:0}
+#settings label{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#settings select{width:53%}
+#settings input{width:22px;height:22px;accent-color:#086651}
+#settings button{width:100%;margin:10px 0}
+#tools{padding-block:12px}
+#tools #add{flex:none}
+@media(max-width:740px){
+ header .brand{padding:14px 12px 10px}
+ header .bar,header .states,#tools{padding-inline:12px;gap:6px}
+ .bar button{flex:1;padding-inline:5px;white-space:nowrap;font-size:clamp(12px,calc(15px * var(--scale,1)),4vw)}
+ header b{flex:none}
+ main{padding-top:2px}
+}
 </style>
-<header><div><b>SV</b><span><h1>Sham VPN Support</h1><small>1.0.7 · Türkçe / العربية / English</small></span></div></header>
-<div id="tools"><select id="language" aria-label="Müşteri dili"><option value="ar">Arapça</option><option value="en">İngilizce</option></select><label>Yazı boyutu<select id="sizePicker"><option value="small">Küçük</option><option value="compact">Kompakt</option><option value="normal">Normal</option><option value="large">Büyük</option></select></label><button id="add">+ Yanıt ekle</button><small style="color:#075444">Yerel sürüm · Değişiklikler bu tarayıcıda saklanır</small><span role="status" id="notice"></span></div>
-<dialog id="editor"><h2>Düzenle</h2><select></select><input maxlength="180" placeholder="Türkçe başlık"><div id="texts"><label>Türkçe anlamı<textarea id="tr" rows="3" maxlength="15000"></textarea></label><label>Arapça<textarea id="ar" dir="rtl" rows="4" maxlength="15000"></textarea></label><label>İngilizce<textarea id="en" rows="3" maxlength="15000"></textarea></label></div><button id="save">Kaydet</button><button class="light" onclick="this.closest('dialog').close()">Vazgeç</button></dialog>
+<header>
+<div class="brand"><b>SV</b><span><h1>Sham VPN Support</h1><small>1.0.8 · Türkçe / العربية / English</small></span></div>
+<div class="bar"><button id="update" aria-label="Uygulamayı güncelle">Güncelle</button><button id="prefs" aria-haspopup="dialog">⚙ Ayarlar</button></div>
+<div class="states"><span>Yerel kayıt</span><span id="versionState" role="status">Sürüm 1.0.8</span></div>
+</header>
+<dialog id="settings" aria-labelledby="prefTitle"><h2 id="prefTitle">Ayarlar</h2>
+<label>Yanıt dili<select id="language" aria-label="Müşteri dili"><option value="ar">Arapça</option><option value="en">İngilizce</option></select></label><label>Yazı boyutu<select id="sizePicker"><option value="small">Küçük</option><option value="compact">Kompakt</option><option value="normal">Normal</option><option value="large">Büyük</option></select></label>
+<button id="closePrefs">Kapat</button></dialog>
+<div id="tools"><button id="add">+ Yanıt ekle</button><span role="status" id="notice"></span></div><dialog id="editor"><h2>Düzenle</h2><select></select><input maxlength="180" placeholder="Türkçe başlık"><div id="texts"><label>Türkçe anlamı<textarea id="tr" rows="3" maxlength="15000"></textarea></label><label>Arapça<textarea id="ar" dir="rtl" rows="4" maxlength="15000"></textarea></label><label>İngilizce<textarea id="en" rows="3" maxlength="15000"></textarea></label></div><button id="save">Kaydet</button><button class="light" onclick="this.closest('dialog').close()">Vazgeç</button></dialog>
 <main><aside><nav aria-label="Konular"></nav><p>Yanıtı üste almak için ☆ simgesine dokunun. Sık kopyalananlar otomatik yükselir. Ödeme ve aktivasyon bildirimlerini göndermeden önce hesap durumunu doğrulayın.</p></aside>
 <section><div id="assistant">
   <div id="messageEntry">
@@ -56,6 +84,33 @@ p[lang=en]{font-size:calc(18px * var(--scale, 1));line-height:1.6}button:disable
 </div>
 <input type="search" placeholder="Üç dilde ara…" aria-label="Tüm yanıtlarda ara"><div id="list"></div><p hidden id="empty">Eşleşen yanıt bulunamadı.</p></section></main>
 <script>
+const settingsDialog=document.querySelector('#settings');
+const versionState=document.querySelector('#versionState');
+document.querySelector('#prefs').onclick=()=>settingsDialog.showModal();
+document.querySelector('#closePrefs').onclick=()=>settingsDialog.close();
+document.querySelector('#update').onclick=async function(){
+  this.disabled=true;
+  versionState.textContent='Sürüm denetleniyor…';
+  try{
+    const base='https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/main/downloads/sham-vpn-support/';
+    const response=await fetch(base+'web.json?t='+Date.now(),{cache:'no-store'});
+    if(!response.ok)throw Error();
+    const info=await response.json();
+    if(info.build>9){
+      const res=await fetch(base+'sham-vpn-support.html',{cache:'no-store'});
+      const data=await res.arrayBuffer();
+      const sum=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),b=>b.toString(16).padStart(2,'0')).join('');
+      if(!res.ok||sum!==info.sha256)throw Error();
+      const link=document.createElement('a');
+      link.href=URL.createObjectURL(new Blob([data],{type:'text/html'}));
+      link.download='sham-vpn-support.html';
+      link.click();
+      setTimeout(()=>URL.revokeObjectURL(link.href),30000);
+      versionState.textContent='Yeni dosyayı aynı konuma kaydedin.';
+    }else versionState.textContent='1.0.8 · Sürüm güncel';
+  }catch{versionState.textContent='Güncelleme denetlenemedi.'}
+  finally{this.disabled=false}
+};
 const groups=[
   {
     "title": "Sık kullanılanlar",
