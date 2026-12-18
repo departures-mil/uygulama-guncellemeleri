@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sham VPN Support</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#182e40;font:calc(16px * var(--scale, 1))/1.5 "Segoe UI",Arial,sans-serif}header{background:#102f3b;color:white}header div,main{max-width:1080px;margin:auto;padding:24px}header div{display:flex;align-items:center;gap:14px}h1{font-size:calc(23px * var(--scale, 1));margin:0;letter-spacing:-.6px}small{color:#bee5dc}header b{display:grid;place-items:center;width:46px;height:46px;background:#82edc8;color:#103a37;border-radius:15px 15px 15px 3px;font-size:calc(20px * var(--scale, 1))}main{display:grid;grid-template-columns:255px 1fr;gap:28px}aside{position:sticky;top:20px;align-self:start}button,input,summary{font:inherit;color:inherit}button,summary{cursor:pointer}button{border:0;border-radius:9px;padding:10px 14px;font-weight:600;background:#086651;color:white}button:hover{background:#084d42}nav button{width:100%;display:flex;justify-content:space-between;gap:10px;text-align:left;font-size:calc(14px * var(--scale, 1));color:#385263;background:transparent}nav button:hover,nav button[aria-pressed=true]{color:#075444;background:#d9f1e9}input{padding:14px;width:100%;border:1px solid #c8d5dc;border-radius:12px;background:white}h2{font-size:calc(19px * var(--scale, 1));margin:23px 0 12px}details{border:1px solid #dae3e8;border-radius:12px;background:white;margin-bottom:9px;overflow:hidden}details[open]{border-color:#61ab97}summary{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;font-weight:600;gap:14px;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size:calc(21px * var(--scale, 1));line-height:1;color:#157562}details[open] summary:after{content:'−'}details[open] summary{background:#edf9f5}p[lang]{font:calc(21px * var(--scale, 1))/1.85 "Segoe UI",Arial,sans-serif;margin:16px 20px;white-space:pre-line}footer{display:flex;justify-content:flex-end;gap:10px;padding:0 16px 16px;align-items:center}footer span{font-size:calc(13px * var(--scale, 1));color:#075444}aside p{font-size:calc(13px * var(--scale, 1));color:#516777;padding:0 12px}section{min-width:0} [hidden]{display:none!important}
+@media(max-width:740px){main{display:block;padding:14px}aside{position:static}nav{display:flex;overflow:auto;gap:6px;padding-bottom:10px}nav button{flex:none;width:auto;white-space:nowrap;background:#e7edf1}header div{padding:16px}h1{font-size:calc(21px * var(--scale, 1))}summary{padding:14px}aside p{padding:0;margin:4px 0 14px}}
+
+#tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;max-width:1080px;margin:auto;padding:14px 24px 0}
+#tools label{display:flex;align-items:center;gap:6px}
+#tools input{width:auto}#notice{font-size:calc(14px * var(--scale, 1));color:#146656}
+dialog{border:0;border-radius:14px;width:min(95%,570px);color:#173748;padding:18px}
+dialog::backdrop{background:#102f3b99}
+textarea,select{width:100%;margin:10px 0;font:inherit;padding:10px;border:1px solid #c8d5dc;border-radius:9px}
+textarea{font-size:calc(20px * var(--scale, 1))}#connection{white-space:pre-wrap;overflow-wrap:anywhere;user-select:text}
+.light{color:#19534b;background:#e4efed}.light:hover{background:#cbe6e0}
+h2 button{margin-left:12px;padding:5px 9px;font-size:calc(13px * var(--scale, 1))}
+footer{flex-wrap:wrap}dialog button{margin:6px 3px}body{padding-bottom:25px}
+#tools select{width:auto;padding:9px 14px;background:#e0f4ee;color:#075444;font-weight:600;margin:0}
+.translation{margin:16px 18px;padding:12px 15px;background:#f4f7fa;white-space:pre-line;border-left:3px solid #7998ab;border-radius:6px}
+.translation:before{content:"Türkçe anlamı";display:block;font-size:calc(13px * var(--scale, 1));font-weight:bold;color:#496679;margin-bottom:5px}
+p[lang=en]{font-size:calc(18px * var(--scale, 1));line-height:1.6}button:disabled{opacity:.5}#texts textarea{font-size:calc(17px * var(--scale, 1))}
+#assistant{background:white;border:1px solid #d2e3df;border-radius:14px;padding:16px;margin-bottom:18px}
+#assistant label{font-weight:650}#question{margin:8px 0;resize:vertical;line-height:1.55}
+.actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#source{font-size:.86em;color:#276552}#suggestion .translation:first-child{margin-top:0}
+#suggestion .translation,#suggestion p{margin:12px 0;overflow-wrap:anywhere}
+#suggestion footer{padding:0}
+#list details{position:relative}
+#list summary{padding-inline-start:54px;min-height:54px;overflow-wrap:anywhere}
+#list .star{position:absolute;inset:5px auto auto 5px;width:44px;height:44px;padding:0;background:transparent;color:#546a75;font:26px/1 Arial,sans-serif}
+#list .star:hover{background:#fff1c8}
+#list .star[aria-pressed=true]{color:#a96000}
+#list .star:focus-visible{outline:2px solid #086651}
+#list .usage{font-size:.82em;color:#516777;margin-inline-end:auto}
+#list h2{overflow-wrap:anywhere}
+</style>
+<header><div><b>SV</b><span><h1>Sham VPN Support</h1><small>1.0.7 · Türkçe / العربية / English</small></span></div></header>
+<div id="tools"><select id="language" aria-label="Müşteri dili"><option value="ar">Arapça</option><option value="en">İngilizce</option></select><label>Yazı boyutu<select id="sizePicker"><option value="small">Küçük</option><option value="compact">Kompakt</option><option value="normal">Normal</option><option value="large">Büyük</option></select></label><button id="add">+ Yanıt ekle</button><small style="color:#075444">Yerel sürüm · Değişiklikler bu tarayıcıda saklanır</small><span role="status" id="notice"></span></div>
+<dialog id="editor"><h2>Düzenle</h2><select></select><input maxlength="180" placeholder="Türkçe başlık"><div id="texts"><label>Türkçe anlamı<textarea id="tr" rows="3" maxlength="15000"></textarea></label><label>Arapça<textarea id="ar" dir="rtl" rows="4" maxlength="15000"></textarea></label><label>İngilizce<textarea id="en" rows="3" maxlength="15000"></textarea></label></div><button id="save">Kaydet</button><button class="light" onclick="this.closest('dialog').close()">Vazgeç</button></dialog>
+<main><aside><nav aria-label="Konular"></nav><p>Yanıtı üste almak için ☆ simgesine dokunun. Sık kopyalananlar otomatik yükselir. Ödeme ve aktivasyon bildirimlerini göndermeden önce hesap durumunu doğrulayın.</p></aside>
+<section><div id="assistant">
+  <div id="messageEntry">
+  <label for="question">Müşterinin Arapça mesajı</label>
+  <textarea id="question" dir="auto" lang="ar" rows="3" maxlength="4000" placeholder="الصق رسالة العميل هنا…"></textarea>
+  <div class="actions">
+    <button id="answer">Yanıt hazırla</button>
+    <button class="light" id="clearMessage">Temizle</button>
+    <span id="source" role="status"></span>
+  </div>
+  </div>
+  <div id="suggestion" hidden aria-live="polite">
+    <div class="translation" id="meaning"></div>
+    <p lang="ar" dir="rtl" id="arabic"></p>
+    <footer><span role="status" id="copied"></span><button class="light" id="newQuestion">Yeni soru</button><button id="copyReply">Arapçayı kopyala</button></footer>
+  </div>
+</div>
+<input type="search" placeholder="Üç dilde ara…" aria-label="Tüm yanıtlarda ara"><div id="list"></div><p hidden id="empty">Eşleşen yanıt bulunamadı.</p></section></main>
+<script>
+const groups=[
+  {
+    "title": "Sık kullanılanlar",
+    "rows": [
+      {
+        "title": "Sham Cash VPN – Bir günlük deneme hediyesi",
+        "body": "تم الآن تفعيل اشتراككم المجاني في Sham Cash VPN لمدة يوم واحد لتجربة الخدمة. نتمنى لكم تجربة ممتعة!",
+        "tr": "Denemeniz için bir günlük ücretsiz Sham Cash VPN üyeliğiniz şimdi etkinleştirildi. Güle güle kullanın!",
+        "en": "Your free one-day Sham Cash VPN trial is now active. Enjoy!"
+      },
+      {
+        "title": "Sham Cash çalışmıyor hatası",
+        "body": "لتشغيل تطبيق شام كاش، تحتاجون إلى اشتراك Sham Cash VPN، فالاشتراك العادي لا يدعم تشغيله.\nتعمل الخدمة بسلاسة على جميع الخوادم باستثناء خوادم Hysteria2. جرّبوا الاتصال بخادم FI Reality، ثم افتحوا تطبيق شام كاش من جديد.",
+        "tr": "Sham Cash’i açmak için Sham Cash VPN üyeliği gerekir. Normal paket bu hizmeti desteklemez. Hysteria2 hariç tüm sunucular sorunsuz çalışır. FI Reality’ye bağlanıp Sham Cash’i yeniden açın.",
+        "en": "You need a Sham Cash VPN subscription to use Sham Cash. The regular plan does not support it. The service works smoothly on all servers except Hysteria2. Please connect to FI Reality and reopen Sham Cash."
+      },
+      {
+        "title": "Memnun müşteriler",
+        "body": "يستخدم عدد كبير من عملائنا حول العالم خدمتنا وهم راضون عنها. يسعدنا أن تكونوا من بينهم.",
+        "tr": "Dünya genelinde çok sayıda müşterimiz hizmetimizi memnuniyetle kullanıyor. Sizi de aralarında görmekten mutluluk duyarız.",
+        "en": "Many customers around the world use our service and are happy with it. We’d be glad to have you among them."
+      },
+      {
+        "title": "Ödeme",
+        "body": "يمكنكم الدفع بالعملات الرقمية أو عبر شام كاش.\nافتحوا قسم الدفع في التطبيق أو على موقعنا الإلكتروني، واتّبعوا الخطوات الموضّحة، ثم أرفقوا إيصال الدفع بطلب الاشتراك.\nعند الدفع بالعملات الرقمية، يُفعَّل اشتراككم تلقائياً بعد استلام المبلغ كاملاً. أمّا الدفع عبر شام كاش فيحتاج إلى موافقة يدوية، وقد يستغرق التفعيل بضع دقائق.",
+        "tr": "Kripto veya Sham Cash ile ödeme yapabilirsiniz. Uygulamada ya da sitemizde ödeme bölümündeki adımları izleyip dekontu talebinize ekleyin. Kripto ödemelerinde tutarın tamamı ulaştığında üyelik otomatik etkinleşir. Sham Cash ödemelerinde manuel onay birkaç dakika sürebilir.",
+        "en": "You can pay with cryptocurrency or Sham Cash. Follow the steps in the payment section of our app or website and attach the receipt to your subscription request. Crypto payments activate your subscription automatically once we receive the full amount. Sham Cash payments require manual approval, which may take a few minutes."
+      }
+    ]
+  },
+  {
+    "title": "Selam ve memnuniyet",
+    "rows": [
+      {
+        "title": "Selamünaleyküm – Karşılama",
+        "body": "السلام عليكم ورحمة الله وبركاته، أهلاً وسهلاً بكم في دعم Sham Cash VPN. كيف يمكننا مساعدتكم؟",
+        "tr": "Selamünaleyküm. Sham Cash VPN desteğine hoş geldiniz. Size nasıl yardımcı olabiliriz?",
+        "en": "Hello and welcome to Sham Cash VPN support. How can we help you?"
+      },
+      {
+        "title": "Aleykümselam – Selama cevap",
+        "body": "وعليكم السلام ورحمة الله وبركاته، حيّاكم الله. تفضّلوا، كيف يمكننا خدمتكم؟",
+        "tr": "Aleykümselam, hoş geldiniz. Buyurun, size nasıl yardımcı olabiliriz?",
+        "en": "Peace be upon you too, and welcome. How can we help you?"
+      },
+      {
+        "title": "Hâl hatır soran müşteriye",
+        "body": "الحمد لله، نحن بخير. شكراً لسؤالكم، ونتمنى أن تكونوا بخير أيضاً.",
+        "tr": "Çok şükür iyiyiz. Sorduğunuz için teşekkür ederiz. Umarız siz de iyisinizdir.",
+        "en": "We’re doing well, thank you for asking. We hope you are too."
+      },
+      {
+        "title": "Yardım istiyor – Nerede takıldı?",
+        "body": "في أي خطوة واجهتم المشكلة تحديداً، عند تسجيل الدخول أم اختيار الاشتراك أم الاتصال بالخادم؟",
+        "tr": "Sorun tam olarak hangi adımda ortaya çıktı? Giriş yaparken mi, paket seçerken mi, sunucuya bağlanırken mi?",
+        "en": "Where exactly did you run into trouble? Was it when signing in, choosing a plan, or connecting to a server?"
+      },
+      {
+        "title": "Bizi tercih ettiğiniz için teşekkürler",
+        "body": "شكراً لاختياركم خدمتنا وثقتكم بنا.",
+        "tr": "Hizmetimizi seçtiğiniz ve bize güvendiğiniz için teşekkür ederiz.",
+        "en": "Thank you for choosing our service and trusting us."
+      },
+      {
+        "title": "Rica ederiz – Size hizmet etmek bizim için zevktir",
+        "body": "على الرحب والسعة، يسعدنا أن نكون في خدمتكم.",
+        "tr": "Rica ederiz, size hizmet etmek bizim için zevktir.",
+        "en": "You’re welcome. It’s a pleasure to help you."
+      },
+      {
+        "title": "Sizinle çalışmak bizim için mutluluktur",
+        "body": "يسعدنا العمل معكم، ويشرّفنا ذلك.",
+        "tr": "Sizinle çalışmak bizim için mutluluk ve onurdur.",
+        "en": "It’s a pleasure and an honor to work with you."
+      },
+      {
+        "title": "Memnuniyetini bildiren müşteriye",
+        "body": "يسعدنا أن الخدمة نالت رضاكم. شكراً لمشاركتنا تجربتكم.",
+        "tr": "Hizmetimizden memnun kalmanıza sevindik. Deneyiminizi bizimle paylaştığınız için teşekkürler.",
+        "en": "We’re glad you’re happy with our service. Thank you for sharing your experience."
+      },
+      {
+        "title": "Hizmeti başkalarına tavsiye eden müşteriye",
+        "body": "شكراً لثقتكم بنا ولتوصيتكم بخدمتنا لمن يحتاجها. هذا يسعدنا كثيراً.",
+        "tr": "Güveniniz ve hizmetimizi ihtiyacı olanlara önerdiğiniz için teşekkürler. Buna çok sevindik.",
+        "en": "Thank you for trusting us and recommending our service to others. We really appreciate it."
+      },
+      {
+        "title": "Allah işlerinize bereket versin",
+        "body": "بارك الله لكم في أعمالكم ويسّر أموركم.",
+        "tr": "Allah işlerinize bereket versin ve kolaylık sağlasın.",
+        "en": "May God bless your work and make things easier for you."
+      }
+    ]
+  },
+  {
+    "title": "Deneme ve üyelik",
+    "rows": [
+      {
+        "title": "Bir günlük deneme teklif et",
+        "body": "هل ترغبون في تجربة Sham Cash VPN مجاناً لمدة يوم واحد قبل الاشتراك؟ يمكننا تفعيل التجربة على حسابكم الحالي.",
+        "tr": "Abone olmadan önce Sham Cash VPN’i bir gün ücretsiz denemek ister misiniz? Mevcut hesabınızda denemeyi açabiliriz.",
+        "en": "Would you like to try Sham Cash VPN free for one day before subscribing? We can activate the trial on your current account."
+      },
+      {
+        "title": "Uygulamayı indirdi, deneme başlamadı",
+        "body": "تحميل التطبيق وحده لا يفعّل تجربة Sham Cash VPN. افتحوا التطبيق وسجّلوا الدخول بحساب مجاني، ثم أخبرونا لنفعّل لكم التجربة لمدة يوم واحد.",
+        "tr": "Uygulamayı indirmek denemeyi başlatmaz. Uygulamayı açıp ücretsiz hesabınızla giriş yapın. Ardından bize haber verin, bir günlük denemeyi açalım.",
+        "en": "Downloading the app alone doesn’t start your trial. Open the app, sign in with a free account, and let us know so we can activate your one-day trial."
+      },
+      {
+        "title": "14 günlük normal VPN ile Sham Cash denemesi farkı",
+        "body": "التجربة لمدة 14 يوماً تخصّ خدمة VPN العادية. أمّا تجربة Sham Cash VPN فهي مجانية لمدة يوم واحد ونفعّلها لكم عند الطلب.",
+        "tr": "14 günlük deneme normal VPN içindir. Sham Cash VPN denemesi bir gün ücretsizdir ve talebiniz üzerine açılır.",
+        "en": "The 14-day trial is for the regular VPN service. The free Sham Cash VPN trial lasts one day and is activated on request."
+      },
+      {
+        "title": "15 günlük deneme sorusu",
+        "body": "مدة التجربة المجانية لخدمة Sham Cash VPN هي يوم واحد. إذا سجّلتم الدخول بالفعل، أخبرونا لنراجع إمكانية تفعيلها على حسابكم.",
+        "tr": "Sham Cash VPN’in ücretsiz denemesi bir gündür. Giriş yaptıysanız haber verin, hesabınız için deneme açılıp açılamayacağını kontrol edelim.",
+        "en": "The free Sham Cash VPN trial lasts one day. If you’re already signed in, let us know so we can check if your account is eligible."
+      },
+      {
+        "title": "Denemeyi ne zaman başlatalım?",
+        "body": "حتى تستفيدوا من يوم التجربة كاملاً، أخبرونا عندما تكونون مستعدين لاستخدام التطبيق لنبدأ التفعيل في ذلك الوقت.",
+        "tr": "Deneme gününüzü tam kullanabilmeniz için uygulamayı kullanmaya hazır olduğunuzda bize haber verin, o zaman etkinleştirelim.",
+        "en": "To make the most of your trial day, let us know when you’re ready to use the app and we’ll activate it then."
+      },
+      {
+        "title": "Deneme bitti – Devam etmek istiyor",
+        "body": "انتهت فترة تجربة Sham Cash VPN. للاستمرار، افتحوا صفحة الاشتراكات واختاروا Sham Cash VPN، ثم حدّدوا المدة المناسبة لكم، شهراً أو ثلاثة أشهر أو سنة.",
+        "tr": "Sham Cash VPN denemeniz sona erdi. Devam etmek için abonelikler sayfasından Sham Cash VPN’i ve bir aylık, üç aylık veya yıllık süreyi seçin.",
+        "en": "Your Sham Cash VPN trial has ended. To continue, open Subscriptions, select Sham Cash VPN, and choose one month, three months, or one year."
+      },
+      {
+        "title": "Ücretsiz hesapta Sham Cash açılmıyor",
+        "body": "حسابكم حالياً على الباقة المجانية، وهي لا تدعم تشغيل شام كاش. اختاروا باقة Sham Cash VPN من صفحة الاشتراكات لتشغيله.",
+        "tr": "Şu anda ücretsiz pakettesiniz. Bu paket Sham Cash’i desteklemez. Abonelikler sayfasından Sham Cash VPN’i seçin.",
+        "en": "You’re currently on the free plan, which doesn’t support Sham Cash. Please select Sham Cash VPN on the Subscriptions page."
+      },
+      {
+        "title": "Hangi paket gerekli?",
+        "body": "إذا كنتم تريدون تشغيل تطبيق شام كاش، فاختاروا الباقة التي تحمل اسم Sham Cash VPN عند الاشتراك. باقات VPN العادية مخصّصة لاستخدامات أخرى.",
+        "tr": "Sham Cash’i kullanmak istiyorsanız abonelik sırasında Sham Cash VPN yazan paketi seçin. Normal VPN paketleri başka amaçlar içindir.",
+        "en": "To use Sham Cash, choose the plan labeled Sham Cash VPN when subscribing. Regular VPN plans are for other uses."
+      },
+      {
+        "title": "Sham Cash VPN fiyatları",
+        "body": "أسعار اشتراك Sham Cash VPN هي 7.50 دولارات لشهر واحد، و20 دولاراً لثلاثة أشهر، و75 دولاراً لسنة كاملة. أي مدة تناسبكم؟",
+        "tr": "Sham Cash VPN bir aylık 7,50 dolar, üç aylık 20 dolar ve yıllık 75 dolardır. Hangi süre size uygun?",
+        "en": "Sham Cash VPN costs $7.50 for one month, $20 for three months, or $75 for one year. Which duration works for you?"
+      },
+      {
+        "title": "Normal VPN ve Sham Cash VPN aylık fiyat farkı",
+        "body": "سعر الاشتراك الشهري في خدمة VPN العادية هو 4 دولارات، وسعر اشتراك Sham Cash VPN هو 7.50 دولارات شهرياً. إذا كان هدفكم تشغيل شام كاش، فاختاروا الباقة الثانية.",
+        "tr": "Normal VPN aylık 4 dolar, Sham Cash VPN aylık 7,50 dolardır. Sham Cash’i kullanmak istiyorsanız ikinci paketi seçin.",
+        "en": "Regular VPN costs $4 per month and Sham Cash VPN costs $7.50 per month. To use Sham Cash, choose the second plan."
+      },
+      {
+        "title": "Yenileme – Kalan günler silinir mi?",
+        "body": "يمكنكم تجديد الاشتراك قبل انتهاء مدته. تُضاف أيامكم المتبقية إلى مدة الاشتراك الجديد، فتستفيدون من كامل الفترة التي دفعتم مقابلها.",
+        "tr": "Süreniz dolmadan yenileyebilirsiniz. Kalan günleriniz yeni süreye eklenir, böylece ödediğiniz sürenin tamamını kullanırsınız.",
+        "en": "You can renew before your current plan expires. Your remaining days will be added to the new subscription so you keep all the time you paid for."
+      },
+      {
+        "title": "8 gün kaldı – 3 aylık yenileme",
+        "body": "نعم، يمكنكم التجديد الآن. ستُضاف الأيام الثمانية المتبقية إلى اشتراككم الجديد، فتكون المدة الإجمالية ثلاثة أشهر وثمانية أيام.",
+        "tr": "Evet, şimdi yenileyebilirsiniz. Kalan sekiz gün yeni üyeliğinize eklenecek. Toplam süreniz üç ay sekiz gün olacak.",
+        "en": "Yes, you can renew now. Your eight remaining days will be added to the new subscription, giving you three months and eight days in total."
+      },
+      {
+        "title": "Bir aylık üyelik aktif",
+        "body": "تم تفعيل اشتراككم في Sham Cash VPN لمدة شهر واحد. افتحوا التطبيق واتصلوا بأحد الخوادم المتوافقة، ثم جرّبوا فتح شام كاش. نتمنى لكم استخداماً ممتعاً.",
+        "tr": "Bir aylık Sham Cash VPN üyeliğiniz aktif. Uygulamayı açıp uyumlu bir sunucuya bağlanın ve Sham Cash’i açmayı deneyin. Güle güle kullanın.",
+        "en": "Your one-month Sham Cash VPN subscription is active. Open the app, connect to a compatible server, and try opening Sham Cash. Enjoy!"
+      },
+      {
+        "title": "Üç aylık üyelik aktif",
+        "body": "تم تفعيل اشتراككم في Sham Cash VPN لمدة ثلاثة أشهر. تأكّدوا من ظهور اسم الباقة في حسابكم، ثم جرّبوا الاتصال وأخبرونا إن فتح شام كاش معكم.",
+        "tr": "Üç aylık Sham Cash VPN üyeliğiniz aktif. Hesabınızda paket adını kontrol edin, bağlanın ve Sham Cash’in açılıp açılmadığını bize bildirin.",
+        "en": "Your three-month Sham Cash VPN subscription is active. Check that the plan appears in your account, then connect and let us know whether Sham Cash opens."
+      },
+      {
+        "title": "Yıllık üyelik aktif",
+        "body": "تم تفعيل اشتراككم السنوي في Sham Cash VPN. يمكنكم الاطّلاع على تاريخ انتهاء الاشتراك من صفحة حسابكم. شكراً لثقتكم بنا.",
+        "tr": "Yıllık Sham Cash VPN üyeliğiniz aktif. Bitiş tarihini hesap sayfasından görebilirsiniz. Güveniniz için teşekkürler.",
+        "en": "Your annual Sham Cash VPN subscription is active. You can check the expiration date on your account page. Thank you for trusting us."
+      }
+    ]
+  },
+  {
+    "title": "Bağlantı ve sunucular",
+    "rows": [
+      {
+        "title": "VPN nasıl çalıştırılır?",
+        "body": "افتحوا تطبيق Sham VPN وسجّلوا الدخول بالحساب الذي فُعّل عليه الاشتراك. اختاروا خادم FI Reality، ثم اضغطوا على زر الاتصال. بعد ظهور حالة «متصل»، افتحوا تطبيق شام كاش.",
+        "tr": "Sham VPN’i açın ve üyeliğin etkinleştirildiği hesapla giriş yapın. FI Reality’yi seçip Bağlan’a basın. Bağlandı yazısını gördüğünüzde Sham Cash’i açın.",
+        "en": "Open Sham VPN and sign in with the account your subscription was activated on. Select FI Reality and tap Connect. Once you see Connected, open Sham Cash."
+      },
+      {
+        "title": "Suriye sunucusu nerede?",
+        "body": "في الإصدارات السابقة كانت الخدمة تعتمد على خوادم سوريا. بعد التحديثات الأخيرة أصبح بإمكانكم تشغيل شام كاش عبر الخوادم المتوافقة الأخرى دون الحاجة لاختيار خادم سوري.",
+        "tr": "Eski sürümlerde hizmet Suriye sunucularına bağlıydı. Son güncellemelerle Sham Cash’i Suriye sunucusu seçmeden diğer uyumlu sunucularda kullanabilirsiniz.",
+        "en": "Earlier versions relied on Syrian servers. With recent updates, you can use Sham Cash on other compatible servers without selecting a Syrian server."
+      },
+      {
+        "title": "Yurt dışından kullanabilir miyim?",
+        "body": "نعم، يمكنكم استخدام Sham Cash VPN من خارج سوريا. اتصلوا بخادم متوافق مثل FI Reality، ثم افتحوا تطبيق شام كاش.",
+        "tr": "Evet, Suriye dışında da kullanabilirsiniz. FI Reality gibi uyumlu bir sunucuya bağlanıp Sham Cash’i açın.",
+        "en": "Yes, you can use Sham Cash VPN outside Syria. Connect to a compatible server such as FI Reality, then open Sham Cash."
+      },
+      {
+        "title": "Hysteria2 seçilmiş",
+        "body": "خوادم Hysteria2 لا تدعم تشغيل شام كاش. افتحوا قائمة الخوادم واختاروا خادماً يعمل ببروتوكول Reality أو Shadowsocks، ثم أعيدوا الاتصال.",
+        "tr": "Hysteria2 sunucuları Sham Cash’i desteklemiyor. Listeden Reality veya Shadowsocks kullanan bir sunucu seçip tekrar bağlanın.",
+        "en": "Hysteria2 servers don’t support Sham Cash. Choose a Reality or Shadowsocks server from the list and reconnect."
+      },
+      {
+        "title": "FI Reality deneyin",
+        "body": "يرجى اختيار خادم FI Reality من قائمة الخوادم، ثم إعادة الاتصال وفتح شام كاش. هل فتح التطبيق معكم الآن؟",
+        "tr": "Listeden FI Reality’yi seçin, tekrar bağlanıp Sham Cash’i açın. Uygulama şimdi açıldı mı?",
+        "en": "Please choose FI Reality from the server list, reconnect, and open Sham Cash. Does it open now?"
+      },
+      {
+        "title": "Sunucu değiştirdi, sorun sürüyor",
+        "body": "بما أنكم جرّبتم تغيير الخادم، ما اسم الخادم الأخير الذي استخدمتموه؟ وهل تظهر حالة «متصل» في تطبيق الـVPN قبل فتح شام كاش؟",
+        "tr": "Sunucu değiştirmeyi denemişsiniz. Son kullandığınız sunucunun adı nedir? Sham Cash’i açmadan önce VPN’de Bağlandı yazıyor mu?",
+        "en": "Since you’ve already switched servers, which server did you try last? Does the VPN show Connected before you open Sham Cash?"
+      },
+      {
+        "title": "FI Reality bağlı, Sham Cash açılmıyor",
+        "body": "بما أن الاتصال بخادم FI Reality نجح، افتحوا صفحة الاشتراك وتأكدوا من ظهور Sham Cash VPN كباقة نشطة. إذا كانت نشطة، أرسلوا نص الخطأ الذي يظهر داخل شام كاش.",
+        "tr": "FI Reality bağlantısı başarılı olduğuna göre abonelik sayfasında Sham Cash VPN’in aktif göründüğünü kontrol edin. Aktifse Sham Cash içindeki hatanın metnini iletin.",
+        "en": "Since FI Reality connected successfully, check that Sham Cash VPN appears as active on your subscription page. If it does, please send the error text shown in Sham Cash."
+      },
+      {
+        "title": "VPN hiçbir sunucuya bağlanmıyor",
+        "body": "هل هناك تطبيق VPN آخر يعمل على الجهاز؟ إذا كان يعمل، أوقفوه ثم جرّبوا الاتصال من تطبيقنا وحده وأخبرونا بالرسالة التي تظهر عند الضغط على زر الاتصال.",
+        "tr": "Cihazda başka VPN çalışıyor mu? Çalışıyorsa kapatıp sadece uygulamamızı kullanarak bağlanın. Bağlan’a bastığınızda çıkan mesajı bize bildirin.",
+        "en": "Is another VPN running on your device? If so, turn it off, try connecting with our app alone, and tell us what message appears when you tap Connect."
+      },
+      {
+        "title": "Otomatik veya en hızlı sunucu",
+        "body": "من قائمة الخوادم اختاروا «تلقائي» (Auto) أو «الأسرع» (Fastest)، ثم أعيدوا الاتصال. إذا كان هدفكم تشغيل شام كاش، تأكدوا أن الخادم المختار لا يستخدم Hysteria2.",
+        "tr": "Listeden Otomatik veya En hızlı seçeneğini seçip tekrar bağlanın. Sham Cash için seçilen sunucunun Hysteria2 kullanmadığını kontrol edin.",
+        "en": "Choose Auto or Fastest from the server list and reconnect. For Sham Cash, check that the selected server doesn’t use Hysteria2."
+      },
+      {
+        "title": "Wi-Fi ve mobil veri karşılaştırması",
+        "body": "جرّبوا الاتصال بالخادم نفسه مرة عبر شبكة Wi-Fi ومرة عبر بيانات الهاتف. هل يفشل الاتصال على الشبكتين أم على إحداهما فقط؟",
+        "tr": "Aynı sunucuyu Wi-Fi ve mobil veriyle ayrı ayrı deneyin. İkisinde de mi yoksa sadece birinde mi bağlantı başarısız oluyor?",
+        "en": "Try the same server on Wi-Fi and then on mobile data. Does the connection fail on both networks or just one?"
+      },
+      {
+        "title": "Sadece Wi-Fi ile çalışıyor",
+        "body": "بما أن الاتصال ينجح عبر Wi-Fi فقط، تأكدوا من السماح لتطبيق الـVPN باستخدام بيانات الهاتف من إعدادات الجهاز. أوقفوا Wi-Fi وجرّبوا مجدداً. إذا استمرت المشكلة، ما اسم شركة الاتصالات التي تستخدمونها؟",
+        "tr": "Yalnızca Wi-Fi ile bağlanabildiğiniz için cihaz ayarlarında VPN uygulamasının mobil veri iznini kontrol edin. Wi-Fi’yi kapatıp tekrar deneyin. Sorun sürerse operatörünüz hangisi?",
+        "en": "Since it only works on Wi-Fi, check that the VPN app can use mobile data in your device settings. Turn off Wi-Fi and try again. If it still fails, which mobile carrier do you use?"
+      },
+      {
+        "title": "Bağlanınca internet kesiliyor",
+        "body": "افصلوا الـVPN وافتحوا أي موقع للتأكد من عمل الإنترنت. إذا عاد الإنترنت بعد الفصل، أعيدوا الاتصال بخادم آخر وأخبرونا هل يتوقف التصفح أيضاً أم يتعذر فتح شام كاش وحده.",
+        "tr": "VPN’i kapatıp bir web sitesi açın. İnternet geri gelirse farklı sunucuya bağlanın. Web siteleri de mi açılmıyor yoksa yalnızca Sham Cash mi?",
+        "en": "Disconnect the VPN and open a website. If internet access returns, connect to a different server. Does browsing also stop, or is only Sham Cash affected?"
+      },
+      {
+        "title": "Bağlan ekranının görüntüsünü iste",
+        "body": "افتحوا تطبيق الـVPN واضغطوا على زر الاتصال، ثم أرسلوا لنا صورة للشاشة التي تظهر بعد الضغط، مع إخفاء أي بيانات شخصية.",
+        "tr": "VPN uygulamasında Bağlan’a basın. Ardından görünen ekranın görüntüsünü kişisel bilgilerinizi gizleyerek gönderin.",
+        "en": "Open the VPN app, tap Connect, and send us a screenshot of what appears next. Please hide any personal details."
+      },
+      {
+        "title": "Sham Cash açılıyor ama para transferinde hata var",
+        "body": "بما أن تطبيق شام كاش يفتح معكم، نحتاج إلى تحديد موضع الخطأ داخل التطبيق. هل تظهر الرسالة عند إرسال الحوالة أم عند تأكيدها؟ أرسلوا نص الخطأ فقط دون أي بيانات مالية.",
+        "tr": "Sham Cash açıldığına göre hatanın uygulamanın hangi adımında çıktığını belirleyelim. Gönderirken mi, onaylarken mi? Mali bilgilerinizi paylaşmadan yalnızca hata metnini gönderin.",
+        "en": "Since Sham Cash opens, let’s pinpoint the error. Does it appear when sending the transfer or confirming it? Please send only the error text, without any financial details."
+      }
+    ]
+  },
+  {
+    "title": "Hesap ve cihaz",
+    "rows": [
+      {
+        "title": "Yeni Sham Cash hesabı mı, mevcut hesap mı?",
+        "body": "هل ترغبون في فتح حساب جديد في شام كاش أم في استخدام حساب شام كاش الموجود لديكم؟",
+        "tr": "Yeni bir Sham Cash hesabı mı açmak istiyorsunuz, yoksa mevcut hesabınızı mı kullanacaksınız?",
+        "en": "Do you want to open a new Sham Cash account or use the one you already have?"
+      },
+      {
+        "title": "Hangi hesaptan bahsediyorsunuz?",
+        "body": "نقصد الحساب الذي سجّلتم الدخول به في تطبيق Sham VPN. افتحوا صفحة الحساب وتأكدوا من أنه الحساب نفسه الذي طلبتم الاشتراك من خلاله.",
+        "tr": "Sham VPN uygulamasına giriş yaptığınız hesabı kastediyoruz. Hesap sayfasından aboneliği talep ettiğiniz hesapla aynı olduğunu kontrol edin.",
+        "en": "We mean the account you used to sign in to Sham VPN. Open your account page and check that it’s the same one you used to request the subscription."
+      },
+      {
+        "title": "Telegram ile tekrar giriş",
+        "body": "جرّبوا تسجيل الدخول إلى التطبيق باستخدام حساب تيليغرام نفسه الذي استخدمتموه عند الاشتراك، ثم تحقّقوا من ظهور الباقة المدفوعة.",
+        "tr": "Abone olurken kullandığınız Telegram hesabıyla uygulamaya giriş yapın ve ücretli paketin görünüp görünmediğini kontrol edin.",
+        "en": "Sign in to the app with the same Telegram account you used to subscribe, then check whether your paid plan appears."
+      },
+      {
+        "title": "İkinci telefon veya bilgisayar – Üç cihaz sınırı",
+        "body": "يمكنكم استخدام الحساب نفسه على ثلاثة أجهزة كحد أقصى، بما فيها هاتف آخر أو حاسوب. سجّلوا الدخول بالحساب نفسه على الجهاز الثاني لتظهر لكم الباقة.",
+        "tr": "Aynı hesabı ikinci telefon veya bilgisayar dahil en fazla üç cihazda kullanabilirsiniz. İkinci cihazda aynı hesapla giriş yapın.",
+        "en": "You can use the same account on up to three devices, including another phone or a computer. Sign in with the same account on your second device to see your plan."
+      },
+      {
+        "title": "İkinci cihazda üyelik görünmüyor",
+        "body": "افتحوا صفحة الحساب على الجهازين وقارنوا معرّف الحساب. إذا كان المعرّف مختلفاً، سجّلوا الدخول على الجهاز الثاني بالحساب الذي يظهر فيه الاشتراك المدفوع.",
+        "tr": "İki cihazın hesap sayfasındaki hesap kimliklerini karşılaştırın. Farklıysa ikinci cihazda ücretli paketin göründüğü hesapla giriş yapın.",
+        "en": "Compare the account IDs on both devices. If they differ, sign in on the second device with the account that shows the paid plan."
+      },
+      {
+        "title": "Hesap kilitlenmiş",
+        "body": "يبدو أن الحساب مقفل. هل استُخدم حساب آخر على الهاتف نفسه؟ أرسلوا لنا تاريخ آخر دفعة وقيمتها حتى نتمكن من مطابقة الاشتراك بالحساب الصحيح.",
+        "tr": "Hesap kilitli görünüyor. Aynı telefonda başka bir hesap kullanıldı mı? Üyeliği doğru hesapla eşleştirebilmemiz için son ödeme tarihini ve tutarını gönderin.",
+        "en": "The account appears to be locked. Was another account used on the same phone? Please send the date and amount of your last payment so we can match your subscription to the right account."
+      },
+      {
+        "title": "Eski hesaptan yeni hesaba geçiş",
+        "body": "لمراجعة طلب نقل الاشتراك، أرسلوا عبر الدعم الخاص البريد المرتبط بالحساب القديم ومعرّف الحساب الجديد. نحتاج إلى التحقق من الحسابين قبل الموافقة على النقل.",
+        "tr": "Aktarım talebini incelemek için özel destek kanalından eski hesaba bağlı e-postayı ve yeni hesap kimliğini gönderin. Onaydan önce iki hesabı da doğrulamamız gerekiyor.",
+        "en": "To review the transfer, please send the email linked to your old account and the new account ID in a private support message. We need to verify both accounts before approving the transfer."
+      },
+      {
+        "title": "Üyelik süresi ve GB kotası",
+        "body": "افتحوا تفاصيل الباقة وأخبرونا بما يظهر في خانتَي البيانات المتبقية وتاريخ انتهاء الاشتراك، حتى نحدد هل المشكلة في رصيد البيانات أم في مدة الاشتراك.",
+        "tr": "Paket ayrıntılarında kalan veri miktarı ve bitiş tarihi alanlarında ne yazdığını bildirin. Böylece sorunun kotadan mı, süreden mi kaynaklandığını anlayabiliriz.",
+        "en": "Please tell us the remaining data and expiration date shown in your plan details so we can check whether the issue is your data balance or subscription period."
+      }
+    ]
+  },
+  {
+    "title": "Ödeme ve dekont",
+    "rows": [
+      {
+        "title": "Sham Cash ile ödeme kabul ediyor musunuz?",
+        "body": "نعم، نقبل الدفع عبر شام كاش. اختاروا الباقة المطلوبة على الموقع، ثم اختاروا الدفع عبر شام كاش وأرفقوا إيصال التحويل بالطلب.",
+        "tr": "Evet, Sham Cash ile ödeme kabul ediyoruz. Sitede istediğiniz paketi seçin, ödeme yöntemi olarak Sham Cash’i işaretleyip dekontu talebinize ekleyin.",
+        "en": "Yes, we accept Sham Cash. Choose your plan on the website, select Sham Cash as your payment method, and attach the transfer receipt to your request."
+      },
+      {
+        "title": "Ödeme sayfası açılmıyor",
+        "body": "إذا لم تُجروا التحويل بعد، أوقفوا اتصال الـVPN مؤقتاً ثم افتحوا صفحة الدفع مجدداً. إذا كان المبلغ قد خُصم بالفعل، أرسلوا رقم الطلب لمراجعة الدفعة قبل أي محاولة أخرى.",
+        "tr": "Henüz ödeme yapmadıysanız VPN’i geçici olarak kapatıp ödeme sayfasını yeniden açın. Para çekildiyse tekrar denemeden önce kontrol için sipariş numarasını gönderin.",
+        "en": "If you haven’t paid yet, temporarily disconnect the VPN and reopen the payment page. If you’ve already been charged, send your order number so we can check before you try again."
+      },
+      {
+        "title": "Dekontu talebe ekleyin",
+        "body": "يرجى إرفاق إيصال التحويل بطلب الاشتراك نفسه حتى نتمكّن من مطابقة الدفعة مع حسابكم وتفعيل الباقة المطلوبة.",
+        "tr": "Ödemeyi hesabınızla eşleştirip paketi açabilmemiz için dekontu ilgili abonelik talebine ekleyin.",
+        "en": "Please attach the transfer receipt to the corresponding subscription request so we can match the payment to your account and activate your plan."
+      },
+      {
+        "title": "Dekont yüklenemiyor",
+        "body": "إذا تعذّر رفع الإيصال على الموقع، أرسلوه لنا عبر محادثة الدعم الخاصة مع رقم الطلب، حتى نطابقه مع الدفعة.",
+        "tr": "Dekontu siteye yükleyemiyorsanız ödemeyle eşleştirebilmemiz için özel destek sohbetinden sipariş numarasıyla birlikte gönderin.",
+        "en": "If you can’t upload the receipt on the website, send it with your order number in a private support message so we can match it to the payment."
+      },
+      {
+        "title": "Ödeme yapıldı, üyelik görünmüyor",
+        "body": "أرسلوا رقم الطلب وإيصال الدفع لنراجع حالة التفعيل. إذا أرسلتم الإيصال سابقاً، يكفينا رقم الطلب. لا حاجة إلى تكرار الدفع أثناء المراجعة.",
+        "tr": "Etkinleştirmeyi kontrol etmek için sipariş numarası ve dekontu gönderin. Dekontu daha önce gönderdiyseniz sipariş numarası yeterli. İnceleme sırasında tekrar ödeme yapmayın.",
+        "en": "Please send your order number and receipt so we can check activation. If you already sent the receipt, the order number is enough. Please don’t pay again during the review."
+      },
+      {
+        "title": "Dekont ulaştı – İnceleme",
+        "body": "وصلنا الإيصال. نراجع الآن تطابق المبلغ مع الباقة والحساب الواردين في الطلب، وسنبلغكم بنتيجة المراجعة هنا.",
+        "tr": "Dekont elimize ulaştı. Tutarı, paketi ve talepteki hesabı karşılaştırıyoruz. Sonucu buradan bildireceğiz.",
+        "en": "We’ve received your receipt and are checking the amount against the plan and account on your request. We’ll share the result here."
+      },
+      {
+        "title": "Manuel onay ne kadar sürer?",
+        "body": "تحتاج دفعات شام كاش إلى مراجعة يدوية، وتستغرق عادةً بضع دقائق خلال ساعات العمل. إذا تأخر التفعيل، أرسلوا رقم الطلب لنتحقق من حالته.",
+        "tr": "Sham Cash ödemeleri elle kontrol edilir. Mesai saatlerinde genellikle birkaç dakika sürer. Etkinleştirme gecikirse sipariş numaranızı iletin.",
+        "en": "Sham Cash payments are reviewed manually, usually within a few minutes during business hours. If activation is delayed, please send your order number so we can check."
+      },
+      {
+        "title": "Eksik ödeme – 20 dolar yerine 19 dolar",
+        "body": "قيمة الاشتراك 20 دولاراً، وقد وصلنا 19 دولاراً. المبلغ المتبقي دولار واحد فقط. عند استكماله، أرفقوا الإيصال بالطلب نفسه لنتمكن من تفعيل الاشتراك.",
+        "tr": "Üyelik bedeli 20 dolar, bize ulaşan 19 dolar. Kalan tutar 1 dolar. Tamamladığınızda etkinleştirme için dekontu aynı talebe ekleyin.",
+        "en": "The subscription costs $20 and we received $19. The remaining balance is $1. Once paid, please attach the receipt to the same request so we can activate your plan."
+      },
+      {
+        "title": "Fazla ödeme – İade veya ek gün",
+        "body": "تبيّن لنا أن المبلغ المستلم يزيد على قيمة الاشتراك. هل تفضّلون استرداد الفرق أم احتسابه أياماً إضافية؟ سنوضح لكم قيمة الفرق وعدد الأيام قبل اعتماد اختياركم.",
+        "tr": "Bize ulaşan tutar üyelik ücretinden fazla. Farkı iade mi edelim, ek güne mi çevirelim? Onayınızdan önce tutarı ve gün sayısını açıklayacağız.",
+        "en": "We received more than the subscription price. Would you prefer a refund of the difference or extra subscription days? We’ll confirm the amount and number of days before applying your choice."
+      },
+      {
+        "title": "Birden fazla sipariş ve dekont",
+        "body": "لكي نفعّل الباقة الصحيحة لكل حساب، أرسلوا رقم كل طلب مع الإيصال الخاص به في رسالة منفصلة، وحدّدوا الحساب المقصود بكل دفعة.",
+        "tr": "Her hesaba doğru paketi açabilmemiz için her sipariş numarasını kendi dekontuyla ayrı mesajda gönderip ödemenin hangi hesaba ait olduğunu belirtin.",
+        "en": "Please send each order number with its own receipt in a separate message and specify which account it belongs to so we can activate the right plan for each account."
+      },
+      {
+        "title": "Suriye lirası karşılığı",
+        "body": "أي باقة وأي مدة ترغبون في الاشتراك بها؟ سنحسب لكم المبلغ بالليرة السورية وفق سعر الصرف وقت الدفع.",
+        "tr": "Hangi paket ve süreyi istiyorsunuz? Ödeme anındaki kura göre Suriye lirası karşılığını hesaplayalım.",
+        "en": "Which plan and duration would you like? We’ll calculate the amount in Syrian pounds using the exchange rate at the time of payment."
+      },
+      {
+        "title": "İade henüz ulaşmadı",
+        "body": "هل يظهر التحويل في سجل العمليات لديكم؟ إذا لم يظهر، أرسلوا رقم طلب الاسترداد لنراجع حالة التحويل ونزوّدكم بمرجع العملية عند توفره.",
+        "tr": "Havale işlem geçmişinizde görünüyor mu? Görünmüyorsa iade talep numarasını gönderin. Durumunu kontrol edip işlem referansı hazır olduğunda iletelim.",
+        "en": "Does the transfer appear in your transaction history? If not, send the refund request number so we can check its status and share the transaction reference when available."
+      }
+    ]
+  },
+  {
+    "title": "Kurulum ve teknik destek",
+    "rows": [
+      {
+        "title": "Son sürümü yükleyin",
+        "body": "يرجى تنزيل أحدث إصدار من التطبيق من موقعنا الرسمي، ثم تسجيل الدخول بالحساب نفسه الذي تتواصلون معنا من خلاله الآن. بعد ذلك جرّبوا الاتصال من جديد.",
+        "tr": "Resmî sitemizden en son sürümü indirin. Şu anda bize yazdığınız hesapla giriş yapıp tekrar bağlanmayı deneyin.",
+        "en": "Please download the latest version from our official website, sign in with the account you’re contacting us from, and try connecting again."
+      },
+      {
+        "title": "Telefon ve bilgisayar desteği",
+        "body": "يتوفر التطبيق للهاتف والحاسوب. ما نظام التشغيل الذي تستخدمونه حتى نحدّد لكم النسخة المناسبة لجهازكم؟",
+        "tr": "Uygulama hem telefon hem bilgisayarda kullanılabilir. Uygun sürümü belirlemek için hangi işletim sistemini kullandığınızı iletir misiniz?",
+        "en": "The app is available for phones and computers. Which operating system are you using so we can point you to the right version?"
+      },
+      {
+        "title": "Uygulama izinleri",
+        "body": "افتحوا إعدادات الجهاز وتحققوا من السماح للتطبيق بإنشاء اتصال VPN. بعد ذلك افتحوا التطبيق مجدداً واضغطوا على زر الاتصال.",
+        "tr": "Cihaz ayarlarında uygulamanın VPN bağlantısı kurmasına izin verildiğini kontrol edin. Uygulamayı yeniden açıp Bağlan’a basın.",
+        "en": "Check your device settings to make sure the app can establish a VPN connection. Reopen the app and tap Connect."
+      },
+      {
+        "title": "Premium düğmesi uygulamayı kapatıyor",
+        "body": "حتى يتمكن الفريق التقني من متابعة مشكلة إغلاق التطبيق عند الضغط على Premium، أرسلوا لنا رقم إصدار التطبيق ونوع الجهاز وإصدار نظام التشغيل.",
+        "tr": "Teknik ekibin Premium’a basınca uygulamanın kapanmasını inceleyebilmesi için uygulama sürümünü, cihaz modelini ve işletim sistemi sürümünü gönderin.",
+        "en": "To help our technical team investigate the crash when you tap Premium, please send your app version, device model, and operating system version."
+      },
+      {
+        "title": "Siteyi Arapça kullanma",
+        "body": "افتحوا قائمة اللغات في الموقع واختاروا «العربية». إذا بقيت أسماء الباقات بالإنجليزية، اختاروا الباقة المكتوب عليها Sham Cash VPN لتشغيل شام كاش.",
+        "tr": "Sitedeki dil menüsünden Arapçayı seçin. Paket adları İngilizce kalırsa Sham Cash için Sham Cash VPN yazan paketi seçin.",
+        "en": "Select Arabic from the website’s language menu. If plan names are still in English, choose Sham Cash VPN to use Sham Cash."
+      },
+      {
+        "title": "Kullanım videosu talebi",
+        "body": "ما الخطوة التي تريدون شرحها بالفيديو، تثبيت التطبيق أم اختيار الخادم أم تشغيل شام كاش؟ سنحدّد لكم المقطع المناسب لجهازكم.",
+        "tr": "Hangi adımın videosunu istiyorsunuz? Kurulum, sunucu seçimi veya Sham Cash’i çalıştırma mı? Cihazınıza uygun videoyu belirleyelim.",
+        "en": "Which step would you like a video for? Installing the app, choosing a server, or opening Sham Cash? We’ll find the right video for your device."
+      },
+      {
+        "title": "Uygulama içi destekten mesaj iste",
+        "body": "افتحوا قسم الدعم (Support) داخل التطبيق وأرسلوا لنا رسالة قصيرة من الحساب المعني حتى نتمكّن من مراجعة الاشتراك المرتبط به.",
+        "tr": "Uygulamadaki Destek bölümünü açıp ilgili hesaptan kısa bir mesaj gönderin. Böylece o hesaba bağlı üyeliği inceleyebiliriz.",
+        "en": "Open Support in the app and send a short message from the account in question so we can review its subscription."
+      }
+    ]
+  },
+  {
+    "title": "Takip ve kapanış",
+    "rows": [
+      {
+        "title": "Geç cevap – Üyelik kontrolü",
+        "body": "نعتذر عن التأخر في الرد. نراجع الآن حالة الاشتراك المرتبط بطلبكم، وسنخبركم هنا فور انتهاء المراجعة.",
+        "tr": "Geç yanıt için özür dileriz. Talebinizle ilgili üyeliği kontrol ediyoruz. İnceleme bittiğinde buradan haber vereceğiz.",
+        "en": "Sorry for the delayed reply. We’re checking the subscription linked to your request and will update you here as soon as the review is complete."
+      },
+      {
+        "title": "Son durum – Bağlantı düzeldi mi?",
+        "body": "بعد آخر خطوة جرّبتموها، هل أصبح الاتصال يعمل وفتح تطبيق شام كاش معكم؟ إذا بقي الخطأ، ما الرسالة التي تظهر الآن؟",
+        "tr": "Son denediğiniz adımdan sonra bağlantı kuruldu mu, Sham Cash açıldı mı? Hata sürüyorsa şimdi hangi mesaj görünüyor?",
+        "en": "After the last step, did the VPN connect and did Sham Cash open? If you still see an error, what does it say now?"
+      },
+      {
+        "title": "Son durum – Üyelik göründü mü?",
+        "body": "هل ظهرت باقة Sham Cash VPN في صفحة الاشتراكات لديكم الآن؟ إذا لم تظهر، أخبرونا باسم الباقة الظاهرة حالياً.",
+        "tr": "Abonelik sayfasında Sham Cash VPN paketi şimdi görünüyor mu? Görünmüyorsa mevcut paket adını yazın.",
+        "en": "Does Sham Cash VPN appear on your subscription page now? If not, please tell us which plan name you see."
+      },
+      {
+        "title": "Sorun çözüldü",
+        "body": "الحمد لله، سعدنا بأن المشكلة حُلّت. شكراً لإبلاغنا بالنتيجة.",
+        "tr": "Çok şükür sorunun çözülmesine sevindik. Sonucu bildirdiğiniz için teşekkürler.",
+        "en": "We’re glad the issue is resolved. Thank you for letting us know."
+      },
+      {
+        "title": "Sorun tekrar ederse",
+        "body": "إذا تكررت المشكلة، أرسلوا لنا في هذه المحادثة اسم الخادم ونص رسالة الخطأ، لنتابع من آخر خطوة وصلنا إليها.",
+        "tr": "Sorun tekrarlanırsa sunucu adını ve hata metnini bu görüşmeden iletin. Son kaldığımız adımdan devam edelim.",
+        "en": "If the issue returns, send the server name and error text in this chat so we can pick up where we left off."
+      },
+      {
+        "title": "Güle güle kullanın",
+        "body": "نتمنى لكم تجربة ممتعة مع Sham Cash VPN. شكراً لثقتكم بنا.",
+        "tr": "Sham Cash VPN’i güle güle kullanın. Güveniniz için teşekkür ederiz.",
+        "en": "Enjoy using Sham Cash VPN. Thank you for your trust."
+      }
+    ]
+  }
+];
+const nav=document.querySelector('nav');
+const search=document.querySelector('input[type=search]');
+const list=document.querySelector('#list');
+function normalize(value){
+  return value.toLocaleLowerCase('tr').replace(/ı/g,'i').normalize('NFD').replace(/[\u0300-\u036f\u064b-\u065f]/g,'').replace(/\s+/g,'');
+}
+// Kimlikler düzenleme ve eşitleme sonrasında da aynı kalır.
+const rankKey='support.replyRank.v1';
+let ranking={};
+try {
+  const saved=JSON.parse(localStorage.getItem(rankKey));
+  if(saved && typeof saved==='object' && !Array.isArray(saved)) ranking=saved;
+} catch {}
+function rank(id){
+  const item=ranking[id];
+  return {star:item?.star===true,uses:Number.isSafeInteger(item?.uses)?item.uses:0};
+}
+function compareReplies(a,b){
+  const x=rank(a.row.id), y=rank(b.row.id);
+  return Number(y.star)-Number(x.star)||y.uses-x.uses;
+}
+function saveRanking(){
+  try { localStorage.setItem(rankKey,JSON.stringify(ranking)); }
+  catch { tell('Yıldızlar ve kullanım sayıları bu cihazda saklanamadı.'); }
+}
+function refreshRanking(focusId){
+  const expanded=new Set([...list.querySelectorAll('details[open]')].map(el=>el.dataset.id));
+  const active=document.activeElement.closest('details');
+  const id=focusId||active?.dataset.id;
+  const control=focusId?'.star':active && document.activeElement.matches('.copy')?'.copy':null;
+  show(selected);
+  for(const el of list.querySelectorAll('details')){
+    el.open=expanded.has(el.dataset.id);
+    if(el.dataset.id===id && control) el.querySelector(control).focus({preventScroll:true});
+  }
+}
+function countCopies(ids){
+  for(const id of new Set(ids)){
+    const item=rank(id);
+    item.uses++;
+    ranking[id]=item;
+  }
+  saveRanking();
+  refreshRanking();
+}
+function starButton(row){
+  const star=document.createElement('button');
+  const marked=rank(row.id).star;
+  star.className='star';
+  star.textContent=marked?'★':'☆';
+  star.title=marked?'Yıldızı kaldır':'Yıldızla';
+  star.setAttribute('aria-label',star.title+' · '+row.title);
+  star.setAttribute('aria-pressed',String(marked));
+  star.onclick=event=>{
+    event.preventDefault();
+    event.stopPropagation();
+    ranking[row.id]={...rank(row.id),star:!marked};
+    saveRanking();
+    refreshRanking(row.id);
+  };
+  return star;
+}
+async function copyAnswer(body, status, ids){
+  const value=body.textContent;
+  try{
+    await navigator.clipboard.writeText(value);
+  }catch{
+    const range=document.createRange();
+    range.selectNodeContents(body);
+    const selection=window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    try{
+      if(!document.execCommand('copy')) throw Error();
+      selection.removeAllRanges();
+    }catch{
+      status.textContent='Metin seçildi. Kopyala komutunu kullanın.';
+      return;
+    }
+  }
+  const card=status.closest('details');
+  if(ids.length)countCopies(ids);
+  if(card){
+    const moved=[...list.querySelectorAll('details')].find(el=>el.dataset.id===card.dataset.id);
+    if(!moved)return;
+    status=moved.querySelector('[role=status]');
+    if(moved.getBoundingClientRect().bottom<0) moved.scrollIntoView({block:'nearest'});
+  }
+  status.textContent='Kopyalandı ✓';
+  setTimeout(()=>status.textContent='',2300);
+}
+function show(category=-1){
+  const words=search.value.trim().split(/\s+/).map(normalize);
+  list.replaceChildren();
+  Array.from(nav.children).forEach((button,index)=>button.setAttribute('aria-pressed',index===category+1));
+  const priority=[];
+  const sections=[];
+  groups.forEach((group,index)=>{
+    if(category!==-1 && category!==index)return;
+    const matches=[];
+    for(const row of group.rows){
+      const key=normalize(group.title+row.title+row.body+(row.tr||'')+(row.en||''));
+      if(!words.every(word=>key.includes(word)))continue;
+      const item=rank(row.id);
+      const target=category===-1 && (item.star||item.uses)?priority:matches;
+      target.push({row,index});
+    }
+    if(matches.length)
+      sections.push({title:group.title,index,matches});
+  });
+  if(priority.length)sections.unshift({title:'★ Yıldızlı ve sık kullanılan yanıtlar',matches:priority});
+  for(const section of sections){
+    const heading=document.createElement('h2');
+    heading.textContent=section.title;
+    if(section.index!==undefined){
+      const rename=document.createElement('button');
+      rename.textContent='Başlığı düzenle';
+      rename.className='light';
+      rename.onclick=()=>edit('g'+section.index,section.title,null,section.index);
+      heading.append(rename);
+    }
+    if(section.matches.length)list.append(heading);
+    for(const {row,index} of section.matches.sort(compareReplies)){
+      const card=document.createElement('details');
+      card.innerHTML='<summary></summary><p lang="ar" dir="rtl"></p><footer><span role="status"></span><button>Arapçayı kopyala</button></footer>';
+      card.querySelector('summary').textContent=row.title;
+      const body=card.querySelector('p');
+      card.dataset.id=row.id;
+      const translation=document.createElement('div');
+      translation.className='translation';
+      translation.textContent=row.tr||'Türkçe anlamı Düzenle bölümünden ekleyebilirsiniz.';
+      body.before(translation);
+      const english=language.value==='en';
+      const message=english?row.en:row.body;
+      body.lang=language.value;
+      body.dir=english?'ltr':'rtl';
+      body.textContent=message||'Bu dilde yanıt bulunmuyor. Düzenle bölümünden ekleyebilirsiniz.';
+      const copy=card.querySelector('button');
+      copy.disabled=!message;
+      copy.textContent=english?'İngilizceyi kopyala':'Arapçayı kopyala';
+      copy.className='copy';
+      copy.onclick=()=>copyAnswer(body,card.querySelector('[role=status]'),[row.id]);
+      card.querySelector('summary').prepend(starButton(row));
+      const uses=rank(row.id).uses;
+      if(uses){
+        const usage=document.createElement('small');
+        usage.className='usage';
+        usage.textContent=uses+' kez kopyalandı';
+        card.querySelector('footer').prepend(usage);
+      }
+      const change=document.createElement('button');
+      change.textContent='Düzenle';
+      change.className='light';
+      change.onclick=()=>edit(row.id,row.title,row.body,index,row);
+      card.querySelector('footer').prepend(change);
+      list.append(card);
+    }
+  }
+  document.querySelector('#empty').hidden=!!list.children.length;
+}
+const notice=document.querySelector('#notice');
+const editor=document.querySelector('#editor');
+const language=document.querySelector('#language');
+language.value=localStorage.language==='en'?'en':'ar';
+language.onchange=()=>{
+  localStorage.language=language.value;
+  const open=new Set(Array.from(list.querySelectorAll('details[open]'),card=>card.dataset.id));
+  show(selected);
+  for(const card of list.querySelectorAll('details'))card.open=open.has(card.dataset.id);
+};
+const original=structuredClone(groups);
+let records={}, selected=-1, editing=null;
+function readRecords(){
+  return JSON.parse(localStorage.getItem('support.localRecords')||'{}');
+}
+function tell(msg){notice.textContent=msg}
+function redraw(){
+  for(let g=0;g<groups.length;g++){
+    const group=groups[g];
+    group.title=records['g'+g]?.title||original[g].title;
+    group.rows=original[g].rows.map((row,j)=>{
+      const id=g+'-'+j;
+      const saved=records[id];
+      if(saved && saved.body!==row.body && saved.tr===undefined)return {...saved,id};
+      return {...row,...saved,id};
+    });
+    for(const [id,row] of Object.entries(records))
+      if(id.startsWith('new-')&&row.group===g)group.rows.push({...row,id});
+  }
+  nav.replaceChildren();
+  ['Tüm yanıtlar',...groups.map(g=>g.title)].forEach((name,index)=>{
+    const button=document.createElement('button');
+    button.textContent=name;
+    const number=document.createElement('span');
+    number.textContent=index?groups[index-1].rows.length:groups.reduce((n,g)=>n+g.rows.length,0);
+    button.append(number);
+    button.onclick=()=>{
+      selected=index-1;
+      search.value='';
+      show(selected);
+      window.scrollTo(0,0);
+    };
+    nav.append(button);
+  });
+  show(selected);
+}
+function edit(id,title,body,g,row={}){
+  editing={id,g,stamp:records[id]?.stamp};
+  editor.querySelector('input').value=title;
+  editor.querySelector('#texts').hidden=body===null;
+  editor.querySelector('#ar').value=body||'';
+  editor.querySelector('#en').value=row.en||'';
+  editor.querySelector('#tr').value=row.tr||'';
+  const select=editor.querySelector('select');
+  select.replaceChildren(...groups.map(group=>new Option(group.title)));
+  select.selectedIndex=g;
+  select.hidden=!!id;
+  editor.showModal();
+}
+async function refresh(){
+  const latest=readRecords();
+  if(JSON.stringify(records)===JSON.stringify(latest))return;
+  records=latest;
+  redraw();
+}
+document.querySelector('#save').onclick=async()=>{
+  const title=editor.querySelector('input').value.trim();
+  const body=editor.querySelector('#ar').value.trim();
+  const tr=editor.querySelector('#tr').value.trim();
+  const en=editor.querySelector('#en').value.trim();
+  const group=editor.querySelector('select').selectedIndex;
+  const id=editing.id||'new-'+crypto.getRandomValues(new Uint32Array(4)).join('-');
+  if(!title||(!body&&!en&&!id.startsWith('g')))return alert('Bir başlık ve en az bir müşteri yanıtı girin.');
+  try{
+    await refresh();
+    if(records[id]?.stamp!==editing.stamp&&!confirm('Bu kayıt başka cihazda değişti. Kendi düzenlemenizle değiştirmek istiyor musunuz?'))return;
+    const row={title,body,tr,en,group,stamp:Math.max(Date.now(),(records[id]?.stamp||0)+1)};
+    const updated={...records,[id]:row};
+    localStorage.setItem('support.localRecords',JSON.stringify(updated));
+    records=updated;
+    editor.close();
+    selected=group;
+    search.value='';
+    redraw();
+    tell('Kaydedildi.');
+
+  }catch(e){alert(e.message)}
+};
+document.querySelector('#add').onclick=()=>edit(null,'','',Math.max(0,selected));
+search.oninput=()=>{selected=-1;show()};
+records=readRecords();
+redraw();
+window.addEventListener('storage',event=>{
+  if(event.key==='support.localRecords')refresh();
+  if(event.key===rankKey){
+    ranking=JSON.parse(event.newValue||'{}');
+    refreshRanking();
+  }
+});
+const sizePicker=document.querySelector('#sizePicker');
+const sizes={small:0.8,compact:0.9,normal:1,large:1.15};
+sizePicker.value=Object.hasOwn(sizes,localStorage.supportSize)?localStorage.supportSize:matchMedia('(max-width:740px)').matches?'compact':'normal';
+function applySize(){
+  document.documentElement.style.setProperty('--scale',sizes[sizePicker.value]);
+}
+sizePicker.onchange=()=>{
+  localStorage.supportSize=sizePicker.value;
+  applySize();
+};
+applySize();
+
+function normalizeArabic(text){
+  return text.toLowerCase().replace(/[٠-٩]/g,digit=>'٠١٢٣٤٥٦٧٨٩'.indexOf(digit))
+    .replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي')
+    .replace(/[ـ\u064b-\u065f]/g,'').replace(/\s+/g,' ').trim();
+}
+function matchQuestion(text){
+  const q=normalizeArabic(text);
+  const trial=/تجرب|تجريب|مجاني|هديه|اجرب|بدي جرب|فيني جرب/.test(q);
+  const price=/سعر|بكم|بقديش|قديش|تكلف|اسعار|تعرفه|كم (?:ثمن|حق|اشتراك|الاشتراك|دولار)|بكام|شوه? قيمه/.test(q);
+  const payment=/دفع|سدد|حواله|دفعت|حولت|حوالتي|سداد|ادفع|بدفع|ايصال/.test(q);
+  const failed=/ما\s*(?:عم|عاد|بي|ب|رح|اشتغل|فتح|مشي|زبط|ي)|لا\s*(?:ي|ا)|لم |مو |مش |عطل|مشكله|خطا|تعذر|فشل|وقف|علق/.test(q);
+  const cash=/شام\s*كاش|شام\s*كش|sham\s*cash/.test(q);
+  const vpn=/vpn|في\s*بي\s*ان/.test(q);
+  const device=/جهاز|تلفون|هاتف|جوال|موبايل|لابتوب|كمبيوتر|اجهزه/.test(q);
+  const wifi=/واي\s*فاي|wi[- ]?fi|وايفي/.test(q);
+  const mobile=/بيانات|داتا|4g|5g|شبكه الهاتف/.test(q);
+  if(/انحلت|نحلت|تم حل|اشتغل معي الحمد|اشتغل شكرا|صار يشتغل/.test(q)&&!failed)return '7-3';
+  if(/بريميوم|premium/.test(q)&&/سكر|اغلاق|يغلق|يطفي|يخرج|بيطلع|ينغلق|يتوقف|ينهار|يفصل/.test(q))return '6-3';
+  if(/مقفل|مغلق|حظر|محظور|موقوف|قفل الحساب/.test(q))return '4-5';
+  if(/استرداد|استرجاع|ارجاع|رجعتو|المبلغ المرتجع/.test(q))return '5-11';
+  if(/ايصال|اشعار الدفع|صوره الحواله/.test(q)&&/ارفع|رفع|تحميل|ارفق|ارسل/.test(q))return failed?'5-3':'5-2';
+  if(/دفعت|سددت|حولت|تم الدفع|خصم|دافع|بعتت المصاري|ارسلت المبلغ/.test(q))
+    return /كم (?:وقت|يستغرق)|ايمت|متي/.test(q)&&!failed?'5-6':'5-4';
+  if(/تجديد|اجدد|جدد|تمديد|ايام باقي|باقي.*يوم|باقي.*ايام/.test(q))return /(?:^|\D)8\s*ايام/.test(q)&&/3\s*شهور|ثلاثه اشهر/.test(q)?'2-11':'2-10';
+  if(/ليره|بالسوري/.test(q))return '5-10';
+  if(payment&&/صفحه|شاشه|زر/.test(q)&&failed)return '5-1';
+  if(payment&&/كم يستغرق|قديش وقت|متي|كم دقيقه/.test(q))return '5-6';
+  if(payment)return cash&&/عن طريق|بواسطه|عبر|ادفع بشام/.test(q)?'5-0':'0-3';
+  if(/نقل.*(?:حساب|اشتراك)|حسابي القديم/.test(q))return '4-6';
+  if(/تلغرام|تليجرام|تيليغرام|تليغرام|telegram/.test(q)&&/دخول|سجل|فوت/.test(q))return '4-2';
+  if(/جيجا|غيغا|كوتا|رصيد البيانات|\bgb\b/.test(q))return '4-7';
+  if(device&&/ثاني|تاني|جديد|اخر|نفس الحساب|كم جهاز|اجهزه|جهازين|جهازيين/.test(q))return failed?'4-4':'4-3';
+  if(/فيديو|شرح مصور/.test(q))return '6-5';
+  if(/اذن|صلاحيات|اذونات/.test(q))return '6-2';
+  if(/الانجليزي|اللغه|بالانكليزي|بالانجليزي/.test(q))return '6-4';
+  if(/احدث اصدار|اخر اصدار|تحديث|نسخه جديده|رابط التحميل|رابط التنزيل/.test(q)&&!failed)return '6-0';
+  if(/هستيريا|هيستيريا|hysteria/.test(q))return '3-3';
+  if(wifi&&mobile||mobile&&failed)return '3-10';
+  if(/ينقطع النت|يفصل النت|النت بيفصل|بينقطع النت|انقطاع الانترنت|مافي نت|النت بيقطع/.test(q))return '3-11';
+  if(/غيرت|جربت كذا|بدلت|غيّرت|جربت كل/.test(q)&&/سيرفر|خادم|سرفر|خوادم/.test(q))return '3-5';
+  if(/fi reality|فنلندا|رياليتي/.test(q)&&/متصل|اتصلت|تم الاتصال/.test(q)&&failed)return '3-6';
+  if(/سوريا|سوري/.test(q)&&/خادم|سيرفر|سرفر/.test(q))return '3-1';
+  if(/خارج سوريا|خارج البلد|من تركيا|المانيا|بريطانيا|خارج سوريه|برا سوريا|من اوروبا|من السعوديه|الامارات/.test(q))return '3-2';
+  if(/اي سيرفر|اي خادم|اي سرفر|افضل سيرفر/.test(q)&&!failed)return '3-4';
+  if(/ما\s*ب?يتصل|لا يتصل|ما عم يتصل|فشل الاتصال|تعذر الاتصال/.test(q))return '3-7';
+  if(trial&&/14|اسبوعين/.test(q))return '2-2';
+  if(trial&&/15/.test(q))return '2-3';
+  if(trial&&/انته|خلصت/.test(q))return '2-5';
+  if(trial&&/حملت|نزلت|ثبت|تنزيل/.test(q))return '2-1';
+  if(trial&&cash&&/مجاني/.test(q)&&failed&&!/تجرب|اجرب/.test(q))return '2-6';
+  if(trial&&!price)return '2-0';
+  if(price)return /عادي|الفرق/.test(q)?'2-9':'2-8';
+  if(cash&&/تحويل|ارسال|حوالات/.test(q)&&/يفتح|يشتغل|شغال/.test(q))return '3-13';
+  if((cash||/اشتركت|اشتراكي|مشترك/.test(q))&&failed)return '0-1';
+  if(/كيف.*(?:اشغل|شغل|اتصل|استخدم|افتح)/.test(q))return '3-0';
+  if(/باقات|باقه|اي اشتراك|اشتراك عادي|اشترك|الاشتراك العادي/.test(q))return '2-7';
+  if(/حساب جديد|فتح حساب/.test(q))return '4-0';
+  if(vpn&&failed)return '3-12';
+  if(/شكرا|مشكور|يعطيكم العافيه|جزاكم/.test(q)&&q.length<50)return '1-5';
+  if(/كيف حال|كيفكم/.test(q)&&q.length<55)return '1-2';
+  if(/^(?:السلام عليكم(?: ورحمه الله(?: وبركاته)?)?|مرحبا|اهلا|سلام)[ !،.؟]*$/.test(q))return '1-1';
+  return '';
+}
+const question=document.querySelector('#question');
+const entry=document.querySelector('#messageEntry');
+const suggestion=document.querySelector('#suggestion');
+const sourceLabel=document.querySelector('#source');
+const reply=document.querySelector('#arabic');
+const prepare=document.querySelector('#answer');
+const copyReply=document.querySelector('#copyReply');
+const copied=document.querySelector('#copied');
+let replyIds=[];
+
+function resetAnswer(){
+
+  prepare.disabled=false;
+  suggestion.hidden=true;
+  entry.hidden=false;
+  sourceLabel.textContent='';
+  reply.textContent='';
+  copied.textContent='';
+}
+question.oninput=resetAnswer;
+function clearQuestion(){
+  question.value='';
+  resetAnswer();
+  question.focus();
+}
+document.querySelector('#clearMessage').onclick=clearQuestion;
+document.querySelector('#newQuestion').onclick=clearQuestion;
+copyReply.onclick=()=>copyAnswer(reply,copied,replyIds);
+function displayReply(row,source){
+  replyIds=row.ids||(row.id?[row.id]:[]);
+  document.querySelector('#meaning').textContent=row.tr;
+  reply.textContent=row.body;
+  sourceLabel.textContent=source+' · '+row.title;
+  question.value='';
+  entry.hidden=true;
+  suggestion.hidden=false;
+}
+prepare.onclick=async()=>{
+  resetAnswer();
+
+  const input=question.value.trim();
+  if(!/[\u0621-\u064a]/.test(input)){
+    sourceLabel.textContent='Müşterinin Arapça mesajını girin.';
+    return;
+  }
+  const rows=groups.flatMap(group=>group.rows).filter(row=>row.body&&row.tr);
+  const id=matchQuestion(input);
+  const exact=rows.find(row=>row.id===id);
+  if(exact){
+    const q=normalizeArabic(input);
+    const answers=[exact];
+    if(['0-3','5-0'].includes(id)&&/سعر|بكم|تكلف|اسعار|بقديش|بكام/.test(q)){
+      const price=rows.find(row=>row.id==='2-8');
+      if(price)answers.unshift(price);
+    }
+    if(id==='2-8'&&/تجرب|اجرب|جرب|تجريبي/.test(q)){
+      const trial=rows.find(row=>row.id==='2-0');
+      if(trial)answers.push(trial);
+    }
+    const combine=key=>answers.map(row=>row[key]).join('\n\n');
+    return displayReply({ids:answers.map(row=>row.id),title:answers.map(row=>row.title).join(' + '),tr:combine('tr'),body:combine('body')},'Kayıtlı yanıt');
+  }
+  const q=normalizeArabic(input);
+  if(/حساب|اشتراك|عضويه/.test(q)){
+    displayReply({title:'Hesap kontrolü',tr:'Hesap sayfasında hangi paket adı ve bitiş tarihi görünüyor? Böylece sorunun hesapla mı yoksa üyelik süresiyle mi ilgili olduğunu belirleyebiliriz.',body:'ما اسم الباقة وتاريخ الانتهاء الظاهران في صفحة حسابكم؟ بهذه المعلومات نحدّد إن كانت المشكلة متعلقة بالحساب أم بمدة الاشتراك.'},'Netleştirme');
+  }else if(/نت|اتصال|سيرفر|خادم/.test(q)&&rows.some(r=>r.id==='3-9')){
+    displayReply(rows.find(r=>r.id==='3-9'),'Bağlantı kontrolü');
+  }else{
+    sourceLabel.textContent='Güvenilir bir eşleşme bulunamadı. Mesaja hata metnini veya sorunun yaşandığı adımı ekleyin.';
+  }
+};
+
+</script></html>
