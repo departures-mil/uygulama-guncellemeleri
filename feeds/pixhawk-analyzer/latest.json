@@ -2,48 +2,48 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.17.1-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.17.2-x64.exe",
       "patches": {
-        "0.15.0": {
-          "baseTree": "6dc5c81cf8ae1ae641445108731a693a969aa2a638deb8d32a97f7cf250174b3",
-          "file": "Pixhawk-Analyzer-Patch-0.15.0-to-0.17.1-x64.exe",
-          "format": "inno-msdelta-v1",
-          "sha256": "e4442c3e4f7dfa9dad0c0bebe392b70a814358b1c21f5cd003048d4bb2d9e5b7",
-          "size": 2667437,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.1/Pixhawk-Analyzer-Patch-0.15.0-to-0.17.1-x64.exe"
-        },
         "0.16.0": {
           "baseTree": "2f173fbcfb8130c8c7992507c69836ea59479b7e6ce7d1b8c9479e5b3916f173",
-          "file": "Pixhawk-Analyzer-Patch-0.16.0-to-0.17.1-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.16.0-to-0.17.2-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "b77caa13797d56025be8a85b79c3a40b1f113a68a05edd7942462790320e2577",
-          "size": 2667317,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.1/Pixhawk-Analyzer-Patch-0.16.0-to-0.17.1-x64.exe"
+          "sha256": "28db93b347dc0a7c863331d0e1b72b3a5ef9765f9a4901b73311e70bf38555ac",
+          "size": 2674359,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.2/Pixhawk-Analyzer-Patch-0.16.0-to-0.17.2-x64.exe"
         },
         "0.17.0": {
           "baseTree": "d7f4b79f60f6322eaed9721a2d5aa18a53cf0880c2bdd3a6d1a97a8591794e6b",
-          "file": "Pixhawk-Analyzer-Patch-0.17.0-to-0.17.1-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.17.0-to-0.17.2-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "95325d16bd239f24701fbdbc502d0435c0ba996a99c8f86d937fd72987a19fd8",
-          "size": 2224282,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.1/Pixhawk-Analyzer-Patch-0.17.0-to-0.17.1-x64.exe"
+          "sha256": "afc0f9cab95f7716fe456d9dba4a54a73918512361c9254de186a1b7b2065120",
+          "size": 2246948,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.2/Pixhawk-Analyzer-Patch-0.17.0-to-0.17.2-x64.exe"
+        },
+        "0.17.1": {
+          "baseTree": "4d46fd0799d950e7591c216c8cdbf656f783d14988b492b974f5c3859cf4bb75",
+          "file": "Pixhawk-Analyzer-Patch-0.17.1-to-0.17.2-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "6ceb149cb1315bf69e465790d6c1baf976ac4112011a53ffd62a49eac274321b",
+          "size": 2212073,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.2/Pixhawk-Analyzer-Patch-0.17.1-to-0.17.2-x64.exe"
         }
       },
-      "sha256": "3c1bb36b4338dd5c5fde92fd59dda217b1c5c44a6224fbad00bc9b95ec23dec8",
-      "size": 76450698,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.1/Pixhawk-Analyzer-Setup-0.17.1-x64.exe"
+      "sha256": "01a3f06ba8997da9c44e582d7946174bb6416bf60ec587ca798c3e3fea8e3a0c",
+      "size": 76456509,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.2/Pixhawk-Analyzer-Setup-0.17.2-x64.exe"
     }
   },
   "notes": {
-    "ar": "تبويب الأصالة في اختبار USB، مع الطراز المرجعي الرسمي ومقارنة المستشعرات الحية وحالة الوثيقة.",
-    "en": "Authenticity tab in USB tests with the official model reference, live sensor comparison, and document status.",
-    "tr": "USB testine Orijinallik sekmesi. Resmî referans modeli, canlı sensör karşılaştırması ve belge durumu birlikte gösterilir."
+    "ar": "تبويب سرعة الهواء مع بيانات المستشعر وحالة السلامة التي تبلغ عنها اللوحة. تبويب منفصل لليدار ومستشعرات المسافة.",
+    "en": "Air Speed tab with sensor telemetry and board-reported health. Separate LiDAR and range sensor tab.",
+    "tr": "Hava hızı sekmesi, sensör telemetrisi ve kartın bildirdiği sağlık durumu. LiDAR ve mesafe sensörleri için ayrı sekme."
   },
-  "published": "2026-12-19T12:10:30+00:00",
+  "published": "2026-12-19T18:38:51+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "sourceRevision": "sha256:21870e5d369f2d2f6d1575a63566861219d0dc96daa09214916ba7e49e2d0338",
-  "tag": "pixhawk-analyzer-v0.17.1",
-  "version": "0.17.1",
-  "signature": "gVVIwY2i4wZoI+3mKnBcIbromtApWGsqclzq45hC+MBvpNpms9DG9MMGCGLq35v+NBivt/PFqxGJxBdDy3340A=="
+  "sourceRevision": "sha256:65cab23ff622ff9f15e20b57816f8f651d8348862f5d66a6ad1ca2da0270c6ce",
+  "tag": "pixhawk-analyzer-v0.17.2",
+  "version": "0.17.2",
+  "signature": "3ORHRZNNsmZ5IBHgiPPhv6rNwap4TI9HgIhSLetGUW7IjQA89d0GXZyXeqJYzIVwh7ZeHGU4tfTdWvWqqSsdKQ=="
 }
