@@ -2,48 +2,48 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.15.0-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.16.0-x64.exe",
       "patches": {
-        "0.13.0": {
-          "baseTree": "0f201a61d17eb4fdb4678c76951962be142c50efaa8cb3b6ed34dd5d801145c8",
-          "file": "Pixhawk-Analyzer-Patch-0.13.0-to-0.15.0-x64.exe",
-          "format": "inno-msdelta-v1",
-          "sha256": "c9215c016373f903687fd10a27b0b5251278f74774b6bea03cf1680fb1f2f04d",
-          "size": 12391987,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.15.0/Pixhawk-Analyzer-Patch-0.13.0-to-0.15.0-x64.exe"
-        },
         "0.14.0": {
           "baseTree": "e54489a23dfb7a42d6f4ad3b473e308607c4e802e97c5f6ad2bddcbde710d950",
-          "file": "Pixhawk-Analyzer-Patch-0.14.0-to-0.15.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.14.0-to-0.16.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "9dc679c68cc20d912d4f00e06698c6d2ed1ab6ed7a08187a18da4578acde42b6",
-          "size": 12358005,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.15.0/Pixhawk-Analyzer-Patch-0.14.0-to-0.15.0-x64.exe"
+          "sha256": "6d731af410b54d0532618245a76d4595c5908a8593bce011c7f49342632cfa01",
+          "size": 12367956,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.16.0/Pixhawk-Analyzer-Patch-0.14.0-to-0.16.0-x64.exe"
         },
         "0.14.1": {
           "baseTree": "82c6b582855cfd3308bc456d34367e208ca587d55f394c9739c75bff56d66877",
-          "file": "Pixhawk-Analyzer-Patch-0.14.1-to-0.15.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.14.1-to-0.16.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "3ca38868cfb215339786bf7129f96942fbeb43b085b1ef4d203a3782c1ba2453",
-          "size": 12329279,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.15.0/Pixhawk-Analyzer-Patch-0.14.1-to-0.15.0-x64.exe"
+          "sha256": "c16955addbd7a37e2fdc980b21a8ca3b9b30dba57ab8d5d8549eff2e2dac0a79",
+          "size": 12339348,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.16.0/Pixhawk-Analyzer-Patch-0.14.1-to-0.16.0-x64.exe"
+        },
+        "0.15.0": {
+          "baseTree": "6dc5c81cf8ae1ae641445108731a693a969aa2a638deb8d32a97f7cf250174b3",
+          "file": "Pixhawk-Analyzer-Patch-0.15.0-to-0.16.0-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "e97802ca7684d40d033271cab1f9e2325b882205572ec20809ade7ec35186cd1",
+          "size": 2229110,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.16.0/Pixhawk-Analyzer-Patch-0.15.0-to-0.16.0-x64.exe"
         }
       },
-      "sha256": "c777888212f4de7439b34ab57a99505a25dfb2099a4bf23ae5eaea9e4f400b94",
-      "size": 76184435,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.15.0/Pixhawk-Analyzer-Setup-0.15.0-x64.exe"
+      "sha256": "90cc4d868776b29ff002aeca0e7e7a55a1256be2c38730cc9c1b4b6702272784",
+      "size": 76192229,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.16.0/Pixhawk-Analyzer-Setup-0.16.0-x64.exe"
     }
   },
   "notes": {
-    "ar": "إقران الهاتف عبر رمز QR، وملخص للقراءة فقط عبر الشبكة المحلية أو Firebase، وإدخال البطارية يدويًا وتقييمها بالأدلة.",
-    "en": "QR phone pairing, read-only summaries over Wi-Fi or Firebase, manual battery records, and evidence-based battery assessment.",
-    "tr": "Telefonla QR eşleştirme, aynı ağda veya Firebase üzerinden salt okunur test özeti, manuel batarya bilgileri ve kanıta dayalı batarya değerlendirmesi."
+    "ar": "تبويبان منفصلان للملاحة والطاقة، مع عرض الأقمار من UBX NAV-SAT وNMEA GSV وMAVLink GPS_STATUS.",
+    "en": "Separate GPS and Power tabs. GPS satellite views from UBX NAV-SAT, NMEA GSV and MAVLink GPS_STATUS.",
+    "tr": "GPS ve Güç ayrı sekmeler. GPS uydu listesi, UBX NAV-SAT, NMEA GSV ve MAVLink GPS_STATUS desteği."
   },
-  "published": "2026-12-17T07:26:12+00:00",
+  "published": "2026-12-19T11:39:59+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "sourceRevision": "sha256:5da75a03ca94992c56bd8d49e0a5befe19939d7b78a0f174e7b283c4c323c26f",
-  "tag": "pixhawk-analyzer-v0.15.0",
-  "version": "0.15.0",
-  "signature": "0q1IzAH6b/MnHtu2+J/66K3f/95ozcchlEaipeZDOiIOe61yznyhX1EMnuGclD8VL/OFMB+c5SSxuEGnj1mADQ=="
+  "sourceRevision": "sha256:c77aaa1b7bef7faaf5022124cf91821eefb5c7f365e9bf0c28fba4d8eaf3b1ee",
+  "tag": "pixhawk-analyzer-v0.16.0",
+  "version": "0.16.0",
+  "signature": "75Roh1DlaKoUJ/rPeAj/p9DqnP/1ODTP+/jhVqwj3vqmkhHhU8i++C1bvqTvuUtUFDCybLpsn0woTlv6uuZ4ow=="
 }
