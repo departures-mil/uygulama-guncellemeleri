@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "app": "falcon-ai-timer",
+  "version": "1.0.2",
+  "sourceRevision": "29e4d00431a7bf5e4ef057a62fb41428c993f205",
+  "published": "2026-12-19T16:57:27.304510+00:00",
+  "assets": {
+    "android-apk": {
+      "file": "FalconAITimer-1.0.2.apk",
+      "size": 111637,
+      "sha256": "13c1099019a1fc84a3da93fa8995621a7014522e6b6a2193059cabb617e78451",
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ai-timer-v1.0.2/FalconAITimer-1.0.2.apk"
+    },
+    "win-setup": {
+      "file": "FalconAITimer-1.0.2-Setup.exe",
+      "size": 2328860,
+      "sha256": "5447f89160f872bf5ebc822b0e9becaf31cdbb6ef3dd85fd50b7b8001a47b0b4",
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ai-timer-v1.0.2/FalconAITimer-1.0.2-Setup.exe"
+    }
+  }
+}
