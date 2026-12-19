@@ -2,48 +2,48 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.16.0-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.17.0-x64.exe",
       "patches": {
-        "0.14.0": {
-          "baseTree": "e54489a23dfb7a42d6f4ad3b473e308607c4e802e97c5f6ad2bddcbde710d950",
-          "file": "Pixhawk-Analyzer-Patch-0.14.0-to-0.16.0-x64.exe",
-          "format": "inno-msdelta-v1",
-          "sha256": "6d731af410b54d0532618245a76d4595c5908a8593bce011c7f49342632cfa01",
-          "size": 12367956,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.16.0/Pixhawk-Analyzer-Patch-0.14.0-to-0.16.0-x64.exe"
-        },
         "0.14.1": {
           "baseTree": "82c6b582855cfd3308bc456d34367e208ca587d55f394c9739c75bff56d66877",
-          "file": "Pixhawk-Analyzer-Patch-0.14.1-to-0.16.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.14.1-to-0.17.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "c16955addbd7a37e2fdc980b21a8ca3b9b30dba57ab8d5d8549eff2e2dac0a79",
-          "size": 12339348,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.16.0/Pixhawk-Analyzer-Patch-0.14.1-to-0.16.0-x64.exe"
+          "sha256": "39d47bf02d5e263d6a2ecffa91b7841dca3f02c5fa01803a6e60507de437298f",
+          "size": 12701493,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.0/Pixhawk-Analyzer-Patch-0.14.1-to-0.17.0-x64.exe"
         },
         "0.15.0": {
           "baseTree": "6dc5c81cf8ae1ae641445108731a693a969aa2a638deb8d32a97f7cf250174b3",
-          "file": "Pixhawk-Analyzer-Patch-0.15.0-to-0.16.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.15.0-to-0.17.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "e97802ca7684d40d033271cab1f9e2325b882205572ec20809ade7ec35186cd1",
-          "size": 2229110,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.16.0/Pixhawk-Analyzer-Patch-0.15.0-to-0.16.0-x64.exe"
+          "sha256": "0eb29a049e6c04c28ce6be4f1385562520433d2b2bec7b5ec7ca87664c54a89e",
+          "size": 2650182,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.0/Pixhawk-Analyzer-Patch-0.15.0-to-0.17.0-x64.exe"
+        },
+        "0.16.0": {
+          "baseTree": "2f173fbcfb8130c8c7992507c69836ea59479b7e6ce7d1b8c9479e5b3916f173",
+          "file": "Pixhawk-Analyzer-Patch-0.16.0-to-0.17.0-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "a1e4e3d0739c7b01b661f2148939a819ec4e0b83451d809615f0e53fdfdfc0b8",
+          "size": 2649438,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.0/Pixhawk-Analyzer-Patch-0.16.0-to-0.17.0-x64.exe"
         }
       },
-      "sha256": "90cc4d868776b29ff002aeca0e7e7a55a1256be2c38730cc9c1b4b6702272784",
-      "size": 76192229,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.16.0/Pixhawk-Analyzer-Setup-0.16.0-x64.exe"
+      "sha256": "e43ffb6ef959beb18c103f85d29bf7c407efd29f022adc3c3334b490075edce9",
+      "size": 76448197,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.0/Pixhawk-Analyzer-Setup-0.17.0-x64.exe"
     }
   },
   "notes": {
-    "ar": "تبويبان منفصلان للملاحة والطاقة، مع عرض الأقمار من UBX NAV-SAT وNMEA GSV وMAVLink GPS_STATUS.",
-    "en": "Separate GPS and Power tabs. GPS satellite views from UBX NAV-SAT, NMEA GSV and MAVLink GPS_STATUS.",
-    "tr": "GPS ve Güç ayrı sekmeler. GPS uydu listesi, UBX NAV-SAT, NMEA GSV ve MAVLink GPS_STATUS desteği."
+    "ar": "سجلات بدء GPS وأعداد الأقمار المعتادة والقصوى، صور وجهود المنافذ، ترويسات التقارير المفضلة، ترقيم التقارير بالتاريخ، وفحص ملف البرنامج الثابت عند انتهاء مهلة USB.",
+    "en": "GPS start records, typical and peak satellite counts, photographed port voltage references, favorite report letterheads, date-based report numbering and firmware file inspection after USB timeouts.",
+    "tr": "GPS başlangıç kayıtları, nominal ve tepe uydu sayısı, fotoğraflı port voltajları, favori rapor antetleri ve tarihli rapor numaraları. USB zaman aşımında firmware dosyası inceleme."
   },
-  "published": "2026-12-19T11:39:59+00:00",
+  "published": "2026-12-19T12:02:33+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "sourceRevision": "sha256:c77aaa1b7bef7faaf5022124cf91821eefb5c7f365e9bf0c28fba4d8eaf3b1ee",
-  "tag": "pixhawk-analyzer-v0.16.0",
-  "version": "0.16.0",
-  "signature": "75Roh1DlaKoUJ/rPeAj/p9DqnP/1ODTP+/jhVqwj3vqmkhHhU8i++C1bvqTvuUtUFDCybLpsn0woTlv6uuZ4ow=="
+  "sourceRevision": "sha256:cab3d4c133dd165fae7de2b868bbfa9a38a05f77ac8f75b9c45de24404edc95b",
+  "tag": "pixhawk-analyzer-v0.17.0",
+  "version": "0.17.0",
+  "signature": "2woF04NxFOzSBCwvOw3nZgqvkMO4rTpxj3Z2e0Obslw7pmWOHe6htkFIPnVKOvWB0/3nqBt7avNMn6C3SXL3eg=="
 }
