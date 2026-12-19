@@ -1,21 +1,24 @@
 {
-  "schema": 1,
   "app": "falcon-ai-timer",
-  "version": "1.0.2",
-  "sourceRevision": "29e4d00431a7bf5e4ef057a62fb41428c993f205",
-  "published": "2026-12-19T16:57:27.304510+00:00",
+  "schema": 1,
+  "notes": {
+    "tr": "Windows kurulumu ve yükseltmesi masaüstünde Falcon AI Timer kısayolunu otomatik oluşturur."
+  },
+  "published": "2026-12-19T17:02:32.8435867Z",
+  "version": "1.0.3",
   "assets": {
     "android-apk": {
-      "file": "FalconAITimer-1.0.2.apk",
-      "size": 111637,
-      "sha256": "13c1099019a1fc84a3da93fa8995621a7014522e6b6a2193059cabb617e78451",
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ai-timer-v1.0.2/FalconAITimer-1.0.2.apk"
+      "sha256": "ad1a22d5ffa80fddbb49bbaeb4a0dde0b14c654f891f0a9460d606dd1cc69bb0",
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ai-timer-v1.0.3/FalconAITimer-1.0.3.apk",
+      "file": "FalconAITimer-1.0.3.apk",
+      "size": 111637
     },
     "win-setup": {
-      "file": "FalconAITimer-1.0.2-Setup.exe",
-      "size": 2328860,
-      "sha256": "5447f89160f872bf5ebc822b0e9becaf31cdbb6ef3dd85fd50b7b8001a47b0b4",
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ai-timer-v1.0.2/FalconAITimer-1.0.2-Setup.exe"
+      "sha256": "04f734ead977390cb374685a2fe189d469535c2014d27c6a3366098609f336bb",
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ai-timer-v1.0.3/FalconAITimer-1.0.3-Setup.exe",
+      "file": "FalconAITimer-1.0.3-Setup.exe",
+      "size": 2328789
     }
-  }
+  },
+  "sourceRevision": "75767d0746fd7869f8998f2105ec1def4917fa4c"
 }
