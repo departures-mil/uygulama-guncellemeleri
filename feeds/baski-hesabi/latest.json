@@ -1,61 +1,68 @@
 {
   "schema": 1,
   "app": "baski-hesabi",
-  "version": "1.15.2",
-  "published": "2026-12-21T14:52:57.649Z",
+  "version": "1.15.3",
+  "published": "2026-12-21T15:20:08.482Z",
   "notes": {
-    "tr": "Hızlı baskı fiyatı ve kur geçmişi eklendi.",
-    "en": "View quick print estimates and exchange rate history.",
-    "ar": "اعرض تقديرات الطباعة السريعة وسجل أسعار الصرف."
+    "tr": "Yeni sürüm bulunduğunda açılışta güncelleme veya erteleme seçeneği gösterilir.",
+    "en": "Choose to install or defer a new update at startup.",
+    "ar": "اختر تثبيت التحديث الجديد أو تأجيله عند بدء التشغيل."
   },
   "minVersion": "1.14.1",
   "assets": {
     "win-app": {
-      "file": "BaskiHesabi-1.15.2-win-app.zip",
-      "size": 588310,
-      "sha256": "7e48ea45fdad0d505d09eef69ce2bb3bcfabbc418c95d5009292db00fc31951b",
+      "file": "BaskiHesabi-1.15.3-win-app.zip",
+      "size": 592168,
+      "sha256": "cdedbd04eedf24ee28cee1ab8a802019c0e0a8e4bf564434a2bf4b301cd65e50",
       "patches": {
+        "1.15.2": {
+          "file": "BaskiHesabi-win-app.patch-from-1.15.2.bin",
+          "size": 116422,
+          "sha256": "efc6ad85ac06f55170dbf508a4db8b642cc9ba7f9bdb9c5038149991dabf30bd",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.3/BaskiHesabi-win-app.patch-from-1.15.2.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-baski-hesabi/BaskiHesabi-win-app.patch-from-1.15.2.bin"
+        },
         "1.15.1": {
           "file": "BaskiHesabi-win-app.patch-from-1.15.1.bin",
-          "size": 58209,
-          "sha256": "b387e9516e9822ee87265fbececd217a2c659d14196beb3932835893a922173e",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.2/BaskiHesabi-win-app.patch-from-1.15.1.bin",
+          "size": 130519,
+          "sha256": "b6fe91fce6b9cabdd85484ba963e8e449a4e4c1161b70d35e9800bd4739c2072",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.3/BaskiHesabi-win-app.patch-from-1.15.1.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-baski-hesabi/BaskiHesabi-win-app.patch-from-1.15.1.bin"
         },
         "1.15.0": {
           "file": "BaskiHesabi-win-app.patch-from-1.15.0.bin",
-          "size": 63847,
-          "sha256": "9992e08cb7b181ad86a1b6f6e8da805658e1b52785da0337b94cc4e963e5d63c",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.2/BaskiHesabi-win-app.patch-from-1.15.0.bin",
+          "size": 136161,
+          "sha256": "11cece23963494543606af549fa26a2f67ce0879af93cee3616a82c35a21a9d8",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.3/BaskiHesabi-win-app.patch-from-1.15.0.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-baski-hesabi/BaskiHesabi-win-app.patch-from-1.15.0.bin"
         },
         "1.14.1": {
           "file": "BaskiHesabi-win-app.patch-from-1.14.1.bin",
-          "size": 137020,
-          "sha256": "32188632208cbf101c18ce910a5d234ac337cc6d30099edc4f01b7da7e3f3be7",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.2/BaskiHesabi-win-app.patch-from-1.14.1.bin",
+          "size": 140885,
+          "sha256": "fc54f3667f794dedab635fc981b99772d3a98ad1189d98cd0fb7bb9e2557b090",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.3/BaskiHesabi-win-app.patch-from-1.14.1.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-baski-hesabi/BaskiHesabi-win-app.patch-from-1.14.1.bin"
         },
         "1.14.0": {
           "file": "BaskiHesabi-win-app.patch-from-1.14.0.bin",
-          "size": 137020,
-          "sha256": "abf2963e29ac399a91864a464890f7655ff5cf5d7e3024a150d48921c71e7559",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.2/BaskiHesabi-win-app.patch-from-1.14.0.bin",
+          "size": 140885,
+          "sha256": "f69c8b5b2b480a1a83959e85a8b95c8f7e94e6eec0f796c25876b3a632b1c0c3",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.3/BaskiHesabi-win-app.patch-from-1.14.0.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-baski-hesabi/BaskiHesabi-win-app.patch-from-1.14.0.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.2/BaskiHesabi-1.15.2-win-app.zip",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-baski-hesabi/BaskiHesabi-1.15.2-win-app.zip"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.3/BaskiHesabi-1.15.3-win-app.zip",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-baski-hesabi/BaskiHesabi-1.15.3-win-app.zip"
     },
     "win-setup": {
-      "file": "BaskiHesabi-Setup-1.15.2.exe",
-      "size": 2796298,
-      "sha256": "863b09d214b404861cac6938cc735bf886aaf4762e150795607ca8df9eaeee67",
+      "file": "BaskiHesabi-Setup-1.15.3.exe",
+      "size": 2800977,
+      "sha256": "94e6c43e7479fb91fbed95f630d5386d2b01cfc8c34c8e15c24f5b8095441e7c",
       "patches": {},
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.2/BaskiHesabi-Setup-1.15.2.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/baski-hesabi-v1.15.3/BaskiHesabi-Setup-1.15.3.exe"
     }
   },
   "repo": "uygulama-guncellemeleri",
   "sourceRepo": "departures-mil/baski-hesabi",
-  "tag": "baski-hesabi-v1.15.2"
+  "tag": "baski-hesabi-v1.15.3"
 }
