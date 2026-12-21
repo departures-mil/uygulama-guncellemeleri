@@ -1,62 +1,62 @@
 {
   "schema": 1,
   "app": "desktop-duzen-sabitleyici",
-  "version": "1.2.3",
-  "published": "2026-12-15T20:33:21.744Z",
+  "version": "1.2.4",
+  "published": "2026-12-21T14:55:17.827Z",
   "notes": {
-    "tr": "Windows uygulamasında Ctrl+F ile ekrandaki kelimeleri arayabilirsiniz.",
-    "en": "Use Ctrl+F to find words on the current screen in the Windows app.",
-    "ar": "يمكنك البحث عن الكلمات في الشاشة الحالية لتطبيق ويندوز باستخدام Ctrl+F."
+    "tr": "Simge profillerini yedekleyip içe aktarın.",
+    "en": "Back up and import icon profiles.",
+    "ar": "انسخ ملفات تعريف الأيقونات احتياطياً واستوردها."
   },
   "minVersion": "1.0.0",
   "assets": {
     "win-exe": {
       "file": "DesktopDuzenSabitleyici.exe",
-      "size": 66531085,
-      "sha256": "77433568093b55aa4d9c17fbf6407e69806b33e295e092a1d535b05178f651a1",
+      "size": 66532062,
+      "sha256": "66cac4b4c0edb1a0cb668d451d1fcd691b3f59b2a9226fa9e28a7116513874d7",
       "patches": {
+        "1.2.3": {
+          "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.2.3.bin",
+          "size": 662687,
+          "sha256": "89ef44e3a6e4ee9c212740c444a38a1c97a3d522a93602e8658667c126fb2e51",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.4/DesktopDuzenSabitleyici-win-exe.patch-from-1.2.3.bin"
+        },
         "1.2.2": {
           "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.2.2.bin",
-          "size": 662044,
-          "sha256": "d2ea3bc9621be015fd66e314bfa76e1ae399ae8196d898c3c99e21eabdf4ed22",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.3/DesktopDuzenSabitleyici-win-exe.patch-from-1.2.2.bin"
+          "size": 662687,
+          "sha256": "a8a30be07406a123ea17a2aae2898b60977e0ed5f6393c6bb2e5337eebbb43a9",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.4/DesktopDuzenSabitleyici-win-exe.patch-from-1.2.2.bin"
         },
         "1.2.1": {
           "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.2.1.bin",
-          "size": 662044,
-          "sha256": "978fa3ba5e0c2dc80a9895156a6965564ff9bd244f6d2e970bd9f199843652b8",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.3/DesktopDuzenSabitleyici-win-exe.patch-from-1.2.1.bin"
+          "size": 662687,
+          "sha256": "3959412854cdfa8a5f59827bc8d421d052b0b73b6e12e9115e14deb47b7543ad",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.4/DesktopDuzenSabitleyici-win-exe.patch-from-1.2.1.bin"
         },
         "1.2.0": {
           "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.2.0.bin",
-          "size": 662044,
-          "sha256": "b01da0208a3783e649ed3bb873e5dd9cbb23c5d884322095977409757da85342",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.3/DesktopDuzenSabitleyici-win-exe.patch-from-1.2.0.bin"
+          "size": 662687,
+          "sha256": "69b20eb099c77f32cedf0575503696cb59458db4695840841196271461f1c878",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.4/DesktopDuzenSabitleyici-win-exe.patch-from-1.2.0.bin"
         },
         "1.1.3": {
           "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.1.3.bin",
-          "size": 662213,
-          "sha256": "1ed6957db30a212876a7fb75d14ce2d666e5a437ce7129f14e6444f6fec7e064",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.3/DesktopDuzenSabitleyici-win-exe.patch-from-1.1.3.bin"
-        },
-        "1.1.2": {
-          "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.1.2.bin",
-          "size": 662213,
-          "sha256": "95e723bdddff201339ea6108128444ecbbf01225fbbe404005abf6845d1c6f34",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.3/DesktopDuzenSabitleyici-win-exe.patch-from-1.1.2.bin"
+          "size": 662862,
+          "sha256": "514943888b8c3cee4cd88bd4a5e5f8e1ea5fb1a7067ccf82faa8af0aa5776913",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.4/DesktopDuzenSabitleyici-win-exe.patch-from-1.1.3.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.3/DesktopDuzenSabitleyici.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.4/DesktopDuzenSabitleyici.exe"
     },
     "win-setup": {
-      "file": "DesktopDuzenSabitleyici-Setup-1.2.3.exe",
-      "size": 60262601,
-      "sha256": "6830c86b8e473b64b292bb259271e0bb6a85a7c072e74c9ce1f29ca7a45035a7",
+      "file": "DesktopDuzenSabitleyici-Setup-1.2.4.exe",
+      "size": 60260026,
+      "sha256": "0fecbcefefb077a0bdd3008ef5cb0180c295c4dab11e856774cf2586879c99fa",
       "patches": {},
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.3/DesktopDuzenSabitleyici-Setup-1.2.3.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.4/DesktopDuzenSabitleyici-Setup-1.2.4.exe"
     }
   },
   "repo": "uygulama-guncellemeleri",
   "sourceRepo": "departures-mil/DesktopDuzenSabitleyici",
-  "tag": "desktop-duzen-sabitleyici-v1.2.3"
+  "tag": "desktop-duzen-sabitleyici-v1.2.4"
 }
