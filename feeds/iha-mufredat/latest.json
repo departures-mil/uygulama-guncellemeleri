@@ -1,99 +1,99 @@
 {
   "schema": 1,
   "app": "iha-mufredat",
-  "version": "3.5.5",
-  "published": "2026-12-21T14:53:30.058Z",
+  "version": "3.5.6",
+  "published": "2026-12-21T15:20:41.673Z",
   "notes": {
-    "tr": "• Kaydedilmiş müfredat revizyonlarındaki değişiklikleri karşılaştırın. Kaydedilen iki müfredat arasında hangi alanların değiştiğini revizyon ekranında görebilirsiniz.",
-    "en": "• Compare changes between saved curriculum revisions. The revision view shows which curriculum fields changed between the saved versions.",
-    "ar": "• قارن التغييرات بين النسخ المحفوظة من المنهج. تعرض شاشة المراجعة الحقول التي تغيرت بين الإصدارات المحفوظة من المنهج الدراسي."
+    "tr": "• Yeni sürüm bulunduğunda açılışta güncelleme veya erteleme seçeneği gösterilir. Ertelenen sürüm bir sonraki açılışta yeniden hatırlatılır.",
+    "en": "• Choose to install or defer a new update at startup. If you defer, the prompt returns when you next open the application.",
+    "ar": "• اختر تثبيت التحديث الجديد أو تأجيله عند بدء التشغيل. إذا اخترت التأجيل، سيظهر التذكير مرة أخرى عند فتح التطبيق في المرة القادمة."
   },
   "minVersion": "3.4.4",
   "assets": {
     "win-app": {
-      "file": "IhaMufredat-3.5.5-win-app.asar",
-      "size": 5129898,
-      "sha256": "091a12332a96cb5721ebebab1626faf9f95a4280e02df94a12ea5a01f6a7e69c",
+      "file": "IhaMufredat-3.5.6-win-app.asar",
+      "size": 5141761,
+      "sha256": "99da39bf7127195a5db990271db21865126c0731006677d12abd451c83d0a489",
       "patches": {
+        "3.5.5": {
+          "file": "IhaMufredat-win-app.patch-from-3.5.5.bin",
+          "size": 38274,
+          "sha256": "8658e722ad6211bb0a3cf25301a2a21f30c50109d1ff41b71b3194ba1230c828",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.6/IhaMufredat-win-app.patch-from-3.5.5.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-iha-mufredat/IhaMufredat-win-app.patch-from-3.5.5.bin"
+        },
         "3.5.4": {
           "file": "IhaMufredat-win-app.patch-from-3.5.4.bin",
-          "size": 8083,
-          "sha256": "fbd807e8eed075aa9aa5e5e86803880737ce9017f67a65f41d3d8f7f676907a5",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.5/IhaMufredat-win-app.patch-from-3.5.4.bin",
+          "size": 41401,
+          "sha256": "264bcd42974df67e16f058d1d6ac45f4ed58e7432e476a99226dd7e631128915",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.6/IhaMufredat-win-app.patch-from-3.5.4.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-iha-mufredat/IhaMufredat-win-app.patch-from-3.5.4.bin"
         },
         "3.5.2": {
           "file": "IhaMufredat-win-app.patch-from-3.5.2.bin",
-          "size": 8694,
-          "sha256": "3add8258e643292955681c6719911b3770218cda3841ca36199b409e8f5add79",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.5/IhaMufredat-win-app.patch-from-3.5.2.bin",
+          "size": 41877,
+          "sha256": "1c40aefeab1df585149621f645aa59188c08dd1df07523ed4ac66bfa641365eb",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.6/IhaMufredat-win-app.patch-from-3.5.2.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-iha-mufredat/IhaMufredat-win-app.patch-from-3.5.2.bin"
         },
         "3.5.1": {
           "file": "IhaMufredat-win-app.patch-from-3.5.1.bin",
-          "size": 19796,
-          "sha256": "747db1354ae9cb3189e591606d4f779d12bea307c1c73f355a28403963da6605",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.5/IhaMufredat-win-app.patch-from-3.5.1.bin",
+          "size": 54288,
+          "sha256": "45d478af81d2770a0356266a5a7114d5bac4034adc5ed761733d37c44c369f35",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.6/IhaMufredat-win-app.patch-from-3.5.1.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-iha-mufredat/IhaMufredat-win-app.patch-from-3.5.1.bin"
         },
         "3.5.0": {
           "file": "IhaMufredat-win-app.patch-from-3.5.0.bin",
-          "size": 27695,
-          "sha256": "001953109865c71a1f044af305bb6abb1b8505543bdef68ca4672d9414a6436e",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.5/IhaMufredat-win-app.patch-from-3.5.0.bin",
+          "size": 62142,
+          "sha256": "476651747dab405ceb4eec637d44c760380b64cbab238bc3c8509e5b6ae8f5e0",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.6/IhaMufredat-win-app.patch-from-3.5.0.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-iha-mufredat/IhaMufredat-win-app.patch-from-3.5.0.bin"
-        },
-        "3.4.5": {
-          "file": "IhaMufredat-win-app.patch-from-3.4.5.bin",
-          "size": 50524,
-          "sha256": "232e67727475310b4e6550a7ecc1c51acd7901acc5ec34e07222f5d382553d6f",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.5/IhaMufredat-win-app.patch-from-3.4.5.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-iha-mufredat/IhaMufredat-win-app.patch-from-3.4.5.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.5/IhaMufredat-3.5.5-win-app.asar",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-iha-mufredat/IhaMufredat-3.5.5-win-app.asar"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.6/IhaMufredat-3.5.6-win-app.asar",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-iha-mufredat/IhaMufredat-3.5.6-win-app.asar"
     },
     "win-setup": {
-      "file": "IhaMufredat-3.5.5-win-setup.exe",
-      "size": 123011992,
-      "sha256": "dc7de9fa65691ffaa28c937f11f8d86d23453dc1dbcbb0d41a780e85833abf9d",
+      "file": "IhaMufredat-3.5.6-win-setup.exe",
+      "size": 123014974,
+      "sha256": "164f9be8700bda5738788f816cec66b901e84dfb03b4fcdf93c6a3cd58d323fc",
       "patches": {
+        "3.5.5": {
+          "file": "IhaMufredat-win-setup.patch-from-3.5.5.bin",
+          "size": 1671414,
+          "sha256": "881ceaf2ab502685a373d1e52d9cc48bdc3e588038aeddee556e0e464ab0c093",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.6/IhaMufredat-win-setup.patch-from-3.5.5.bin"
+        },
         "3.5.4": {
           "file": "IhaMufredat-win-setup.patch-from-3.5.4.bin",
-          "size": 1501079,
-          "sha256": "29bf59a7bf92ffc0db41f47dcc55305124636cc966727a3c5f496f3901fe3c02",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.5/IhaMufredat-win-setup.patch-from-3.5.4.bin"
+          "size": 1693638,
+          "sha256": "a71b0a842b08e222f42d8c691bb9dfb8d15e31270239dabef50140bad9e7a34d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.6/IhaMufredat-win-setup.patch-from-3.5.4.bin"
         },
         "3.5.2": {
           "file": "IhaMufredat-win-setup.patch-from-3.5.2.bin",
-          "size": 1478919,
-          "sha256": "27532372c597c601bcbbc6669fdbd4f42629335cd43bc31b09e3718c477606bf",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.5/IhaMufredat-win-setup.patch-from-3.5.2.bin"
+          "size": 1671366,
+          "sha256": "5ff6e2dfceaa695a6d8cb905550d35baa8dc27af324338f640942a980f86ae2a",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.6/IhaMufredat-win-setup.patch-from-3.5.2.bin"
         },
         "3.5.1": {
           "file": "IhaMufredat-win-setup.patch-from-3.5.1.bin",
-          "size": 1694742,
-          "sha256": "88b742864e510744a327e1f0b795034c09343fa5003ccc2e38bd3edea5180829",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.5/IhaMufredat-win-setup.patch-from-3.5.1.bin"
+          "size": 1702896,
+          "sha256": "1d9714a436e1831e858553cc4c5aa049d7fd10a37a8369ace9e55a8a0558b0da",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.6/IhaMufredat-win-setup.patch-from-3.5.1.bin"
         },
         "3.5.0": {
           "file": "IhaMufredat-win-setup.patch-from-3.5.0.bin",
-          "size": 1707519,
-          "sha256": "afd3d4a7da222f304ab330235050baa25d0abd09c45f94c9379f8f44139d76c4",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.5/IhaMufredat-win-setup.patch-from-3.5.0.bin"
-        },
-        "3.4.5": {
-          "file": "IhaMufredat-win-setup.patch-from-3.4.5.bin",
-          "size": 2566606,
-          "sha256": "c611caa7ad6bfa52f436d6c907b06d9381e41f0636e421e844cf512320f1b8d3",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.5/IhaMufredat-win-setup.patch-from-3.4.5.bin"
+          "size": 1715689,
+          "sha256": "bf008f3d5d2218f72ddb5828111e481287381cbcbacbb75b6d275f429f5cc925",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.6/IhaMufredat-win-setup.patch-from-3.5.0.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.5/IhaMufredat-3.5.5-win-setup.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.6/IhaMufredat-3.5.6-win-setup.exe"
     }
   },
   "repo": "uygulama-guncellemeleri",
   "sourceRepo": "departures-mil/iha-mufredat-kaynak",
-  "tag": "iha-mufredat-v3.5.5"
+  "tag": "iha-mufredat-v3.5.6"
 }
