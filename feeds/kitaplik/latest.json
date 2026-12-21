@@ -1,143 +1,143 @@
 {
   "schema": 1,
   "app": "kitaplik",
-  "version": "2.16.7",
-  "published": "2026-12-15T20:29:10.099Z",
+  "version": "2.16.9",
+  "published": "2026-12-21T15:08:49.779Z",
   "notes": {
-    "tr": "Windows uygulamasında Ctrl+F ile ekrandaki kelimeleri arayabilirsiniz.",
-    "en": "Use Ctrl+F to find words on the current screen in the Windows app.",
-    "ar": "يمكنك البحث عن الكلمات في الشاشة الحالية لتطبيق ويندوز باستخدام Ctrl+F."
+    "tr": "Kapakları yerel OCR ile okuyun. Kişisel sunucu rehberi ve eşlenmiş cihazlar arasında canlı eşitleme eklendi.",
+    "en": "Read book covers with local OCR. Includes a personal server guide and live sync for paired devices.",
+    "ar": "اقرأ أغلفة الكتب بالتعرف الضوئي المحلي. يتضمن دليل الخادم الشخصي والمزامنة بين الأجهزة المقترنة."
   },
   "minVersion": "2.15.0",
   "assets": {
     "win-app": {
-      "file": "Kitaplik-2.16.7-win-app.asar",
-      "size": 16249782,
-      "sha256": "dc62f77818b5e2889c5d9290a17d56c7b22e974d746e7fac2435a5cacc73efe7",
+      "file": "Kitaplik-2.16.9-win-app.asar",
+      "size": 16263376,
+      "sha256": "761653c0434b1fedf0d432f327db0ded3b557aa75cc40c76cb7d8f1f1002ac78",
       "patches": {
+        "2.16.7": {
+          "file": "Kitaplik-win-app.patch-from-2.16.7.bin",
+          "size": 23187,
+          "sha256": "54ac1d13df691aa0b7322c5810b4e3a6311ecef0f6024a65fa6893333c0dbe14",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-win-app.patch-from-2.16.7.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kitaplik/Kitaplik-win-app.patch-from-2.16.7.bin"
+        },
         "2.16.6": {
           "file": "Kitaplik-win-app.patch-from-2.16.6.bin",
-          "size": 13112,
-          "sha256": "fe7e12fc0a5961e0c3f2e1debce50b4d6075720629c26d67216d031549644cb8",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-win-app.patch-from-2.16.6.bin",
+          "size": 31258,
+          "sha256": "7ce4c2a3d6bf1f575dad29744acbd62e6dd68e9769d1597bc31a38fa057b26d1",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-win-app.patch-from-2.16.6.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kitaplik/Kitaplik-win-app.patch-from-2.16.6.bin"
         },
         "2.16.5": {
           "file": "Kitaplik-win-app.patch-from-2.16.5.bin",
-          "size": 13377,
-          "sha256": "57ab46a571219d133d1d6e51c6363519fde1c937821ea75febeb507d6c3f604d",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-win-app.patch-from-2.16.5.bin",
+          "size": 31920,
+          "sha256": "bde7cdc13962dae8f3f5365b38138543f04d5a57bdfc8d18f3bc5c925b6bed28",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-win-app.patch-from-2.16.5.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kitaplik/Kitaplik-win-app.patch-from-2.16.5.bin"
         },
         "2.16.4": {
           "file": "Kitaplik-win-app.patch-from-2.16.4.bin",
-          "size": 16818,
-          "sha256": "22e62045a6fa53899a6d97ca06e2577dbba412107e75736e225b05d3c6a592e6",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-win-app.patch-from-2.16.4.bin",
+          "size": 34906,
+          "sha256": "83e660787e5071629bfc0ed8c63af866610da019039be17948031c80a1093996",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-win-app.patch-from-2.16.4.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kitaplik/Kitaplik-win-app.patch-from-2.16.4.bin"
         },
         "2.16.3": {
           "file": "Kitaplik-win-app.patch-from-2.16.3.bin",
-          "size": 27776,
-          "sha256": "216a5838dbac793492158481f0d809058705382c5b72c3bb9a483152bd8cb1a1",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-win-app.patch-from-2.16.3.bin",
+          "size": 45454,
+          "sha256": "c05f7243c58b317e3b46a64aaa3d6f2ec339ebfc58a3bb9cd45f21ddd7c6faa1",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-win-app.patch-from-2.16.3.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kitaplik/Kitaplik-win-app.patch-from-2.16.3.bin"
-        },
-        "2.16.2": {
-          "file": "Kitaplik-win-app.patch-from-2.16.2.bin",
-          "size": 34689,
-          "sha256": "1a8d2b2ca032d4b20e597ecc1b11b4cef6120d3f170378cd92a144aacaf52811",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-win-app.patch-from-2.16.2.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kitaplik/Kitaplik-win-app.patch-from-2.16.2.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-2.16.7-win-app.asar",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kitaplik/Kitaplik-2.16.7-win-app.asar"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-2.16.9-win-app.asar",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kitaplik/Kitaplik-2.16.9-win-app.asar"
     },
     "win-setup": {
-      "file": "Kitaplik-2.16.7-win-setup.exe",
-      "size": 89024999,
-      "sha256": "3be05ba8e9ca3249705e3a4839de1a60f3c86a43127b3759c0683797263b5f6f",
+      "file": "Kitaplik-2.16.9-win-setup.exe",
+      "size": 89028331,
+      "sha256": "cae2d9c5a842014a562e6a5a411c494d0b68f52fd5bb55ba22c2da6559e79cfb",
       "patches": {
+        "2.16.7": {
+          "file": "Kitaplik-win-setup.patch-from-2.16.7.bin",
+          "size": 7171401,
+          "sha256": "99574798800b550cf1f326800310a75c833a60ba585778b4809bef0f50f923c5",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-win-setup.patch-from-2.16.7.bin"
+        },
         "2.16.6": {
           "file": "Kitaplik-win-setup.patch-from-2.16.6.bin",
-          "size": 7168225,
-          "sha256": "3f6368ced727e03ca090842c7f006884219f9ec3cedc3e76223f24db82ab06ed",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-win-setup.patch-from-2.16.6.bin"
+          "size": 7172024,
+          "sha256": "091bf46d24f45bb0abe38bf846d928c5205983789a6d895acb03b6c869d46c0a",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-win-setup.patch-from-2.16.6.bin"
         },
         "2.16.5": {
           "file": "Kitaplik-win-setup.patch-from-2.16.5.bin",
-          "size": 7110500,
-          "sha256": "72d234ecd5a9eeb0b6480bd9539a8c75316e73392b4e04f920eee8f22e6328c3",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-win-setup.patch-from-2.16.5.bin"
+          "size": 7172064,
+          "sha256": "1c743357061b5d03dc51a1ece757ecc9a5909d4671bcc80741b35853ca806f05",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-win-setup.patch-from-2.16.5.bin"
         },
         "2.16.4": {
           "file": "Kitaplik-win-setup.patch-from-2.16.4.bin",
-          "size": 7183482,
-          "sha256": "ba2eae8453d4920f81458fbed219122a6dacb01a8ca5b2275d6c0b0eeebae5ad",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-win-setup.patch-from-2.16.4.bin"
+          "size": 7187239,
+          "sha256": "6433028bbb09a14a929f7427af3b53f91182c2f8f53b0ca56893546665ff2680",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-win-setup.patch-from-2.16.4.bin"
         },
         "2.16.3": {
           "file": "Kitaplik-win-setup.patch-from-2.16.3.bin",
-          "size": 7236362,
-          "sha256": "137a51173895ed1261cb998974f60c80cb8b97c3566a73686058e65b68de7bc5",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-win-setup.patch-from-2.16.3.bin"
-        },
-        "2.16.2": {
-          "file": "Kitaplik-win-setup.patch-from-2.16.2.bin",
-          "size": 7296948,
-          "sha256": "d9d787220c1bd314790440961b60b0fc7458aaa2aaa24ec2b5f5f5ff64f83bd6",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-win-setup.patch-from-2.16.2.bin"
+          "size": 7240093,
+          "sha256": "13cdb8814e365164f0a4f313f34c65ebefbd9928462b34c75e0bf4340a497305",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-win-setup.patch-from-2.16.3.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-2.16.7-win-setup.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-2.16.9-win-setup.exe"
     },
     "android": {
-      "file": "Kitaplik-2.16.7-android.apk",
-      "size": 8275028,
-      "sha256": "f763e027bd402432e3ad015c67e7136d7f85d04fe4e93a4d723980d3d1420095",
+      "file": "Kitaplik-2.16.9-android.apk",
+      "size": 8279199,
+      "sha256": "b965d861d17197cac5f42cbc6f832c967f481629d02950ac58bad63e1b27ddd2",
       "patches": {
+        "2.16.7": {
+          "file": "Kitaplik-android.patch-from-2.16.7.bin",
+          "size": 286492,
+          "sha256": "9aa83f15d8d308c38af8bf96cfec67152565dd521a92e82d4b4799abfb77fab8",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-android.patch-from-2.16.7.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kitaplik/Kitaplik-android.patch-from-2.16.7.bin"
+        },
         "2.16.6": {
           "file": "Kitaplik-android.patch-from-2.16.6.bin",
-          "size": 21864,
-          "sha256": "7060cd34f84062f847acbaec4df04a1fcea8d3d06b0c6334419efb4500490ea5",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-android.patch-from-2.16.6.bin",
+          "size": 294769,
+          "sha256": "52455ad4906cfd9a64b82deda4fc9bafd2f0dc48cd2f7bba5e5a4d9a32137b7d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-android.patch-from-2.16.6.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kitaplik/Kitaplik-android.patch-from-2.16.6.bin"
         },
         "2.16.5": {
           "file": "Kitaplik-android.patch-from-2.16.5.bin",
-          "size": 36976,
-          "sha256": "58bed82edbb6c62628f53dadf7aee1358a30a4034e4e9f9ec2dc04d7c1cb1940",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-android.patch-from-2.16.5.bin",
+          "size": 304940,
+          "sha256": "2ac77edaed3aa917e95a2a144cc799fd1125489dce0bf8cd561789c7cb58ea59",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-android.patch-from-2.16.5.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kitaplik/Kitaplik-android.patch-from-2.16.5.bin"
         },
         "2.16.4": {
           "file": "Kitaplik-android.patch-from-2.16.4.bin",
-          "size": 73467,
-          "sha256": "7b5ab85da2d9118f1a650efabf0aa4668e433a246113463724e5acaab41101a4",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-android.patch-from-2.16.4.bin",
+          "size": 341293,
+          "sha256": "6ed44e7f7658c2e0fdeb13780be11e77ed2f1cb24a2e8dd13a0b67e88923eb17",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-android.patch-from-2.16.4.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kitaplik/Kitaplik-android.patch-from-2.16.4.bin"
         },
         "2.16.3": {
           "file": "Kitaplik-android.patch-from-2.16.3.bin",
-          "size": 73467,
-          "sha256": "09c690360df5953b972ab055223aac915108edcd3df0460ead33739fd3781f77",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-android.patch-from-2.16.3.bin",
+          "size": 341293,
+          "sha256": "f26246798b2aa1667d77201d5214f490453dfc7109ab461801a83f2de6c3ec90",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-android.patch-from-2.16.3.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kitaplik/Kitaplik-android.patch-from-2.16.3.bin"
-        },
-        "2.16.2": {
-          "file": "Kitaplik-android.patch-from-2.16.2.bin",
-          "size": 73467,
-          "sha256": "7d1d94cbea1cf71ccc3585eeaf725636dcd943047a38d0147a7548be10ba52e0",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-android.patch-from-2.16.2.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kitaplik/Kitaplik-android.patch-from-2.16.2.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.7/Kitaplik-2.16.7-android.apk",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kitaplik/Kitaplik-2.16.7-android.apk"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kitaplik-v2.16.9/Kitaplik-2.16.9-android.apk",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kitaplik/Kitaplik-2.16.9-android.apk"
     }
   },
   "repo": "uygulama-guncellemeleri",
   "sourceRepo": "departures-mil/kitaplik",
-  "tag": "kitaplik-v2.16.7"
+  "tag": "kitaplik-v2.16.9"
 }
