@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "app": "3d-maliyet-arsiv",
+  "version": "1.1.4",
+  "published": "2026-12-21T15:33:03.096Z",
+  "notes": {
+    "tr": "Yeni sürüm bulunduğunda aynı oturumda yalnızca bir güncelleme penceresi gösterilir. Ertelenen güncelleme sonraki açılışta yeniden sunulur.",
+    "en": "The application shows one prompt per update in each session. If you defer, it offers the update again on the next launch.",
+    "ar": "يعرض التطبيق نافذة واحدة لكل تحديث خلال الجلسة. إذا اخترت تأجيل التحديث فسيظهر التنبيه مرة أخرى عند فتح التطبيق في المرة القادمة."
+  },
+  "minVersion": "1.0.0",
+  "assets": {
+    "win-app": {
+      "file": "MaliyetArsiv3D-1.1.4-win-app.zip",
+      "size": 718559,
+      "sha256": "a671fad381c9ece34e5bba852f47e9f61f86ca0a7820927cca1eb2fc4e282a61",
+      "patches": {
+        "1.1.3": {
+          "file": "MaliyetArsiv3D-win-app.patch-from-1.1.3.bin",
+          "size": 57254,
+          "sha256": "d65a7303731a582aaf060bf8fbcd08ece4d50e56de5e6937041e727e38b6f71a",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/3d-maliyet-arsiv-v1.1.4/MaliyetArsiv3D-win-app.patch-from-1.1.3.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-3d-maliyet-arsiv/MaliyetArsiv3D-win-app.patch-from-1.1.3.bin"
+        },
+        "1.1.2": {
+          "file": "MaliyetArsiv3D-win-app.patch-from-1.1.2.bin",
+          "size": 85885,
+          "sha256": "edc18fcf2cf7353da1a0b89d48e014a48f9e57c0a596478fbba6077ede135865",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/3d-maliyet-arsiv-v1.1.4/MaliyetArsiv3D-win-app.patch-from-1.1.2.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-3d-maliyet-arsiv/MaliyetArsiv3D-win-app.patch-from-1.1.2.bin"
+        },
+        "1.1.1": {
+          "file": "MaliyetArsiv3D-win-app.patch-from-1.1.1.bin",
+          "size": 121860,
+          "sha256": "c07fcc404f221fbf68ad30f76a2fb64485ef50bdbbd6b410a5335952e9cae907",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/3d-maliyet-arsiv-v1.1.4/MaliyetArsiv3D-win-app.patch-from-1.1.1.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-3d-maliyet-arsiv/MaliyetArsiv3D-win-app.patch-from-1.1.1.bin"
+        },
+        "1.1.0": {
+          "file": "MaliyetArsiv3D-win-app.patch-from-1.1.0.bin",
+          "size": 130469,
+          "sha256": "eabcfe994c0adc18bd8c1d5a2e3d40ae3015fa2239a4060e9cdca805b5ed94c2",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/3d-maliyet-arsiv-v1.1.4/MaliyetArsiv3D-win-app.patch-from-1.1.0.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-3d-maliyet-arsiv/MaliyetArsiv3D-win-app.patch-from-1.1.0.bin"
+        },
+        "1.0.5": {
+          "file": "MaliyetArsiv3D-win-app.patch-from-1.0.5.bin",
+          "size": 199053,
+          "sha256": "624afecec3376453c12485d6647cf2b5a575d8017a1ce18414456b34833cdd1f",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/3d-maliyet-arsiv-v1.1.4/MaliyetArsiv3D-win-app.patch-from-1.0.5.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-3d-maliyet-arsiv/MaliyetArsiv3D-win-app.patch-from-1.0.5.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/3d-maliyet-arsiv-v1.1.4/MaliyetArsiv3D-1.1.4-win-app.zip",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-3d-maliyet-arsiv/MaliyetArsiv3D-1.1.4-win-app.zip"
+    },
+    "win-setup": {
+      "file": "MaliyetArsiv3D-Setup-1.1.4.exe",
+      "size": 2934178,
+      "sha256": "1243cf2b9f9561018abc11e22b4221956109aad9358dde82247a822ce2d490c4",
+      "patches": {},
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/3d-maliyet-arsiv-v1.1.4/MaliyetArsiv3D-Setup-1.1.4.exe"
+    }
+  },
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/3d-maliyet-arsiv",
+  "tag": "3d-maliyet-arsiv-v1.1.4"
+}
