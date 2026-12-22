@@ -2,48 +2,48 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.17.4-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.17.5-x64.exe",
       "patches": {
-        "0.17.1": {
-          "baseTree": "4d46fd0799d950e7591c216c8cdbf656f783d14988b492b974f5c3859cf4bb75",
-          "file": "Pixhawk-Analyzer-Patch-0.17.1-to-0.17.4-x64.exe",
-          "format": "inno-msdelta-v1",
-          "sha256": "10b78db3c7c9060e2b57a8365cd4ada53fb85c2f8f1b51551f73412d3dc45605",
-          "size": 2298643,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.4/Pixhawk-Analyzer-Patch-0.17.1-to-0.17.4-x64.exe"
-        },
         "0.17.2": {
           "baseTree": "72d43002e4ebb3afa12b44c1cbd380fb758684a17f0f8767aa179e9626439ed3",
-          "file": "Pixhawk-Analyzer-Patch-0.17.2-to-0.17.4-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.17.2-to-0.17.5-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "04cf4df1e56956a6084666bd6df336a332a9c691877de9ca8ffd38bf3866bf03",
-          "size": 2293969,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.4/Pixhawk-Analyzer-Patch-0.17.2-to-0.17.4-x64.exe"
+          "sha256": "f69f028c9e6c5abd782a4ab09e10c7d3b45be0d3faabf7cea0ad18cb1039627e",
+          "size": 2288738,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.5/Pixhawk-Analyzer-Patch-0.17.2-to-0.17.5-x64.exe"
         },
         "0.17.3": {
           "baseTree": "f1d4b925cfe5d97e9865277a6e34f2032a49cd8a753f9c5717aec1bfa45d9c8f",
-          "file": "Pixhawk-Analyzer-Patch-0.17.3-to-0.17.4-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.17.3-to-0.17.5-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "d3e0b2dced80f70c8d0e2496b61997b8b9e95c3361311ba91bfc5677e918fe16",
-          "size": 2271776,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.4/Pixhawk-Analyzer-Patch-0.17.3-to-0.17.4-x64.exe"
+          "sha256": "58526f36d1fdc49dbd24dd01673f181e2fc1d9f277ce211c0456af8ffee36a89",
+          "size": 2288403,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.5/Pixhawk-Analyzer-Patch-0.17.3-to-0.17.5-x64.exe"
+        },
+        "0.17.4": {
+          "baseTree": "0e1f165ec5eb8a9d8fa45741cc144fbcba55c1688eddf39142958b0449b60cbf",
+          "file": "Pixhawk-Analyzer-Patch-0.17.4-to-0.17.5-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "1a703322e32bccab26f9dd1f7bc16210723fb2c2969001ea4c44ad98c1d6a1ae",
+          "size": 2179400,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.5/Pixhawk-Analyzer-Patch-0.17.4-to-0.17.5-x64.exe"
         }
       },
-      "sha256": "95be7256c03ec081e8e98ecdf42742a62d87f399becbd9053c9c1776958f90ba",
-      "size": 76486821,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.4/Pixhawk-Analyzer-Setup-0.17.4-x64.exe"
+      "sha256": "bd91a365af975eb42cd716f73028bdbb9cf10aa91e3222226f2889f7476f4d6e",
+      "size": 76492227,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.5/Pixhawk-Analyzer-Setup-0.17.5-x64.exe"
     }
   },
   "notes": {
-    "ar": "أضيف Firmware maker إلى القائمة الجانبية لإنشاء نسخة APJ وملف TXT عبر USB للوحات المدعومة. عند تعذر القراءة المباشرة يفحص التطبيق الأرشيف الرسمي ويوضح البدائل غير المؤكدة.",
-    "en": "Firmware maker is available in the sidebar. Export APJ and TXT backups from supported boards over USB. If direct reading fails, check the official archive. Unverified alternatives are labeled separately.",
-    "tr": "Sol menüye Firmware maker eklendi. Desteklenen kartlarda USB üzerinden APJ ve TXT yedeği oluşturur. Doğrudan okuma yapılamazsa resmî arşiv eşleşmesini kontrol eder. Doğrulanmamış alternatifleri ayrı gösterir."
+    "ar": "ينشئ Firmware maker ملفات APJ وPARAM وTXT معًا بعد إعادة طلب المعلمات الناقصة والتحقق من اكتمالها.",
+    "en": "Firmware maker now exports APJ, PARAM and TXT together. Missing parameters are requested again and completeness is checked before export.",
+    "tr": "Firmware maker her başarılı işlemde üç dosya oluşturur. APJ yazılımı, PARAM karttan alınan ayarları, TXT kaynak ve doğrulama bilgilerini içerir. Eksik parametreler tekrar istenir."
   },
-  "published": "2026-12-22T12:38:07+00:00",
+  "published": "2026-12-22T12:44:14+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "sourceRevision": "sha256:f153f955dfcb5358d42cbbe67bb0531473370f629e89d05d9212fd8a089c1927",
-  "tag": "pixhawk-analyzer-v0.17.4",
-  "version": "0.17.4",
-  "signature": "r8CULDr2pHeSZHioQU2LLeY0WrQoX9uojfyk/Er+u+vuk1e+AN1FutzfZtHmHsoh9KiAdUoOQ7VOPI3Dg+P5Hw=="
+  "sourceRevision": "sha256:f54f68fe933b6d73736fd3500cd7f7daea600b375575126e2db4af4447b8af5b",
+  "tag": "pixhawk-analyzer-v0.17.5",
+  "version": "0.17.5",
+  "signature": "BILNZM8XKFMM6ct3agQy/guGD1o9ZKv1hmhdaMSLiiqwkUMXJ0QPuU6m8gt7Ayax/LnB7EkgKVEDnOTtuPtuMA=="
 }
