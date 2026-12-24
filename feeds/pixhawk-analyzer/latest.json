@@ -2,48 +2,48 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.17.5-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.17.6-x64.exe",
       "patches": {
-        "0.17.2": {
-          "baseTree": "72d43002e4ebb3afa12b44c1cbd380fb758684a17f0f8767aa179e9626439ed3",
-          "file": "Pixhawk-Analyzer-Patch-0.17.2-to-0.17.5-x64.exe",
-          "format": "inno-msdelta-v1",
-          "sha256": "f69f028c9e6c5abd782a4ab09e10c7d3b45be0d3faabf7cea0ad18cb1039627e",
-          "size": 2288738,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.5/Pixhawk-Analyzer-Patch-0.17.2-to-0.17.5-x64.exe"
-        },
         "0.17.3": {
           "baseTree": "f1d4b925cfe5d97e9865277a6e34f2032a49cd8a753f9c5717aec1bfa45d9c8f",
-          "file": "Pixhawk-Analyzer-Patch-0.17.3-to-0.17.5-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.17.3-to-0.17.6-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "58526f36d1fdc49dbd24dd01673f181e2fc1d9f277ce211c0456af8ffee36a89",
-          "size": 2288403,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.5/Pixhawk-Analyzer-Patch-0.17.3-to-0.17.5-x64.exe"
+          "sha256": "4d3707cc384d3394f7a58f10375e2bcc80bc21a06afe7b937f8bcb4b301adc7b",
+          "size": 2288706,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.6/Pixhawk-Analyzer-Patch-0.17.3-to-0.17.6-x64.exe"
         },
         "0.17.4": {
           "baseTree": "0e1f165ec5eb8a9d8fa45741cc144fbcba55c1688eddf39142958b0449b60cbf",
-          "file": "Pixhawk-Analyzer-Patch-0.17.4-to-0.17.5-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.17.4-to-0.17.6-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "1a703322e32bccab26f9dd1f7bc16210723fb2c2969001ea4c44ad98c1d6a1ae",
-          "size": 2179400,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.5/Pixhawk-Analyzer-Patch-0.17.4-to-0.17.5-x64.exe"
+          "sha256": "1a250fd1f571039b0badab8382d4d8513c09cba0198569c77275cb33cfefccf3",
+          "size": 2191706,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.6/Pixhawk-Analyzer-Patch-0.17.4-to-0.17.6-x64.exe"
+        },
+        "0.17.5": {
+          "baseTree": "af6590e712c1f24c9c86f89e1d86df44f3d545a42ccda4d59e1613eff7e5977c",
+          "file": "Pixhawk-Analyzer-Patch-0.17.5-to-0.17.6-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "dc728bd344bfe493092c3178ff86678c386630d03768ed879be7834ee76d38c4",
+          "size": 2154431,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.6/Pixhawk-Analyzer-Patch-0.17.5-to-0.17.6-x64.exe"
         }
       },
-      "sha256": "bd91a365af975eb42cd716f73028bdbb9cf10aa91e3222226f2889f7476f4d6e",
-      "size": 76492227,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.5/Pixhawk-Analyzer-Setup-0.17.5-x64.exe"
+      "sha256": "2d5b727f81f0b3f469f5690b4370d133a47e515952173e334915b53652c48925",
+      "size": 76493423,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.6/Pixhawk-Analyzer-Setup-0.17.6-x64.exe"
     }
   },
   "notes": {
-    "ar": "ينشئ Firmware maker ملفات APJ وPARAM وTXT معًا بعد إعادة طلب المعلمات الناقصة والتحقق من اكتمالها.",
-    "en": "Firmware maker now exports APJ, PARAM and TXT together. Missing parameters are requested again and completeness is checked before export.",
-    "tr": "Firmware maker her başarılı işlemde üç dosya oluşturur. APJ yazılımı, PARAM karttan alınan ayarları, TXT kaynak ve doğrulama bilgilerini içerir. Eksik parametreler tekrar istenir."
+    "ar": "تعرض نافذة التحديث ملاحظات الإصدار باللغة المحددة. اختر التحديث الآن للتثبيت أو لاحقًا للتأجيل.",
+    "en": "The update prompt now shows release notes in your selected language. Choose Update now to install or Later to postpone.",
+    "tr": "Güncelleme penceresi, yeni sürümde nelerin değiştiğini seçtiğiniz dilde gösterir. Şimdi güncelle ile yükleyebilir veya Daha sonra ile erteleyebilirsiniz."
   },
-  "published": "2026-12-22T12:44:14+00:00",
+  "published": "2026-12-24T21:36:40+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "sourceRevision": "sha256:f54f68fe933b6d73736fd3500cd7f7daea600b375575126e2db4af4447b8af5b",
-  "tag": "pixhawk-analyzer-v0.17.5",
-  "version": "0.17.5",
-  "signature": "BILNZM8XKFMM6ct3agQy/guGD1o9ZKv1hmhdaMSLiiqwkUMXJ0QPuU6m8gt7Ayax/LnB7EkgKVEDnOTtuPtuMA=="
+  "sourceRevision": "sha256:26e9d863a539026439442279556e32c0e26539f8e59341609b99383ff1ed3110",
+  "tag": "pixhawk-analyzer-v0.17.6",
+  "version": "0.17.6",
+  "signature": "RNgRMcqmWPow8aah4WiQuRg5t1aCpIzfnbPUK4O0i0kAWnLLx4Fy8xTR34DNWujvu1gG/tOy82QHYcT735JfJQ=="
 }
