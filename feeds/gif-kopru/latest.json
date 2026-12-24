@@ -1,16 +1,16 @@
 {
-    "version":  "1.1.0",
+    "version":  "1.1.1",
     "schema":  1,
     "app":  "gif-kopru",
-    "versionCode":  6,
+    "versionCode":  8,
     "assets":  {
                    "android":  {
-                                   "url":  "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/gif-kopru-v1.1.0/GifKopru-v1.1.0.apk",
-                                   "sha256":  "75bdb790c5ea530fc957b4063f535e709921bd0a9b171e695d6339a552e1cc76",
-                                   "file":  "GifKopru-v1.1.0.apk",
+                                   "url":  "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/gif-kopru-v1.1.1/GifKopru-v1.1.1.apk",
+                                   "sha256":  "adb505aa2662b4a3fec45f78f146e4140f746b16198ce745b279313a20353721",
+                                   "file":  "GifKopru-v1.1.1.apk",
                                    "size":  41420
                                }
                },
-    "revision":  "7444552e750339afaf5e9543342eb80047fa9fe9",
-    "published":  "2026-12-24T19:05:56.4715062Z"
+    "revision":  "5156c269b3f86150ef2893fbede2b4138b608542",
+    "published":  "2026-12-24T19:07:55.2060460Z"
 }
