@@ -1,60 +1,60 @@
 {
   "schema": 1,
   "app": "kalori-hesaplayici",
-  "version": "1.1.5",
-  "published": "2026-12-21T15:12:48.391Z",
+  "version": "1.1.6",
+  "published": "2026-12-25T22:50:30.334Z",
   "notes": {
-    "tr": "Fotoğraf analizi porsiyon tahminini aralıkla gösterir ve en önemli belirsizlik için tek bir soru sorar. Yemeği ya da gramı sonuç ekranında düzeltebilirsiniz.",
-    "en": "Photo analysis shows a portion range and asks one question about the biggest uncertainty. Correct the food or weight on the results screen.",
-    "ar": "يعرض تحليل الصورة نطاقًا تقديريًا للحصة ويطرح سؤالًا واحدًا عن أهم نقطة غير مؤكدة. يمكنك تصحيح الصنف أو الوزن من شاشة النتائج."
+    "tr": "Tabak fotoğrafında hangi yemeklerin toplama dahil olduğunu görün. Olası yemeği seçerek hesabı anında düzeltin.",
+    "en": "See which foods count toward the plate total and select an alternative to correct the estimate.",
+    "ar": "اعرف الأصناف المشمولة في مجموع الطبق واختر الصنف البديل لتصحيح التقدير."
   },
   "minVersion": "1.0.0",
   "assets": {
     "android": {
-      "file": "KaloriHesaplayici-v1.1.5.apk",
-      "size": 112062838,
-      "sha256": "dd045142cdba44874feee095e722d3250657c1012fdd212327c0616d4e45d0c5",
+      "file": "KaloriHesaplayici-v1.1.6.apk",
+      "size": 112357750,
+      "sha256": "1592128ac45359fe0607dfdb5aa362ccc65eac27ed76d79b86136f2fc788f384",
       "patches": {
+        "1.1.5": {
+          "file": "KaloriHesaplayici-android.patch-from-1.1.5.bin",
+          "size": 12596665,
+          "sha256": "208c7fac99ad972d97ab2cfbf7cd0a42bb53e808600b2bbad8fa8ea8a1080432",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalori-hesaplayici-v1.1.6/KaloriHesaplayici-android.patch-from-1.1.5.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kalori-hesaplayici/KaloriHesaplayici-android.patch-from-1.1.5.bin"
+        },
         "1.1.4": {
           "file": "KaloriHesaplayici-android.patch-from-1.1.4.bin",
-          "size": 12059907,
-          "sha256": "a26b7b712196c89b6fd7bfc32a7e61c0cc5235b99f89076bf8606abc2e8af9c7",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalori-hesaplayici-v1.1.5/KaloriHesaplayici-android.patch-from-1.1.4.bin",
+          "size": 12613718,
+          "sha256": "a45210eec399d8cbb1e52109d8309db7ea5ef5cbdfa75cafc3f44b84ba7fbfc3",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalori-hesaplayici-v1.1.6/KaloriHesaplayici-android.patch-from-1.1.4.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kalori-hesaplayici/KaloriHesaplayici-android.patch-from-1.1.4.bin"
         },
         "1.1.3": {
           "file": "KaloriHesaplayici-android.patch-from-1.1.3.bin",
-          "size": 13283356,
-          "sha256": "9dbe6e597f85aa96a9fe8eb210e136509ce483e94dd56e635e475729ff81d9f5",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalori-hesaplayici-v1.1.5/KaloriHesaplayici-android.patch-from-1.1.3.bin",
+          "size": 13807685,
+          "sha256": "67510c1f5961ea9e645ad9985f145e4256af2333dfbce97e5bfaaaa30d7892dc",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalori-hesaplayici-v1.1.6/KaloriHesaplayici-android.patch-from-1.1.3.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kalori-hesaplayici/KaloriHesaplayici-android.patch-from-1.1.3.bin"
         },
         "1.1.2": {
           "file": "KaloriHesaplayici-android.patch-from-1.1.2.bin",
-          "size": 13525161,
-          "sha256": "924bec902129ebd978ddd1f8b464596c8ed9bfb1fab3572ceb947bd96d805579",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalori-hesaplayici-v1.1.5/KaloriHesaplayici-android.patch-from-1.1.2.bin",
+          "size": 13796115,
+          "sha256": "7896216429f9444946a66428d2181ba6a76edf0ea710eaa98e39c51b0203a47c",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalori-hesaplayici-v1.1.6/KaloriHesaplayici-android.patch-from-1.1.2.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kalori-hesaplayici/KaloriHesaplayici-android.patch-from-1.1.2.bin"
         },
         "1.1.1": {
           "file": "KaloriHesaplayici-android.patch-from-1.1.1.bin",
-          "size": 13561272,
-          "sha256": "e4708bf28c4305142e7a2500cfe11df0e20e61050a9c780d6aeffba68dc024ad",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalori-hesaplayici-v1.1.5/KaloriHesaplayici-android.patch-from-1.1.1.bin",
+          "size": 13803716,
+          "sha256": "4f2e9a189fcdf65c4f72db3260edfe6b1f5ca340fad54d66ca0ea96fa7a0ccad",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalori-hesaplayici-v1.1.6/KaloriHesaplayici-android.patch-from-1.1.1.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kalori-hesaplayici/KaloriHesaplayici-android.patch-from-1.1.1.bin"
-        },
-        "1.1.0": {
-          "file": "KaloriHesaplayici-android.patch-from-1.1.0.bin",
-          "size": 13808617,
-          "sha256": "822b7ef282537831744527b96b02f88362bda5a0219c0bb222f4e7037b3ecee4",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalori-hesaplayici-v1.1.5/KaloriHesaplayici-android.patch-from-1.1.0.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-kalori-hesaplayici/KaloriHesaplayici-android.patch-from-1.1.0.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalori-hesaplayici-v1.1.5/KaloriHesaplayici-v1.1.5.apk"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/kalori-hesaplayici-v1.1.6/KaloriHesaplayici-v1.1.6.apk"
     }
   },
   "repo": "uygulama-guncellemeleri",
   "sourceRepo": "departures-mil/kalori-hesaplayici",
-  "tag": "kalori-hesaplayici-v1.1.5"
+  "tag": "kalori-hesaplayici-v1.1.6"
 }
