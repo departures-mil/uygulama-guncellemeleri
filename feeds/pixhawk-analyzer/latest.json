@@ -2,48 +2,48 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.19.0-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.19.1-x64.exe",
       "patches": {
-        "0.17.5": {
-          "baseTree": "af6590e712c1f24c9c86f89e1d86df44f3d545a42ccda4d59e1613eff7e5977c",
-          "file": "Pixhawk-Analyzer-Patch-0.17.5-to-0.19.0-x64.exe",
-          "format": "inno-msdelta-v1",
-          "sha256": "9bebba8ad846854826831f4ac8179b73b403d0f87ef08843a207494728273b4e",
-          "size": 15940011,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.19.0/Pixhawk-Analyzer-Patch-0.17.5-to-0.19.0-x64.exe"
-        },
         "0.17.6": {
           "baseTree": "52568bde50a2db28691ed8fa9748fcf1acce2762c7598e5b5ad795d21b17f3ab",
-          "file": "Pixhawk-Analyzer-Patch-0.17.6-to-0.19.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.17.6-to-0.19.1-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "803680bad0dc609a46d713aaa3a2b308832bc8d3651e2f98c221cb8ad5ddd47e",
-          "size": 15928149,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.19.0/Pixhawk-Analyzer-Patch-0.17.6-to-0.19.0-x64.exe"
+          "sha256": "d0a28608b650f8eb2fdd9badb73a29b13effdc44705502c8580b504b1240a23b",
+          "size": 15984041,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.19.1/Pixhawk-Analyzer-Patch-0.17.6-to-0.19.1-x64.exe"
         },
         "0.18.0": {
           "baseTree": "c40126fa1c36d87c12f6e2548f6067a1b45cccd5d0d06bdbf696579910fd5a71",
-          "file": "Pixhawk-Analyzer-Patch-0.18.0-to-0.19.0-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.18.0-to-0.19.1-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "f6470a73b5da66f9c56d37a70cacd1ef5568307e7282bd4a0c502054c4b9d270",
-          "size": 12103785,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.19.0/Pixhawk-Analyzer-Patch-0.18.0-to-0.19.0-x64.exe"
+          "sha256": "9b98b4a17b48d00e1493c621c46b5efe08eb1bc9685302883935c99741c57605",
+          "size": 12159204,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.19.1/Pixhawk-Analyzer-Patch-0.18.0-to-0.19.1-x64.exe"
+        },
+        "0.19.0": {
+          "baseTree": "ea567c56f061e7dc7ce3601f6e8881b221e6956082507e79fb4f230be02e5382",
+          "file": "Pixhawk-Analyzer-Patch-0.19.0-to-0.19.1-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "8a761b206332abd9b49e276389c44262ca0f32a0a057e19352cbfffbb61326b5",
+          "size": 2307412,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.19.1/Pixhawk-Analyzer-Patch-0.19.0-to-0.19.1-x64.exe"
         }
       },
-      "sha256": "73249abf6ebea4249928d9f2628416cdfc19f1eef277c9cf878ec4e6d5675285",
-      "size": 90123331,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.19.0/Pixhawk-Analyzer-Setup-0.19.0-x64.exe"
+      "sha256": "fbb48b4b7c6b03eeea5540867d97c2e30609eacc4265b0f56fb7702f8e93d480",
+      "size": 90129609,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.19.1/Pixhawk-Analyzer-Setup-0.19.1-x64.exe"
     }
   },
   "notes": {
-    "ar": "فحص بصري وكاميرا وعرض ثلاثي الأبعاد وتحليل التردد وفروق القياسات وسجل البطارية وأجهزة USB ASCII والضمان وتقارير مجمعة وأدوات توقيع. خصص الاختصارات من رمز الترس.",
-    "en": "Visual inspection and camera, 3D attitude, FFT, measurement deltas, battery history, USB ASCII, warranty tracking, batch PDF and signing tools. Customize dashboard shortcuts with the gear.",
-    "tr": "Görsel inceleme ve kamera, 3D kart görünümü, FFT, ölçüm farkları, batarya geçmişi, USB ASCII, garanti takibi, toplu PDF ve imza araçları eklendi. Ana ekran kısayollarını dişli simgesinden seçebilirsiniz."
+    "ar": "تتكيف النوافذ مع عرض التبويبات وتظهر في صفوف على الشاشات الصغيرة.",
+    "en": "Tab dialogs open to fit their labels. On smaller screens tabs wrap into rows.",
+    "tr": "USB test ve diğer sekmeli pencereler ekran genişliğine göre açılır. Dar alanlarda sekmeler birden fazla satıra yerleşir."
   },
-  "published": "2026-12-25T19:35:53+00:00",
+  "published": "2026-12-25T20:05:16+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "sourceRevision": "sha256:ecd400456f352eb25e3b90a85f9127f325300aa825b7cd0652785d346c7dc1e8",
-  "tag": "pixhawk-analyzer-v0.19.0",
-  "version": "0.19.0",
-  "signature": "1xuZRFkIPBg3mzA17ZJjVjgR1MPwsph9gt/w7WJ7zzWYs5WeFLwQ+sBVncIrF9HgGCRuTOnSl015PhG9VTsLVQ=="
+  "sourceRevision": "sha256:843113c181ff0698736323c235d9f082db03cb85f9e9a6b5aa343496b7f2db7e",
+  "tag": "pixhawk-analyzer-v0.19.1",
+  "version": "0.19.1",
+  "signature": "H6my+ZdTKjU3I82MLUd9Z4x3Jrdv1xV95yS49Q3KUEDZiWt55iqFw61xuE8q6vxYyUhF2zPv1tFoo2tQEYRynQ=="
 }
