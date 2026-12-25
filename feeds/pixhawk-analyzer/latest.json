@@ -2,48 +2,48 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.17.6-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.18.0-x64.exe",
       "patches": {
-        "0.17.3": {
-          "baseTree": "f1d4b925cfe5d97e9865277a6e34f2032a49cd8a753f9c5717aec1bfa45d9c8f",
-          "file": "Pixhawk-Analyzer-Patch-0.17.3-to-0.17.6-x64.exe",
-          "format": "inno-msdelta-v1",
-          "sha256": "4d3707cc384d3394f7a58f10375e2bcc80bc21a06afe7b937f8bcb4b301adc7b",
-          "size": 2288706,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.6/Pixhawk-Analyzer-Patch-0.17.3-to-0.17.6-x64.exe"
-        },
         "0.17.4": {
           "baseTree": "0e1f165ec5eb8a9d8fa45741cc144fbcba55c1688eddf39142958b0449b60cbf",
-          "file": "Pixhawk-Analyzer-Patch-0.17.4-to-0.17.6-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.17.4-to-0.18.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "1a250fd1f571039b0badab8382d4d8513c09cba0198569c77275cb33cfefccf3",
-          "size": 2191706,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.6/Pixhawk-Analyzer-Patch-0.17.4-to-0.17.6-x64.exe"
+          "sha256": "b132c421d30ab54aad2864cf4c92f96abb84af5ea2a5c1d5af4f65820c300c23",
+          "size": 6156683,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.18.0/Pixhawk-Analyzer-Patch-0.17.4-to-0.18.0-x64.exe"
         },
         "0.17.5": {
           "baseTree": "af6590e712c1f24c9c86f89e1d86df44f3d545a42ccda4d59e1613eff7e5977c",
-          "file": "Pixhawk-Analyzer-Patch-0.17.5-to-0.17.6-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.17.5-to-0.18.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "dc728bd344bfe493092c3178ff86678c386630d03768ed879be7834ee76d38c4",
-          "size": 2154431,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.6/Pixhawk-Analyzer-Patch-0.17.5-to-0.17.6-x64.exe"
+          "sha256": "d37525a639cc67814b65210508f75a71bca80db8ce8684649f71ca10e973733b",
+          "size": 6121484,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.18.0/Pixhawk-Analyzer-Patch-0.17.5-to-0.18.0-x64.exe"
+        },
+        "0.17.6": {
+          "baseTree": "52568bde50a2db28691ed8fa9748fcf1acce2762c7598e5b5ad795d21b17f3ab",
+          "file": "Pixhawk-Analyzer-Patch-0.17.6-to-0.18.0-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "ef555ee58442fce56e66574f4bcffa7412c4d71cb2d4c7f686230e48dfe5ce48",
+          "size": 6108805,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.18.0/Pixhawk-Analyzer-Patch-0.17.6-to-0.18.0-x64.exe"
         }
       },
-      "sha256": "2d5b727f81f0b3f469f5690b4370d133a47e515952173e334915b53652c48925",
-      "size": 76493423,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.17.6/Pixhawk-Analyzer-Setup-0.17.6-x64.exe"
+      "sha256": "3ac532f8e7ad47bbb19e4bdcdd720c25fa61ac8be5367e3ffb273657859dc5fc",
+      "size": 80354268,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.18.0/Pixhawk-Analyzer-Setup-0.18.0-x64.exe"
     }
   },
   "notes": {
-    "ar": "تعرض نافذة التحديث ملاحظات الإصدار باللغة المحددة. اختر التحديث الآن للتثبيت أو لاحقًا للتأجيل.",
-    "en": "The update prompt now shows release notes in your selected language. Choose Update now to install or Later to postpone.",
-    "tr": "Güncelleme penceresi, yeni sürümde nelerin değiştiğini seçtiğiniz dilde gösterir. Şimdi güncelle ile yükleyebilir veya Daha sonra ile erteleyebilirsiniz."
+    "ar": "مركز تحليل مرئي جديد مع رسوم بيانية وخريطة الأقمار واختبارات موقوتة وسجلات الصيانة والقبول والقياسات الخارجية ومقارنة المعلمات وتقارير PDF وWord وExcel مع رمز QR.",
+    "en": "New visual analysis center with plots, sky view, timed tests, service and acceptance records, instrument readings, PARAM comparison and QR reports for PDF, Word and Excel.",
+    "tr": "Görsel analiz merkezi, zaman grafikleri, GPS gökyüzü görünümü, hızlı testler, bakım ve kabul kayıtları, harici ölçümler, PARAM karşılaştırması ve QR kodlu PDF, Word ve Excel raporları eklendi."
   },
-  "published": "2026-12-24T21:36:40+00:00",
+  "published": "2026-12-25T18:46:35+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "sourceRevision": "sha256:26e9d863a539026439442279556e32c0e26539f8e59341609b99383ff1ed3110",
-  "tag": "pixhawk-analyzer-v0.17.6",
-  "version": "0.17.6",
-  "signature": "RNgRMcqmWPow8aah4WiQuRg5t1aCpIzfnbPUK4O0i0kAWnLLx4Fy8xTR34DNWujvu1gG/tOy82QHYcT735JfJQ=="
+  "sourceRevision": "sha256:52cec1e0d0d61ba27ebd85d26cecd0b5c1c664993c990a77669423cd6cb05166",
+  "tag": "pixhawk-analyzer-v0.18.0",
+  "version": "0.18.0",
+  "signature": "aR+1lwKTOG9Ojh5FFN9hSE8WgBqNvZOg21xNHtgz0GkCc+txme4n0kFxzOYXME4luNQMEJ4Tq6KfrA2oypoCVw=="
 }
