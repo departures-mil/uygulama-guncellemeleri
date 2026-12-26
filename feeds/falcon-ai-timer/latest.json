@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "app": "falcon-ai-timer",
-  "version": "1.0.18",
-  "sourceRevision": "34fe5a957f46bbe4c9d3eb1e89aae60e93861532",
+  "version": "1.0.19",
+  "sourceRevision": "0681d1c534b4a0637324b466536c59991e644de9",
   "assets": {
     "win-setup": {
-      "file": "FalconAITimer-1.0.18-Setup.exe",
-      "size": 2360423,
-      "sha256": "fee8ee5082465d57b1658c9d4e6bcd379c4d19d87239f060b8e928bb7ae189b2",
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ai-timer-v1.0.18/FalconAITimer-1.0.18-Setup.exe"
+      "file": "FalconAITimer-1.0.19-Setup.exe",
+      "size": 2360894,
+      "sha256": "65325490cfdd947d6c5702a5f23a25e605528614a07775f8b349f0b42fbd099a",
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ai-timer-v1.0.19/FalconAITimer-1.0.19-Setup.exe"
     },
     "android-apk": {
-      "file": "FalconAITimer-1.0.18.apk",
+      "file": "FalconAITimer-1.0.19.apk",
       "size": 414811,
-      "sha256": "dcbcab8ea9959a89114dd32fff422e20fa6f440cfd10f45fbf25f68b5eb03a83",
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ai-timer-v1.0.18/FalconAITimer-1.0.18.apk"
+      "sha256": "6d62f4c67f298274fe79d0b9d1180d247cce7d222fb29d897735e9d3e6ccfde2",
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ai-timer-v1.0.19/FalconAITimer-1.0.19.apk"
     }
   },
-  "published": "2026-12-21T20:07:26.557274+00:00"
+  "published": "2026-12-26T10:54:46.761656+00:00"
 }
