@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "app": "aile-ajandasi",
+  "version": "5.9.13",
+  "published": "2026-12-26T11:21:09.533Z",
+  "notes": {
+    "tr": "Cihazları kısa kimlikleri ve son eşitleme zamanlarıyla ayırt edin. Bulut ve Wi-Fi eşitlemesinde kayıtların hangi cihaza ulaştığını görün.",
+    "en": "Distinguish devices by their short IDs and last sync times. See which device received your records over cloud or Wi-Fi sync.",
+    "ar": "ميّز الأجهزة بمعرّفاتها القصيرة ووقت آخر مزامنة، وتعرّف على الجهاز الذي استلم السجلات عبر السحابة أو Wi-Fi."
+  },
+  "minVersion": "5.7.2",
+  "assets": {
+    "win-app": {
+      "file": "Ajandam-5.9.13-win-app.asar",
+      "size": 19583393,
+      "sha256": "ec99f8fb40f9e3f097a5679b73f0e40e8bd7e57d49da97e42c98b7de99c292a7",
+      "patches": {
+        "5.9.12": {
+          "file": "Ajandam-win-app.patch-from-5.9.12.bin",
+          "size": 113100,
+          "sha256": "3957d49dc23aab79a26f16547017318080c90f96d31d8d5b1480ccd6f914f339",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-win-app.patch-from-5.9.12.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-aile-ajandasi/Ajandam-win-app.patch-from-5.9.12.bin"
+        },
+        "5.9.10": {
+          "file": "Ajandam-win-app.patch-from-5.9.10.bin",
+          "size": 135182,
+          "sha256": "0a3e2bbddbff4ec5a4a5d33014d8031c0b13816d9b6fc716798c0f440ef9e09b",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-win-app.patch-from-5.9.10.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-aile-ajandasi/Ajandam-win-app.patch-from-5.9.10.bin"
+        },
+        "5.9.9": {
+          "file": "Ajandam-win-app.patch-from-5.9.9.bin",
+          "size": 140370,
+          "sha256": "bc7f0610091eb6f0ed8800a60a5c1202b54bf245c600dfddf8070c99ae7ff957",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-win-app.patch-from-5.9.9.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-aile-ajandasi/Ajandam-win-app.patch-from-5.9.9.bin"
+        },
+        "5.9.8": {
+          "file": "Ajandam-win-app.patch-from-5.9.8.bin",
+          "size": 144257,
+          "sha256": "0b9138eb6635a6314088c4e929806d95a51ca88d7f1d9529036481756f8d451f",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-win-app.patch-from-5.9.8.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-aile-ajandasi/Ajandam-win-app.patch-from-5.9.8.bin"
+        },
+        "5.9.7": {
+          "file": "Ajandam-win-app.patch-from-5.9.7.bin",
+          "size": 144455,
+          "sha256": "36c57f2d10248e684315c2bdd1714f74f9c42d2a89a8f5d106a08c86321f92c3",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-win-app.patch-from-5.9.7.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-aile-ajandasi/Ajandam-win-app.patch-from-5.9.7.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-5.9.13-win-app.asar",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-aile-ajandasi/Ajandam-5.9.13-win-app.asar"
+    },
+    "win-setup": {
+      "file": "Ajandam-5.9.13-win-setup.exe",
+      "size": 84993331,
+      "sha256": "7b307a467580d52f447b7a8e9000f05083288c89cf4c90b2b543b5cc1d2541b1",
+      "patches": {
+        "5.9.12": {
+          "file": "Ajandam-win-setup.patch-from-5.9.12.bin",
+          "size": 3198194,
+          "sha256": "89707c883445c66ffab5a659871a840ab61178dd5ea5279eace3473efdcb02f0",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-win-setup.patch-from-5.9.12.bin"
+        },
+        "5.9.10": {
+          "file": "Ajandam-win-setup.patch-from-5.9.10.bin",
+          "size": 3194002,
+          "sha256": "db6ca91efed3087ac692141869d17a6a1c8fea312f272bc10048d389bda7eafa",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-win-setup.patch-from-5.9.10.bin"
+        },
+        "5.9.9": {
+          "file": "Ajandam-win-setup.patch-from-5.9.9.bin",
+          "size": 3365006,
+          "sha256": "4647bdec6aa7b2334ac96f1a04cdd33061cef3ef1c734594fcc5a60fcf80f6ab",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-win-setup.patch-from-5.9.9.bin"
+        },
+        "5.9.8": {
+          "file": "Ajandam-win-setup.patch-from-5.9.8.bin",
+          "size": 3387713,
+          "sha256": "a6fdad2401fff13b24d270c7556c7d425c1a8541b74a5ad15075863bf6deaf5e",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-win-setup.patch-from-5.9.8.bin"
+        },
+        "5.9.7": {
+          "file": "Ajandam-win-setup.patch-from-5.9.7.bin",
+          "size": 3390789,
+          "sha256": "efea9e70730fd7159dcfd496f488d3162c5d46c4952759cc3a85fe7fee7abfad",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-win-setup.patch-from-5.9.7.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-5.9.13-win-setup.exe"
+    },
+    "android": {
+      "file": "Ajandam-5.9.13-android.apk",
+      "size": 6719352,
+      "sha256": "89b8460582eb6f2837457b03b3a9680072f6d26588c72b5b9e86b61f1298bc33",
+      "patches": {
+        "5.9.12": {
+          "file": "Ajandam-android.patch-from-5.9.12.bin",
+          "size": 238995,
+          "sha256": "8d11e444f235d100fe45bc76139be5bd04e8d75282993961c70c9aa28f5ff239",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-android.patch-from-5.9.12.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-aile-ajandasi/Ajandam-android.patch-from-5.9.12.bin"
+        },
+        "5.9.10": {
+          "file": "Ajandam-android.patch-from-5.9.10.bin",
+          "size": 365923,
+          "sha256": "2df044958691e2719d9ef8fcca751d80928a50ea05e74035e205f23f9d3bdc5b",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-android.patch-from-5.9.10.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-aile-ajandasi/Ajandam-android.patch-from-5.9.10.bin"
+        },
+        "5.9.9": {
+          "file": "Ajandam-android.patch-from-5.9.9.bin",
+          "size": 365923,
+          "sha256": "185c7dac46aecc81b03da0845aa52bbd720646e5a95bd74dd3d070fb77b9f525",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-android.patch-from-5.9.9.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-aile-ajandasi/Ajandam-android.patch-from-5.9.9.bin"
+        },
+        "5.9.8": {
+          "file": "Ajandam-android.patch-from-5.9.8.bin",
+          "size": 365925,
+          "sha256": "1169e1f3594becc9c6fd83ce0c2d4141f24656d4449abbfcf390b07801705c2d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-android.patch-from-5.9.8.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-aile-ajandasi/Ajandam-android.patch-from-5.9.8.bin"
+        },
+        "5.9.7": {
+          "file": "Ajandam-android.patch-from-5.9.7.bin",
+          "size": 365927,
+          "sha256": "30c7e39e7b605082e892e0f8e3f5ebe399f74a9996edf9b264120a41df5a5113",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-android.patch-from-5.9.7.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-aile-ajandasi/Ajandam-android.patch-from-5.9.7.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/aile-ajandasi-v5.9.13/Ajandam-5.9.13-android.apk",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-aile-ajandasi/Ajandam-5.9.13-android.apk"
+    }
+  },
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/aile-ajandasi",
+  "tag": "aile-ajandasi-v5.9.13"
+}
