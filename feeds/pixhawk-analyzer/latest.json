@@ -2,48 +2,48 @@
   "app": "pixhawk-analyzer",
   "assets": {
     "win-setup": {
-      "file": "Pixhawk-Analyzer-Setup-0.19.1-x64.exe",
+      "file": "Pixhawk-Analyzer-Setup-0.20.0-x64.exe",
       "patches": {
-        "0.17.6": {
-          "baseTree": "52568bde50a2db28691ed8fa9748fcf1acce2762c7598e5b5ad795d21b17f3ab",
-          "file": "Pixhawk-Analyzer-Patch-0.17.6-to-0.19.1-x64.exe",
-          "format": "inno-msdelta-v1",
-          "sha256": "d0a28608b650f8eb2fdd9badb73a29b13effdc44705502c8580b504b1240a23b",
-          "size": 15984041,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.19.1/Pixhawk-Analyzer-Patch-0.17.6-to-0.19.1-x64.exe"
-        },
         "0.18.0": {
           "baseTree": "c40126fa1c36d87c12f6e2548f6067a1b45cccd5d0d06bdbf696579910fd5a71",
-          "file": "Pixhawk-Analyzer-Patch-0.18.0-to-0.19.1-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.18.0-to-0.20.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "9b98b4a17b48d00e1493c621c46b5efe08eb1bc9685302883935c99741c57605",
-          "size": 12159204,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.19.1/Pixhawk-Analyzer-Patch-0.18.0-to-0.19.1-x64.exe"
+          "sha256": "fe75fae19377f8a5e3aa0eb55cbad84f0fdfcb2d0f77706c49f8e30d78e8dd02",
+          "size": 12172036,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.20.0/Pixhawk-Analyzer-Patch-0.18.0-to-0.20.0-x64.exe"
         },
         "0.19.0": {
           "baseTree": "ea567c56f061e7dc7ce3601f6e8881b221e6956082507e79fb4f230be02e5382",
-          "file": "Pixhawk-Analyzer-Patch-0.19.0-to-0.19.1-x64.exe",
+          "file": "Pixhawk-Analyzer-Patch-0.19.0-to-0.20.0-x64.exe",
           "format": "inno-msdelta-v1",
-          "sha256": "8a761b206332abd9b49e276389c44262ca0f32a0a057e19352cbfffbb61326b5",
-          "size": 2307412,
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.19.1/Pixhawk-Analyzer-Patch-0.19.0-to-0.19.1-x64.exe"
+          "sha256": "7c9b409f603b3c05dd4e7824c68bd6d1af70a43eb8ebda0fa0021b0240bf55df",
+          "size": 2329787,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.20.0/Pixhawk-Analyzer-Patch-0.19.0-to-0.20.0-x64.exe"
+        },
+        "0.19.1": {
+          "baseTree": "94da1c10c01ecce85b96ea08891107c8889d86db915e9f5676149de30f329d25",
+          "file": "Pixhawk-Analyzer-Patch-0.19.1-to-0.20.0-x64.exe",
+          "format": "inno-msdelta-v1",
+          "sha256": "887afbc31658c708a5b290387b0778a40b60ef7b4e10c8589cc8f144ed9ed32a",
+          "size": 2271778,
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.20.0/Pixhawk-Analyzer-Patch-0.19.1-to-0.20.0-x64.exe"
         }
       },
-      "sha256": "fbb48b4b7c6b03eeea5540867d97c2e30609eacc4265b0f56fb7702f8e93d480",
-      "size": 90129609,
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.19.1/Pixhawk-Analyzer-Setup-0.19.1-x64.exe"
+      "sha256": "164db5eaabb36a1d58e31ac86415b96a379484cd07654e1a36073c3b34a79a5e",
+      "size": 90141670,
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/pixhawk-analyzer-v0.20.0/Pixhawk-Analyzer-Setup-0.20.0-x64.exe"
     }
   },
   "notes": {
-    "ar": "تتكيف النوافذ مع عرض التبويبات وتظهر في صفوف على الشاشات الصغيرة.",
-    "en": "Tab dialogs open to fit their labels. On smaller screens tabs wrap into rows.",
-    "tr": "USB test ve diğer sekmeli pencereler ekran genişliğine göre açılır. Dar alanlarda sekmeler birden fazla satıra yerleşir."
+    "ar": "مقارنة اختبارين ببيانات الحساسات ومرجع المصنّع وبيانات EKF مع استعادة جلسات USB محليًا.",
+    "en": "Compare two tests with reference specifications, sensor traces and EKF readings. USB sessions support local recovery.",
+    "tr": "Kabul ve karşılaştırma ekranında iki testin ölçümleri, üretici referansı ve EKF kayıtları birlikte incelenir. USB testleri için yerel oturum kurtarma eklendi."
   },
-  "published": "2026-12-25T20:05:16+00:00",
+  "published": "2026-12-26T11:43:12+00:00",
   "repo": "uygulama-guncellemeleri",
   "schema": 1,
-  "sourceRevision": "sha256:843113c181ff0698736323c235d9f082db03cb85f9e9a6b5aa343496b7f2db7e",
-  "tag": "pixhawk-analyzer-v0.19.1",
-  "version": "0.19.1",
-  "signature": "H6my+ZdTKjU3I82MLUd9Z4x3Jrdv1xV95yS49Q3KUEDZiWt55iqFw61xuE8q6vxYyUhF2zPv1tFoo2tQEYRynQ=="
+  "sourceRevision": "sha256:a038e06c8ec64151af3d306e1a58b497a278a3a97dd3e68d7339cbe119cdedfb",
+  "tag": "pixhawk-analyzer-v0.20.0",
+  "version": "0.20.0",
+  "signature": "BW2pP+iMHn+FPcmwFKsoMKpNt2E2w6fXdB2DkrRLE9Gp9BEnH+9EePplP9ciwEXcNf15kV1XBWgWxAWgNMCEUQ=="
 }
