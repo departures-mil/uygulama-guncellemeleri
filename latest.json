@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "app": "desktop-duzen-sabitleyici",
+  "version": "1.2.7",
+  "published": "2026-12-28T18:10:02.748Z",
+  "notes": {
+    "tr": "Falcon Ofis üst şeridindeki düğmeleri Ayarlar → Üst şerit bölümünden ayrı ayrı gösterin veya gizleyin. Arka plan güncellemesinden sonra pencere odağı almadan önceki görünürlük durumuna döner.",
+    "en": "Show or hide individual Falcon Office toolbar buttons in Settings → Toolbar. After a background update, the window returns to its prior visibility without taking focus.",
+    "ar": "أظهر أو أخفِ أزرار شريط أدوات فالكون أوفيس بشكل مستقل من الإعدادات ← شريط الأدوات. بعد التحديث في الخلفية، تعود النافذة إلى حالة ظهورها السابقة من دون أخذ التركيز."
+  },
+  "minVersion": "1.0.0",
+  "assets": {
+    "win-exe": {
+      "file": "DesktopDuzenSabitleyici.exe",
+      "size": 66547804,
+      "sha256": "223e7920a5e606abef98192f82689b2f10ea0b76d380a9cede014fbb7c866ebc",
+      "patches": {
+        "1.2.6": {
+          "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.2.6.bin",
+          "size": 678290,
+          "sha256": "baff9a67242001087cfde676f9856a809fc2b461f1e7ea356a616eaf4fb95a70",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.7/DesktopDuzenSabitleyici-win-exe.patch-from-1.2.6.bin"
+        },
+        "1.2.5": {
+          "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.2.5.bin",
+          "size": 678290,
+          "sha256": "562aa8c69d0c4256b232fedd884ecba7b73f7ceeedb811a7302913860d07e0b7",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.7/DesktopDuzenSabitleyici-win-exe.patch-from-1.2.5.bin"
+        },
+        "1.2.4": {
+          "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.2.4.bin",
+          "size": 678290,
+          "sha256": "13518ceee484b3f6b8b9302235374b1b071cd2848fdef9da94c52b8f0ccd7ee3",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.7/DesktopDuzenSabitleyici-win-exe.patch-from-1.2.4.bin"
+        },
+        "1.2.3": {
+          "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.2.3.bin",
+          "size": 678291,
+          "sha256": "e0902eef9a40dc8954daba9602d3db3598c06bd24f6a6601845f0fd10b9905fb",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.7/DesktopDuzenSabitleyici-win-exe.patch-from-1.2.3.bin"
+        },
+        "1.2.2": {
+          "file": "DesktopDuzenSabitleyici-win-exe.patch-from-1.2.2.bin",
+          "size": 678291,
+          "sha256": "ec8486caaf46e973781b1d2d38d03b792e11d679b17040e5da6fc4e027ce084f",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.7/DesktopDuzenSabitleyici-win-exe.patch-from-1.2.2.bin"
+        }
+      },
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.7/DesktopDuzenSabitleyici.exe"
+    },
+    "win-setup": {
+      "file": "DesktopDuzenSabitleyici-Setup-1.2.7.exe",
+      "size": 60276300,
+      "sha256": "bb6c0eed5670fdf96aa0f96e5f2332a21bd887cb29f5e66716ed3c56a22978eb",
+      "patches": {},
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/desktop-duzen-sabitleyici-v1.2.7/DesktopDuzenSabitleyici-Setup-1.2.7.exe"
+    }
+  },
+  "repo": "uygulama-guncellemeleri",
+  "sourceRepo": "departures-mil/DesktopDuzenSabitleyici",
+  "tag": "desktop-duzen-sabitleyici-v1.2.7"
+}
