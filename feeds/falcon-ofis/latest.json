@@ -1,143 +1,143 @@
 {
   "schema": 1,
   "app": "falcon-ofis",
-  "version": "1.90.83",
-  "published": "2026-12-29T21:09:17.846Z",
+  "version": "1.90.84",
+  "published": "2026-12-29T21:46:06.565Z",
   "notes": {
-    "tr": "Güncellemeden sonraki ilk açılışta ekranın ortasında sürüm numarasıyla «Falcon Ofis v1.90.83 güncellendi» yazısı bir kez gösterilir.",
-    "en": "After updating, the first launch shows «Falcon Ofis v1.90.83 updated» with the version number once in the centre of the screen.",
-    "ar": "بعد التحديث، يظهر عند أول تشغيل في وسط الشاشة مرة واحدة رقم الإصدار مع عبارة «تم تحديث Falcon Ofis v1.90.83»."
+    "tr": "1.90.84 açılış testleri, uygulamayı ve eski kabuk güncellemesini başlatmadan önce projedeki Electron sürümünü doğrular.",
+    "en": "The 1.90.84 startup tests verify the project's Electron version before launching the app or testing an update through the legacy shell.",
+    "ar": "تتحقق اختبارات بدء التشغيل في الإصدار 1.90.84 من إصدار Electron الخاص بالمشروع قبل تشغيل التطبيق أو اختبار التحديث عبر الغلاف القديم."
   },
   "minVersion": "1.0.0",
   "assets": {
     "win-app": {
-      "file": "FalconOfis-1.90.83-win-app.asar",
-      "size": 59687358,
-      "sha256": "f63e475a35e994e8ac38e497d12437de6e25e0cc7592122da0000b8a215ff7e6",
+      "file": "FalconOfis-1.90.84-win-app.asar",
+      "size": 59687902,
+      "sha256": "33923ea802d50188987ef0b55495dbea0b7360d8da65f025014a532f4605ebad",
       "patches": {
+        "1.90.83": {
+          "file": "FalconOfis-win-app.patch-from-1.90.83.bin",
+          "size": 11972,
+          "sha256": "09192bbfd9858617c77aabe6b5760558cd36494fe60b0d3033e64e76094ca150",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-win-app.patch-from-1.90.83.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-falcon-ofis/FalconOfis-win-app.patch-from-1.90.83.bin"
+        },
         "1.90.82": {
           "file": "FalconOfis-win-app.patch-from-1.90.82.bin",
-          "size": 12443,
-          "sha256": "90bc015be180b9cee6a73ca3f5949c67bf3c68153cb87227d8cc1b2c5d0a78fa",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-win-app.patch-from-1.90.82.bin",
+          "size": 12772,
+          "sha256": "ede291ae7ce6e6bef1eda2e4d0da9746322cbd1c39e380c459fec12aa3c9f4b6",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-win-app.patch-from-1.90.82.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-falcon-ofis/FalconOfis-win-app.patch-from-1.90.82.bin"
         },
         "1.90.81": {
           "file": "FalconOfis-win-app.patch-from-1.90.81.bin",
-          "size": 31360,
-          "sha256": "14327ad6a0a856db0e05bfc3fa61c5ac8dd46fb03635d634a5c1d517c9461e64",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-win-app.patch-from-1.90.81.bin",
+          "size": 31605,
+          "sha256": "92045404688e720d58da0d60f74870b55fb7be37fe7574e373eb092e30556edf",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-win-app.patch-from-1.90.81.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-falcon-ofis/FalconOfis-win-app.patch-from-1.90.81.bin"
         },
         "1.90.80": {
           "file": "FalconOfis-win-app.patch-from-1.90.80.bin",
-          "size": 31963,
-          "sha256": "24666e980c6cabdd182b1508fab3ceea4018767cbacb4c38108688291ee3b293",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-win-app.patch-from-1.90.80.bin",
+          "size": 32210,
+          "sha256": "ae4441d7321b682f4af504b4be0a812db6a57a4ad3c2708ce61b0cc172d980b3",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-win-app.patch-from-1.90.80.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-falcon-ofis/FalconOfis-win-app.patch-from-1.90.80.bin"
         },
         "1.90.79": {
           "file": "FalconOfis-win-app.patch-from-1.90.79.bin",
-          "size": 35323,
-          "sha256": "7e6638585fcc2d0f95d6ce2dc00b89920f57cdeeb2f0ffda6e2d106fee3b6c96",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-win-app.patch-from-1.90.79.bin",
+          "size": 35545,
+          "sha256": "27fa5faf5bf29ea587f0bbdfbf5ab8c1dee90a5a5050154c734f5710a8a15021",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-win-app.patch-from-1.90.79.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-falcon-ofis/FalconOfis-win-app.patch-from-1.90.79.bin"
-        },
-        "1.90.78": {
-          "file": "FalconOfis-win-app.patch-from-1.90.78.bin",
-          "size": 35430,
-          "sha256": "6453969fbc04001adcfd4fae5e0bbc4171583044bc039c5430be2cc55908500d",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-win-app.patch-from-1.90.78.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-falcon-ofis/FalconOfis-win-app.patch-from-1.90.78.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-1.90.83-win-app.asar",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-falcon-ofis/FalconOfis-1.90.83-win-app.asar"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-1.90.84-win-app.asar",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-falcon-ofis/FalconOfis-1.90.84-win-app.asar"
     },
     "win-setup": {
-      "file": "FalconOfis-1.90.83-win-setup.exe",
-      "size": 147667770,
-      "sha256": "3601ac708ea773af9da023593c31c9e5a91ea136b091a6c56cc40981407b151d",
+      "file": "FalconOfis-1.90.84-win-setup.exe",
+      "size": 147667919,
+      "sha256": "e72418f48cfbd58695b06647e12244d18adbe6cd0848da6c58af0eed49b733a3",
       "patches": {
+        "1.90.83": {
+          "file": "FalconOfis-win-setup.patch-from-1.90.83.bin",
+          "size": 11310701,
+          "sha256": "aeae56e7738c436392cd8270a13cf23a03b003764f593f2f19d8b2efc94079af",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-win-setup.patch-from-1.90.83.bin"
+        },
         "1.90.82": {
           "file": "FalconOfis-win-setup.patch-from-1.90.82.bin",
-          "size": 11317144,
-          "sha256": "986d749401dca13b3bb594b285b031a159535c147ce2bd44bdc2156e08f1e47a",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-win-setup.patch-from-1.90.82.bin"
+          "size": 11316340,
+          "sha256": "bbfe85407462983782237922282fe25e757b4d973733655941564671e0292f72",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-win-setup.patch-from-1.90.82.bin"
         },
         "1.90.81": {
           "file": "FalconOfis-win-setup.patch-from-1.90.81.bin",
-          "size": 11837716,
-          "sha256": "15f2bea82daa7d98d5dc3b683ed5fc950d76fb83c5dcb18b4455dcdfc7f4b860",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-win-setup.patch-from-1.90.81.bin"
+          "size": 11817046,
+          "sha256": "2eabc93b53adfff9ebe21e3161738276ed9f4c65726b2ad3154d873f408bdc1f",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-win-setup.patch-from-1.90.81.bin"
         },
         "1.90.80": {
           "file": "FalconOfis-win-setup.patch-from-1.90.80.bin",
-          "size": 11883250,
-          "sha256": "3c6dead267d976d4b64e3ca6bc3cb76a11f19382ecc4559019b901a40e0ef3b7",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-win-setup.patch-from-1.90.80.bin"
+          "size": 11860594,
+          "sha256": "2f7839b5edf1414dbebea2fdcab15cc89438c83258606c20bac5442682022d1c",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-win-setup.patch-from-1.90.80.bin"
         },
         "1.90.79": {
           "file": "FalconOfis-win-setup.patch-from-1.90.79.bin",
-          "size": 11894860,
-          "sha256": "c77e07a7a9620b9ae0505bc7bff6c1c3730dce65b4134087fdf1c971648786b9",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-win-setup.patch-from-1.90.79.bin"
-        },
-        "1.90.78": {
-          "file": "FalconOfis-win-setup.patch-from-1.90.78.bin",
-          "size": 11978924,
-          "sha256": "29a38acddfd084f289a8fbf98dad5dfe81d61279cd989f4eab8f50811344a82e",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-win-setup.patch-from-1.90.78.bin"
+          "size": 11887678,
+          "sha256": "528c76d7c70177467a24bdcf40a9b96fe84ac600a08552d086e0bbb59eda0738",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-win-setup.patch-from-1.90.79.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-1.90.83-win-setup.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-1.90.84-win-setup.exe"
     },
     "android": {
-      "file": "Falcon-Ofis-v1.90.83.apk",
+      "file": "Falcon-Ofis-v1.90.84.apk",
       "size": 17829404,
-      "sha256": "7831c16bbb1d057de672b8eb1cccfa9a9ec37ff5557fea8f4f7186919db64c51",
+      "sha256": "2421702148a877b5fd59cf51bcd686e733680a9ef2653ec33b5750adbfb4cb60",
       "patches": {
+        "1.90.83": {
+          "file": "FalconOfis-android.patch-from-1.90.83.bin",
+          "size": 795688,
+          "sha256": "7dda529647575928fd8fe38d6d7989e96935a18ac2e5428ee5570b2b8d09facb",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-android.patch-from-1.90.83.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-falcon-ofis/FalconOfis-android.patch-from-1.90.83.bin"
+        },
         "1.90.82": {
           "file": "FalconOfis-android.patch-from-1.90.82.bin",
-          "size": 846119,
-          "sha256": "68a65084cbc7621b4337c4d932100d4d557ace413c30f0889a43012ed5aa8253",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-android.patch-from-1.90.82.bin",
+          "size": 846089,
+          "sha256": "36e9b657e89314543080ff894ca9a21fb5a565113599b04b23e356d5465b6e1c",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-android.patch-from-1.90.82.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-falcon-ofis/FalconOfis-android.patch-from-1.90.82.bin"
         },
         "1.90.81": {
           "file": "FalconOfis-android.patch-from-1.90.81.bin",
-          "size": 1158532,
-          "sha256": "dfd3f9104de99d64a12a337e31201733d09cfc50c946a2abbd44d607a2baf483",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-android.patch-from-1.90.81.bin",
+          "size": 1158497,
+          "sha256": "c8b7956d9fa0d0866ed6836b5c35603adc0a3dfe5864fc4781a9eee25e4c4bf8",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-android.patch-from-1.90.81.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-falcon-ofis/FalconOfis-android.patch-from-1.90.81.bin"
         },
         "1.90.80": {
           "file": "FalconOfis-android.patch-from-1.90.80.bin",
-          "size": 1158532,
-          "sha256": "4171f6ffa96b4360326163e6fa165eaf2647296949cb84739bf0e3e91477744b",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-android.patch-from-1.90.80.bin",
+          "size": 1158497,
+          "sha256": "ba65c021c093c93ad68d1dd3315e3a8e7f814786d5ee6e78e8a57513eec9bff2",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-android.patch-from-1.90.80.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-falcon-ofis/FalconOfis-android.patch-from-1.90.80.bin"
         },
         "1.90.79": {
           "file": "FalconOfis-android.patch-from-1.90.79.bin",
-          "size": 1179925,
-          "sha256": "e4af890efb076f78d217ac8ebf90fb8e94f1c727d074c8836e26486bd597ca00",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-android.patch-from-1.90.79.bin",
+          "size": 1179842,
+          "sha256": "beae02b944dd49248585d4f424b39fdbda99eea07721c4efe2fc76b4acfa873b",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/FalconOfis-android.patch-from-1.90.79.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-falcon-ofis/FalconOfis-android.patch-from-1.90.79.bin"
-        },
-        "1.90.78": {
-          "file": "FalconOfis-android.patch-from-1.90.78.bin",
-          "size": 1183990,
-          "sha256": "ce737debf2b41713ecd9346dd5bb8214b103ccb6879d9ca963e9bd12e4970b6d",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/FalconOfis-android.patch-from-1.90.78.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-falcon-ofis/FalconOfis-android.patch-from-1.90.78.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.83/Falcon-Ofis-v1.90.83.apk",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-falcon-ofis/Falcon-Ofis-v1.90.83.apk"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/falcon-ofis-v1.90.84/Falcon-Ofis-v1.90.84.apk",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-falcon-ofis/Falcon-Ofis-v1.90.84.apk"
     }
   },
   "repo": "uygulama-guncellemeleri",
   "sourceRepo": "departures-mil/falcon-ofis",
-  "tag": "falcon-ofis-v1.90.83"
+  "tag": "falcon-ofis-v1.90.84"
 }
