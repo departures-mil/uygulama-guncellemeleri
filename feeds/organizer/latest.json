@@ -1,112 +1,112 @@
 {
   "schema": 1,
   "app": "organizer",
-  "version": "2.3.9",
-  "published": "2026-12-26T11:28:11.125Z",
+  "version": "2.3.10",
+  "published": "2026-12-30T13:30:53.069Z",
   "notes": {
-    "tr": "Ad, not, kategori ve yerden arayın, sonuçtan kutuyu açın. Android'de hızlı eşya ekleyin. Eşitleme ve doğrulanmış yedek durumunu görün, çakışan kayıtları karşılaştırın.",
-    "en": "Search by name, notes, category or location and open a box from the results. Add items quickly on Android. See sync and verified backup status and compare conflicting records.",
-    "ar": "ابحث بالاسم أو الملاحظات أو الفئة أو الموقع وافتح الصندوق من النتائج. أضف الأغراض بسرعة على أندرويد. اطّلع على حالة المزامنة والنسخ الاحتياطي وقارن السجلات المتعارضة."
+    "tr": "Windows ve Android arasında Wi-Fi eşitlemesi için karşı bilgisayarın TLS sertifikasını Ayarlar bölümünden eşleyin. Firebase eşitlemesini cihaz bazında açabilirsiniz.",
+    "en": "Pair the computer’s TLS certificate in Settings for Wi-Fi sync between Windows and Android. Enable Firebase sync separately on each device.",
+    "ar": "أدخل شهادة TLS للحاسوب في الإعدادات للمزامنة عبر واي فاي بين ويندوز وأندرويد. يمكنك تفعيل مزامنة Firebase لكل جهاز على حدة."
   },
   "minVersion": "2.2.2",
   "assets": {
     "win-app": {
-      "file": "Organizer-2.3.9-win-app.zip",
-      "size": 56935710,
-      "sha256": "434e2194017c7c161932aaf3ca52e52efea7dbb6c177258dd297cc93ca4fa378",
+      "file": "Organizer-2.3.10-win-app.zip",
+      "size": 57061012,
+      "sha256": "36c93ef3a374ae373b5e742773443b5c7e713be6c7ca71605fe9a51498b99e12",
       "patches": {
+        "2.3.9": {
+          "file": "Organizer-win-app.patch-from-2.3.9.bin",
+          "size": 2570004,
+          "sha256": "f4c1466375f40de5f90eae8461fd2cf4a6d5b4cded42aa17e210309c5ee146a4",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.10/Organizer-win-app.patch-from-2.3.9.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-organizer/Organizer-win-app.patch-from-2.3.9.bin"
+        },
         "2.3.8": {
           "file": "Organizer-win-app.patch-from-2.3.8.bin",
-          "size": 1968270,
-          "sha256": "bca8f682baffdd86d1faea82c505b575ab6e8302fbf4f4049241b6244c7e1bd1",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.9/Organizer-win-app.patch-from-2.3.8.bin",
+          "size": 2454440,
+          "sha256": "6cd76672bdc97142750fbe028f8c16033400cbfd28110224357d40cb7facbd3e",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.10/Organizer-win-app.patch-from-2.3.8.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-organizer/Organizer-win-app.patch-from-2.3.8.bin"
         },
         "2.3.6": {
           "file": "Organizer-win-app.patch-from-2.3.6.bin",
-          "size": 2009740,
-          "sha256": "8720aa66b51f6b88af7c2c7c0ccddb99bc4f4627aabee10d2cd3b76823dc4ed5",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.9/Organizer-win-app.patch-from-2.3.6.bin",
+          "size": 2630822,
+          "sha256": "22493396de80cbc453c40ced195d04d2e6219ad04e397527b91569b2592982f7",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.10/Organizer-win-app.patch-from-2.3.6.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-organizer/Organizer-win-app.patch-from-2.3.6.bin"
         },
         "2.3.5": {
           "file": "Organizer-win-app.patch-from-2.3.5.bin",
-          "size": 4666797,
-          "sha256": "5eeac0ea46e20427f62e0914e2dd85ee12b2bcb0e60f2f4e0dd3ab21449e83fc",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.9/Organizer-win-app.patch-from-2.3.5.bin",
+          "size": 5063240,
+          "sha256": "202afa3c6120a50240db4ae0abc5606e5c62c224f3d099cc8b6a585a89d73c22",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.10/Organizer-win-app.patch-from-2.3.5.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-organizer/Organizer-win-app.patch-from-2.3.5.bin"
         },
         "2.3.4": {
           "file": "Organizer-win-app.patch-from-2.3.4.bin",
-          "size": 4667991,
-          "sha256": "8c03bcb5add091012fa1ca63479c7fd436e6b6d8dd3e4d29593edd347ca9c3c6",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.9/Organizer-win-app.patch-from-2.3.4.bin",
+          "size": 5170676,
+          "sha256": "c403a22eaa12a484f7b39673feb46e513c54f2cfe486c6363c79f58ee7c6d261",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.10/Organizer-win-app.patch-from-2.3.4.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-organizer/Organizer-win-app.patch-from-2.3.4.bin"
-        },
-        "2.3.3": {
-          "file": "Organizer-win-app.patch-from-2.3.3.bin",
-          "size": 45206147,
-          "sha256": "3d0bb9fd982f62db044c31659525d92598c875aa60e6f5e462b6ace371d394d2",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.9/Organizer-win-app.patch-from-2.3.3.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-organizer/Organizer-win-app.patch-from-2.3.3.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.9/Organizer-2.3.9-win-app.zip",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-organizer/Organizer-2.3.9-win-app.zip"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.10/Organizer-2.3.10-win-app.zip",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-organizer/Organizer-2.3.10-win-app.zip"
     },
     "win-setup": {
-      "file": "Organizer-2.3.9-win-setup.exe",
-      "size": 39965686,
-      "sha256": "7da4aa7e4cabc13e356b64319e1d3db48944979a32b9543f8d12393cb8b687bb",
+      "file": "Organizer-2.3.10-win-setup.exe",
+      "size": 40091238,
+      "sha256": "160ef3163c0b2deed1b9dc25e8945818f88a0b656c15b0e2a46707c8ce6acbfd",
       "patches": {},
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.9/Organizer-2.3.9-win-setup.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.10/Organizer-2.3.10-win-setup.exe"
     },
     "android": {
-      "file": "Organizer-2.3.9-android.apk",
-      "size": 917615,
-      "sha256": "9c905f8f0d93cbaa098fbae9a7e99fd167de6a5778ca27f86ecf8099a06aac26",
+      "file": "Organizer-2.3.10-android.apk",
+      "size": 921711,
+      "sha256": "6e3ca7ab541797112c7beeda2bdaf4d671c6cdf39fede129dd3fd4d6db683d04",
       "patches": {
+        "2.3.9": {
+          "file": "Organizer-android.patch-from-2.3.9.bin",
+          "size": 104407,
+          "sha256": "e03c77a78c742697e1ce5d682a8feab6a37ab186d0f3083feb55bbf8cea71d1c",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.10/Organizer-android.patch-from-2.3.9.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-organizer/Organizer-android.patch-from-2.3.9.bin"
+        },
         "2.3.8": {
           "file": "Organizer-android.patch-from-2.3.8.bin",
-          "size": 233202,
-          "sha256": "bf767d03f07caa4269be32f61a9b7e8da096d030c9ebd30187d6771f91deb96e",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.9/Organizer-android.patch-from-2.3.8.bin",
+          "size": 215751,
+          "sha256": "be7f8b50b8904d4f547b184399430c066c3ff2d3a0c561cdbb4884bf09576948",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.10/Organizer-android.patch-from-2.3.8.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-organizer/Organizer-android.patch-from-2.3.8.bin"
         },
         "2.3.6": {
           "file": "Organizer-android.patch-from-2.3.6.bin",
-          "size": 215288,
-          "sha256": "ffbaffead9020ada0efa48b48f88370fcf45a117048ed81db120bbcb5108740f",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.9/Organizer-android.patch-from-2.3.6.bin",
+          "size": 212527,
+          "sha256": "939bbb16c22885f5e89c8a1b34665554a27c2c5989e192adb0edc7d3ad6b39e8",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.10/Organizer-android.patch-from-2.3.6.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-organizer/Organizer-android.patch-from-2.3.6.bin"
         },
         "2.3.5": {
           "file": "Organizer-android.patch-from-2.3.5.bin",
-          "size": 215357,
-          "sha256": "e88192be1b848d832459015c07f5e4a111ee044fd0125ea3aa162600a4ac3899",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.9/Organizer-android.patch-from-2.3.5.bin",
+          "size": 212454,
+          "sha256": "9ac3defd6e06e5d9af0ab227dd3c28e21e7de79713a222e3c19db51e95418dfb",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.10/Organizer-android.patch-from-2.3.5.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-organizer/Organizer-android.patch-from-2.3.5.bin"
         },
         "2.3.4": {
           "file": "Organizer-android.patch-from-2.3.4.bin",
-          "size": 215288,
-          "sha256": "25d29b8d45a8be9b71a1f467ef2b079602ca70bfbaf9d766273b565431187012",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.9/Organizer-android.patch-from-2.3.4.bin",
+          "size": 212527,
+          "sha256": "aa3c660d92aad2f7b1b992a3d0d41f7bdd89ee4a18e393623f61c838ec9b3842",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.10/Organizer-android.patch-from-2.3.4.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-organizer/Organizer-android.patch-from-2.3.4.bin"
-        },
-        "2.3.3": {
-          "file": "Organizer-android.patch-from-2.3.3.bin",
-          "size": 215357,
-          "sha256": "b0b164fdd26844f7e0bb33d3efb45732453a557e4711ef793f5551ce0816eee9",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.9/Organizer-android.patch-from-2.3.3.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-organizer/Organizer-android.patch-from-2.3.3.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.9/Organizer-2.3.9-android.apk",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-organizer/Organizer-2.3.9-android.apk"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/organizer-v2.3.10/Organizer-2.3.10-android.apk",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-organizer/Organizer-2.3.10-android.apk"
     }
   },
   "repo": "uygulama-guncellemeleri",
   "sourceRepo": "departures-mil/organizer",
-  "tag": "organizer-v2.3.9"
+  "tag": "organizer-v2.3.10"
 }
