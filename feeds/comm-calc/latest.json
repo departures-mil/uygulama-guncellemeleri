@@ -1,129 +1,136 @@
 {
   "schema": 1,
   "app": "comm-calc",
-  "version": "1.13.7",
-  "published": "2026-12-21T15:36:16.086Z",
+  "version": "1.13.8",
+  "published": "2026-12-30T17:53:56.805Z",
   "notes": {
-    "tr": "- Yeni sürüm bulunduğunda aynı oturumda yalnızca bir güncelleme penceresi gösterilir. Ertelenen güncelleme sonraki açılışta yeniden sunulur.",
-    "en": "- The application shows one prompt per update in each session. If you defer, it offers the update again on the next launch.",
-    "ar": "- يعرض التطبيق نافذة واحدة لكل تحديث خلال الجلسة. إذا اخترت تأجيل التحديث فسيظهر التنبيه مرة أخرى عند فتح التطبيق في المرة القادمة."
+    "tr": "- Eşlenen Windows ve Android istemcileri tek harflik kayıt değişikliklerini Wi-Fi ile aktarır. Bağlantı geri geldiğinde son kayıt eşitlenir.",
+    "en": "- Paired Windows and Android clients sync single-character edits over Wi-Fi and send the latest saved state after reconnecting.",
+    "ar": "- تتم مزامنة تعديلات الحرف الواحد عبر الشبكة المحلية وتُرسل آخر حالة محفوظة عند عودة الاتصال."
   },
   "minVersion": "1.13.1",
   "assets": {
     "win-app": {
-      "file": "CommCalc-1.13.7-win-app.asar",
-      "size": 1716684,
-      "sha256": "b1f0fde91f0a280f8f636a98bfd4ed20ccc311ee0d1176006bed8de3bc99cdb7",
+      "file": "CommCalc-1.13.8-win-app.asar",
+      "size": 1717582,
+      "sha256": "499228cb88c28228baa2d0a8b9ea0161ef610b4ed3f0a4942030257dbe87f8e4",
       "patches": {
+        "1.13.7": {
+          "file": "CommCalc-win-app.patch-from-1.13.7.bin",
+          "size": 11034,
+          "sha256": "7f175ff3ca66db6a463e453e8be7302d6ed4633d85cfeaad3ed9364b506dae2f",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-win-app.patch-from-1.13.7.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-comm-calc/CommCalc-win-app.patch-from-1.13.7.bin"
+        },
         "1.13.6": {
           "file": "CommCalc-win-app.patch-from-1.13.6.bin",
-          "size": 4559,
-          "sha256": "e3a5fc1fd7b75db6a916fd15b420b9b3c62d2e55bc066f83faad526ffe0d9d68",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.7/CommCalc-win-app.patch-from-1.13.6.bin",
+          "size": 11529,
+          "sha256": "24787f121a5dede277c038fc17974e086cd87f913b3e4960c48246cd033f0e1d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-win-app.patch-from-1.13.6.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-comm-calc/CommCalc-win-app.patch-from-1.13.6.bin"
         },
         "1.13.4": {
           "file": "CommCalc-win-app.patch-from-1.13.4.bin",
-          "size": 43150,
-          "sha256": "c3d8184f62325f3570b821835c37ef96dc8a8d8db7466c044bf9e16dcac8434c",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.7/CommCalc-win-app.patch-from-1.13.4.bin",
+          "size": 44932,
+          "sha256": "cdeb4484e62714b8e2dc4fb15dd706640de689046be0bacc2b1d32e5bb114034",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-win-app.patch-from-1.13.4.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-comm-calc/CommCalc-win-app.patch-from-1.13.4.bin"
         },
         "1.13.3": {
           "file": "CommCalc-win-app.patch-from-1.13.3.bin",
-          "size": 46875,
-          "sha256": "804eab800afeaf3cbe28492d051b72140be82b396979cf1de42dfcc83ae1c30f",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.7/CommCalc-win-app.patch-from-1.13.3.bin",
+          "size": 48672,
+          "sha256": "faa079887cb5af556c66249779a990e590dfbf6844a59709f87e63a03b11bc62",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-win-app.patch-from-1.13.3.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-comm-calc/CommCalc-win-app.patch-from-1.13.3.bin"
         },
         "1.13.2": {
           "file": "CommCalc-win-app.patch-from-1.13.2.bin",
-          "size": 55158,
-          "sha256": "b33b9fe0b3907c05e7bb783afd8ac432f256a67e8927d845c37ac5f2d2d5a43c",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.7/CommCalc-win-app.patch-from-1.13.2.bin",
+          "size": 55522,
+          "sha256": "636016a14e3b60f8048acbb23f203b37aa9d19d26edab470e7edfb3d4cedc375",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-win-app.patch-from-1.13.2.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-comm-calc/CommCalc-win-app.patch-from-1.13.2.bin"
-        },
-        "1.13.1": {
-          "file": "CommCalc-win-app.patch-from-1.13.1.bin",
-          "size": 55669,
-          "sha256": "e178946987fa919e850fd3da06e56ac37e309c405746338f857baa3573966471",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.7/CommCalc-win-app.patch-from-1.13.1.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-comm-calc/CommCalc-win-app.patch-from-1.13.1.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.7/CommCalc-1.13.7-win-app.asar",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-comm-calc/CommCalc-1.13.7-win-app.asar"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-1.13.8-win-app.asar",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-comm-calc/CommCalc-1.13.8-win-app.asar"
     },
     "win-setup": {
-      "file": "CommCalc-1.13.7-win-setup.exe",
-      "size": 122273537,
-      "sha256": "2ad2d7d060ebd103bda97a5793df6b5081185275756a9b316bf8403e654aae0f",
+      "file": "CommCalc-1.13.8-win-setup.exe",
+      "size": 122273788,
+      "sha256": "e430da201118c11ec4f1e2c53037b81c6ea5cf1f6bbca50b2c61698c7633a9dd",
       "patches": {
+        "1.13.7": {
+          "file": "CommCalc-win-setup.patch-from-1.13.7.bin",
+          "size": 554980,
+          "sha256": "9b26baeadf1db07eea80d633d8249d7b2c4816769408019d774ef9c6a09bb1a8",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-win-setup.patch-from-1.13.7.bin"
+        },
         "1.13.6": {
           "file": "CommCalc-win-setup.patch-from-1.13.6.bin",
-          "size": 732802,
-          "sha256": "75145d64d72fe1bac2f2157fa06fcacd311c9e09b07a508adfaaac4661a3d5f5",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.7/CommCalc-win-setup.patch-from-1.13.6.bin"
+          "size": 675014,
+          "sha256": "fc872721b94a1a35ca815abf5d6765bd6456beb0951d92e13db97fdca3eab5b2",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-win-setup.patch-from-1.13.6.bin"
         },
         "1.13.4": {
           "file": "CommCalc-win-setup.patch-from-1.13.4.bin",
-          "size": 750793,
-          "sha256": "81ee01fff0a4ea368c3611a0164b695e097140cd2422ec540325c93ea6e2ee39",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.7/CommCalc-win-setup.patch-from-1.13.4.bin"
+          "size": 751043,
+          "sha256": "890d2d7b756bef0a835f8b1bf2cfc84d943263eab0e103573871403d26338605",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-win-setup.patch-from-1.13.4.bin"
         },
         "1.13.3": {
           "file": "CommCalc-win-setup.patch-from-1.13.3.bin",
-          "size": 750943,
-          "sha256": "3c17d57300a4b3968abe927e2cc4319ae2b846633bfea83b49250da87d92576a",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.7/CommCalc-win-setup.patch-from-1.13.3.bin"
+          "size": 751191,
+          "sha256": "b03981445f680da0bdede61b663487f20670907ff4354812a39570f7259b89e2",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-win-setup.patch-from-1.13.3.bin"
         },
         "1.13.2": {
           "file": "CommCalc-win-setup.patch-from-1.13.2.bin",
-          "size": 2439904,
-          "sha256": "82d5a646cc11e59905c633a7872f6a8482d1d0b5d741d6f4730cb3bb3d9b9d88",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.7/CommCalc-win-setup.patch-from-1.13.2.bin"
-        },
-        "1.13.1": {
-          "file": "CommCalc-win-setup.patch-from-1.13.1.bin",
-          "size": 2439931,
-          "sha256": "d9b07c5f91af728d613f9eb42532340b240e6562a37ee23b98c67529dc5fa241",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.7/CommCalc-win-setup.patch-from-1.13.1.bin"
+          "size": 2407232,
+          "sha256": "2629fd37c7297cd8184ca34f468f4d8c171f34a237f6c51f1ed82ad1d227c63f",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-win-setup.patch-from-1.13.2.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.7/CommCalc-1.13.7-win-setup.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-1.13.8-win-setup.exe"
     },
     "android": {
-      "file": "CommCalc-1.13.7-android.apk",
+      "file": "CommCalc-1.13.8-android.apk",
       "size": 856889,
-      "sha256": "bc6e4581c4f18ad88306e51dd394e8a01e3fbe0d13b4e59ffea8933d467dc78f",
+      "sha256": "ea6ef920382f285b8b1e44c66f66a39f15f1d0923c8b4a7c71039f73785f2e89",
       "patches": {
+        "1.13.7": {
+          "file": "CommCalc-android.patch-from-1.13.7.bin",
+          "size": 69409,
+          "sha256": "645001b5c14c02ee234b935588da90473e25c42fff708ca3c6cf5c750194bbcd",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-android.patch-from-1.13.7.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-comm-calc/CommCalc-android.patch-from-1.13.7.bin"
+        },
         "1.13.6": {
           "file": "CommCalc-android.patch-from-1.13.6.bin",
-          "size": 118606,
-          "sha256": "c7446fe7b4d65ef94f888c6c98e7c14c31e7bcc45671e44779473fca866d917d",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.7/CommCalc-android.patch-from-1.13.6.bin",
+          "size": 135965,
+          "sha256": "5cb1326a0e9fe17d404e0678d34a09030d1f8862281c5e7db50653faa8257a7d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-android.patch-from-1.13.6.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-comm-calc/CommCalc-android.patch-from-1.13.6.bin"
         },
         "1.13.4": {
           "file": "CommCalc-android.patch-from-1.13.4.bin",
-          "size": 138940,
-          "sha256": "1a9dae9b46b4ba666b10c7154742171077aba997f38a0f55b575b7957000a8c3",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.7/CommCalc-android.patch-from-1.13.4.bin",
+          "size": 140055,
+          "sha256": "8349b9b196f4676425fc4eb112d18be1c75c66ad17aca322f71cc45b176e4621",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-android.patch-from-1.13.4.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-comm-calc/CommCalc-android.patch-from-1.13.4.bin"
         },
         "1.13.3": {
           "file": "CommCalc-android.patch-from-1.13.3.bin",
-          "size": 143196,
-          "sha256": "98b84832c148786d14cc9a71325a96ee1a09c201c535d8c0593a59263eb8951f",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.7/CommCalc-android.patch-from-1.13.3.bin",
+          "size": 143540,
+          "sha256": "124103ffff4cffcba8ed4a29297c29b3996d36900be7f7a3120778d98b08f6ab",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-android.patch-from-1.13.3.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-comm-calc/CommCalc-android.patch-from-1.13.3.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.7/CommCalc-1.13.7-android.apk",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-comm-calc/CommCalc-1.13.7-android.apk"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/comm-calc-v1.13.8/CommCalc-1.13.8-android.apk",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-comm-calc/CommCalc-1.13.8-android.apk"
     }
   },
   "repo": "uygulama-guncellemeleri",
   "sourceRepo": "departures-mil/comm-calc",
-  "tag": "comm-calc-v1.13.7"
+  "tag": "comm-calc-v1.13.8"
 }
