@@ -1,112 +1,112 @@
 {
   "schema": 1,
   "app": "bereket-defter",
-  "version": "1.22.7",
-  "published": "2026-12-30T14:21:07.826Z",
+  "version": "1.22.9",
+  "published": "2026-12-31T10:46:49.524Z",
   "notes": {
-    "tr": "Firebase eşitlemesi için cihazda izin seçeneği eklendi. Eşlenmiş cihazdaki eski kayıtlar daha yeni değişiklikleri korur.",
-    "en": "Adds a device preference for Firebase sync. Older peer records preserve newer changes.",
-    "ar": "أضيف خيار للسماح بمزامنة Firebase. تبقى التعديلات الأحدث محفوظة عند وصول سجلات أقدم."
+    "tr": "Windows ayarlarında mevcut yapay zekâ işlevleri için VS Code modeli ve hesap seçimi eklendi. Anahtarları Windows korur.",
+    "en": "Choose a VS Code model and account for existing Windows AI features in Settings. Windows protects saved credentials.",
+    "ar": "اختر نموذج VS Code والحساب لميزات الذكاء الاصطناعي الحالية في إعدادات ويندوز. يحمي ويندوز المفاتيح المحفوظة."
   },
   "minVersion": "1.21.2",
   "assets": {
     "win-app": {
-      "file": "BereketDefter-1.22.7-win-app.zip",
-      "size": 51297491,
-      "sha256": "7e4c8eb4797edca05b21041006b106679dd5f389eee93d1275441b90127f9e4b",
+      "file": "BereketDefter-1.22.9-win-app.zip",
+      "size": 51403120,
+      "sha256": "2adfe4997006636c90d1750b871ede609440e96c06d68729bdc2344bc17b8e02",
       "patches": {
+        "1.22.8": {
+          "file": "BereketDefter-win-app.patch-from-1.22.8.bin",
+          "size": 1624699,
+          "sha256": "8a0f86856b799b267f6841085df341e7f847b2961b9a1e111164b5d1e75f047e",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.9/BereketDefter-win-app.patch-from-1.22.8.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-win-app.patch-from-1.22.8.bin"
+        },
+        "1.22.7": {
+          "file": "BereketDefter-win-app.patch-from-1.22.7.bin",
+          "size": 1545573,
+          "sha256": "e163b5b4bb5f6d9fe1512530337a492265bae5aa061260209f1e15740333942d",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.9/BereketDefter-win-app.patch-from-1.22.7.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-win-app.patch-from-1.22.7.bin"
+        },
         "1.22.5": {
           "file": "BereketDefter-win-app.patch-from-1.22.5.bin",
-          "size": 1527848,
-          "sha256": "f596a2a900c93b2db190443099fb98d3df8969aae2f46c2bcbbcb6b1d901e7f7",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.7/BereketDefter-win-app.patch-from-1.22.5.bin",
+          "size": 1600250,
+          "sha256": "1952a7e5df6ac875427ad4055d2bb1b5a3bc01d1c39b88d1a8d199c6951fa1ff",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.9/BereketDefter-win-app.patch-from-1.22.5.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-win-app.patch-from-1.22.5.bin"
         },
         "1.22.3": {
           "file": "BereketDefter-win-app.patch-from-1.22.3.bin",
-          "size": 1874485,
-          "sha256": "732d4b6c5a7cc4a1d47d41aca408dad87317629eda80120b915ef448027b96f3",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.7/BereketDefter-win-app.patch-from-1.22.3.bin",
+          "size": 1998446,
+          "sha256": "43af89990b0cb8559eb4440c03b06c9534013bac8a8daa2457805e5e5f72c780",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.9/BereketDefter-win-app.patch-from-1.22.3.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-win-app.patch-from-1.22.3.bin"
         },
         "1.22.2": {
           "file": "BereketDefter-win-app.patch-from-1.22.2.bin",
-          "size": 1846114,
-          "sha256": "804f20cb5e45ee8fc277a4bf4e404d3748e214e17b5cd3d751b38b184f9c7ed1",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.7/BereketDefter-win-app.patch-from-1.22.2.bin",
+          "size": 1862321,
+          "sha256": "f42521f37fa47199298b888b6483a849c4615dc5b1b1463d8df211f24d99c2ae",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.9/BereketDefter-win-app.patch-from-1.22.2.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-win-app.patch-from-1.22.2.bin"
-        },
-        "1.22.1": {
-          "file": "BereketDefter-win-app.patch-from-1.22.1.bin",
-          "size": 1766835,
-          "sha256": "b5515ae567374ddfa65bae90dae930bf705dfbc52708ec01f5c2229e07a8c5cf",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.7/BereketDefter-win-app.patch-from-1.22.1.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-win-app.patch-from-1.22.1.bin"
-        },
-        "1.22.0": {
-          "file": "BereketDefter-win-app.patch-from-1.22.0.bin",
-          "size": 1868251,
-          "sha256": "3b7061ad45fc3e1c1646b039bb7e4367702a8ac601bb867ab0cc178759e754ba",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.7/BereketDefter-win-app.patch-from-1.22.0.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-win-app.patch-from-1.22.0.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.7/BereketDefter-1.22.7-win-app.zip",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-1.22.7-win-app.zip"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.9/BereketDefter-1.22.9-win-app.zip",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-1.22.9-win-app.zip"
     },
     "win-setup": {
-      "file": "BereketDefter-1.22.7-win-setup.exe",
-      "size": 35874782,
-      "sha256": "a99e5a29931ce1b2a66dd54ee4a0e10e8a1263195c30d1ab28aaf0299a42831b",
+      "file": "BereketDefter-1.22.9-win-setup.exe",
+      "size": 35950161,
+      "sha256": "eb16301c98d1a39e76c547d278035af570808576a492ded23c2339a1fc4fa1bd",
       "patches": {},
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.7/BereketDefter-1.22.7-win-setup.exe"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.9/BereketDefter-1.22.9-win-setup.exe"
     },
     "android": {
-      "file": "BereketDefter-1.22.7-android.apk",
-      "size": 1028779,
-      "sha256": "1bb26e784a1ea67fb4d83ca9305cc1f0b4c9a8be72c827e85fdf0d4f112bbf18",
+      "file": "BereketDefter-1.22.9-android.apk",
+      "size": 1032874,
+      "sha256": "dd9794bcb9026fff9bf606849dfc467a80f0638d1cfca9023d021ba744231c92",
       "patches": {
+        "1.22.8": {
+          "file": "BereketDefter-android.patch-from-1.22.8.bin",
+          "size": 328376,
+          "sha256": "fce85d46f56f22e1b209bcafa4d7a23c22ed91ad07418da8374d532169451866",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.9/BereketDefter-android.patch-from-1.22.8.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-android.patch-from-1.22.8.bin"
+        },
+        "1.22.7": {
+          "file": "BereketDefter-android.patch-from-1.22.7.bin",
+          "size": 357726,
+          "sha256": "31cbd63ba3d353ce19677f30eb1adb9db60170c3b92bef3a20f3213b8c869e10",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.9/BereketDefter-android.patch-from-1.22.7.bin",
+          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-android.patch-from-1.22.7.bin"
+        },
         "1.22.5": {
           "file": "BereketDefter-android.patch-from-1.22.5.bin",
-          "size": 334390,
-          "sha256": "4a57078529c5e43bd65ce94be4e31a5a1681597c7f38a7c5447b2377b1995322",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.7/BereketDefter-android.patch-from-1.22.5.bin",
+          "size": 372975,
+          "sha256": "d572303773fe4e272bbc548ec877bf909c401bf3e6f7ac421a90d6d638feaa8c",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.9/BereketDefter-android.patch-from-1.22.5.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-android.patch-from-1.22.5.bin"
         },
         "1.22.3": {
           "file": "BereketDefter-android.patch-from-1.22.3.bin",
-          "size": 414319,
-          "sha256": "22c3766b7cf0dd5ea529baf3f5e5f20d586cf3f7596b2bbc8804edba9cc602e9",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.7/BereketDefter-android.patch-from-1.22.3.bin",
+          "size": 452926,
+          "sha256": "f8f7a5e4088a8008a3b0633d0a507e7482e726700451ea33be0eeb1451ff62cc",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.9/BereketDefter-android.patch-from-1.22.3.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-android.patch-from-1.22.3.bin"
         },
         "1.22.2": {
           "file": "BereketDefter-android.patch-from-1.22.2.bin",
-          "size": 414319,
-          "sha256": "11cd80a4c9f463e8498343e57cae9b328e792460d14b2cae71e2a140177d5f16",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.7/BereketDefter-android.patch-from-1.22.2.bin",
+          "size": 452926,
+          "sha256": "00cac45a1783ae2f039269562d22ee93b56aaa56fd40479ecafee7f1d7c3e8c7",
+          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.9/BereketDefter-android.patch-from-1.22.2.bin",
           "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-android.patch-from-1.22.2.bin"
-        },
-        "1.22.1": {
-          "file": "BereketDefter-android.patch-from-1.22.1.bin",
-          "size": 414319,
-          "sha256": "3c9c3c549fd45713a40bdcfb7b4f18521d9b93222219fbcd32e587faf0fcb99a",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.7/BereketDefter-android.patch-from-1.22.1.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-android.patch-from-1.22.1.bin"
-        },
-        "1.22.0": {
-          "file": "BereketDefter-android.patch-from-1.22.0.bin",
-          "size": 448966,
-          "sha256": "1eda468821f58db0be357fbc9870d2e8e4943e7b63099ec1c4fa3b3c59442deb",
-          "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.7/BereketDefter-android.patch-from-1.22.0.bin",
-          "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-android.patch-from-1.22.0.bin"
         }
       },
-      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.7/BereketDefter-1.22.7-android.apk",
-      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-1.22.7-android.apk"
+      "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.9/BereketDefter-1.22.9-android.apk",
+      "corsUrl": "https://raw.githubusercontent.com/departures-mil/uygulama-guncellemeleri/mobile-bereket-defter/BereketDefter-1.22.9-android.apk"
     }
   },
   "repo": "uygulama-guncellemeleri",
   "sourceRepo": "departures-mil/bereket-defter",
-  "tag": "bereket-defter-v1.22.7"
+  "tag": "bereket-defter-v1.22.9"
 }
